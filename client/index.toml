@@ -185,70 +185,6 @@ file = "config/discordrpc/images/steamon.png"
 hash = "47ef259a668c2485ff828b967688105142bc1153a2292ad4e00c73460a86ef7a"
 
 [[files]]
-file = "config/fancymenu/assets/ancient_citrine_ball_3d.png"
-hash = "062a12017d1fa3626374e0217297858c866f0c0582c5343a209237c196a739df"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_gigaton_ball_3d.png"
-hash = "b7b0b728016544125dbf25eabd9bf74b776e4ba4a7cd085c8995b0551a7adb2a"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_great_ball_3d.png"
-hash = "3e5b2c5919032ef10607ab5d6476b9e040fdd13c4bc6b25ebc41ccac5804ad4c"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_poke_ball_3d.png"
-hash = "c24d0097b783eb6d0e73ae141d0abc5bed0e4574ba0c63e73666b403b503b897"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_roseate_ball_3d.png"
-hash = "180ac9e3e7ce3f7ff88cca4f454a0d60f0344ef85e6dd5893924793485561d3e"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_slate_ball_3d1.png"
-hash = "404cec16fba6b330ca4728541ad81f20cf758470416d3ad59da29e2bf3d4baaf"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_ultra_ball_3d.png"
-hash = "cce99131df23d301628f3833fcd83b5db55df32124cd217888cbb48b9e31af54"
-
-[[files]]
-file = "config/fancymenu/assets/ancient_verdant_ball_3d2.png"
-hash = "808895261b290a3d674d9b03d061d0bebc3154959a046eecbaf5253a7c089a0c"
-
-[[files]]
-file = "config/fancymenu/assets/large_cogwheel_3d.png"
-hash = "2d4ccf13f017b4ff434275c705c8a295501fcb57d19c7ebd07a9824d3aa9d550"
-
-[[files]]
-file = "config/fancymenu/assets/steamon_bg.png"
-hash = "a15dc084e5191e087cc8740f6ee41881562b15ad98bfdded15de36e138aa1498"
-
-[[files]]
-file = "config/fancymenu/assets/steamon_title.png"
-hash = "30ad4363e1606017ae005132b5ca61c408f64b17fa1de2f000070ab503befdd1"
-
-[[files]]
-file = "config/fancymenu/assets/wrench_3d.png"
-hash = "1e235c63c5e193e19a326a779b08705b5021d2abfcfab0beae71085ebc43f748"
-
-[[files]]
-file = "config/fancymenu/customizablemenus.txt"
-hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
-
-[[files]]
-file = "config/fancymenu/customization/steamon_main.txt"
-hash = "81288a661797cdd64ca39f84f5d4cb8a76541fb113e2a48e602c18b568e062fd"
-
-[[files]]
-file = "config/fancymenu/customization/steamon_universal_bg.txt"
-hash = "b3f59e33914593d141886b015e83010993fb988824f321a4c36c79c0c7d7a276"
-
-[[files]]
-file = "config/fancymenu/options.txt"
-hash = "34a76d784b045bc3614fbc1147c3a2d4a3cd749a815df98a5120cf7015b28183"
-
-[[files]]
 file = "config/fightorflight.json5"
 hash = "791b7111edb04631e300b57143f22d0a84f121830fd3ed94def40ae2cbd35caa"
 
@@ -878,11 +814,6 @@ hash = "00d50bf8d60a909b2b33e163e959c36bf18ba5b98e1c4db65fa75987eae66694"
 metafile = true
 
 [[files]]
-file = "mods/fancymenu.pw.toml"
-hash = "26975365054fadd972780c02ec9c5e7b394abcf3fc9f75d59ed3f7e5ead8f3e7"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -1090,6 +1021,11 @@ metafile = true
 [[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "f7198ef16f4eefbe80ffd1d8ac7c2d323da4e68faf916a8b4b9c3e40f0913b80"
+metafile = true
+
+[[files]]
+file = "mods/mindful-darkness.pw.toml"
+hash = "5caec0b7a1e4e4caf887e321d86146269267763232722d71a5c5ba13c145ebee"
 metafile = true
 
 [[files]]
