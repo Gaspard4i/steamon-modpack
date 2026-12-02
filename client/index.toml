@@ -174,7 +174,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "8a2cd8130d4387669d61d68a348ff75d30fbc4d17cdd8526b04acd21438acbb5"
+hash = "6e9c59d610e61cc3b8ea8fd9f1a31a6c2f8820dc3a84e02ad62bd448ed91cd52"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -1271,7 +1271,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "3e835f62fcc30ab98723590553a3d86317ff7ed556c5580ef070edbb9b599ea9"
+hash = "8fa0ee750dbb18d0b94e291d7c2cb3b39044b27602fc9bf4af5b8df02247a1ec"
 metafile = true
 
 [[files]]
@@ -1443,6 +1443,10 @@ metafile = true
 [[files]]
 file = "resourcepacks/simple-grass-flowers.pw.toml"
 hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
+
+[[files]]
+file = "resourcepacks/steamon-trainers-resourcepack.pw.toml"
+hash = "66d5d29c22345aeb4c0eea29bf4755bbd77ec2aae0dae35166fe3732117bee56"
 metafile = true
 
 [[files]]

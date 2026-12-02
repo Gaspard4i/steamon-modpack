@@ -1,0 +1,11 @@
+# Self-hosted companion resource pack for steamon-trainers. Ships the
+# dialogue lang file (assets/ in a datapack is never loaded by Minecraft)
+# and two custom trainer skins. See patches/steamon-trainers-resourcepack/.
+name = "Steamon Trainers Resource Pack"
+filename = "steamon-trainers-resourcepack-0.1.0.zip"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/steamon-trainers-resourcepack/steamon-trainers-resourcepack-0.1.0.zip"
+hash-format = "sha512"
+hash = "a746c6c6fbf7b95f1ae01054f5dee6b898ad35ce9391065dc88c22cc1ff0b892e99e8fddb943933aa69c4f4ddec7ab33488720d829bf21db8567f372a9d33be6"
