@@ -1,12 +1,12 @@
 name = "Steamon Client"
 author = "Gaspard4i"
-version = "2.0.41-beta"
+version = "2.0.42-beta"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e57902747c3065dfd69bef4eeecc4105dc32ba593c9a23f308d98b4ce0fc6c7c"
+hash = "eb2a18295e9341ca81acf23333ebf8a8cc38ef3ed644b5a4a48762e55bfdaf01"
 
 [versions]
 minecraft = "1.21.1"
