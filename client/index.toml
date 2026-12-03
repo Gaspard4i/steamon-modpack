@@ -174,7 +174,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "6e9c59d610e61cc3b8ea8fd9f1a31a6c2f8820dc3a84e02ad62bd448ed91cd52"
+hash = "325acfe112a380c9acb12119ff8919bebfa39da0521816d47dd27c7337fd8951"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -1423,6 +1423,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
 hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-waystones-texture.pw.toml"
+hash = "570a8736d0b327b40c46d3a490bc683ce0596a8e6f5b3361d41214abbb95b3c1"
 metafile = true
 
 [[files]]
