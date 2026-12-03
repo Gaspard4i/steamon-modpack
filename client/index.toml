@@ -206,23 +206,23 @@ hash = "16b7475dd75cea90d7115a89d1e2483399432870de0b08cb77279e7708db4548"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/team_might.snbt"
-hash = "5a46981a51915d68979a5d017a456fa7ffe14e10b4cd0bfed9ceb670ff28e575"
+hash = "b3466d10e61faacd15d0b570f2d72da3434cd080110515f23db14a5792755d2b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/team_relic.snbt"
-hash = "c86948bb917ea773e886e825ebf4c7e49c031bbc0bf7ed871d48f74b45b63af8"
+hash = "d7be8d9ff5cbe781a353bc882180e5c28054c5ce71493018acf021df460d036c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/team_spark.snbt"
-hash = "d7c90b3db253cfc093ed30bc5fd3e2b7e3bb98dd18d57d4adf8268c5bd65f6b3"
+hash = "a839cc866cb8574d17325d7f24dffd125bad89d7cfd7795aa5b9a02823d5bb23"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/team_wooloo.snbt"
-hash = "9867d57ce380bf2c7e294ba0b6f1031b41aaa023c44ce519d8706f0af40df625"
+hash = "9caa281581f37afda2af2992de5b614680b79494dc6bf00c73e92c9ecda6d6a4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f2279cb66010efa74741c3458d0ec8be87ce98b90dfa417b3362bf1aac1b5f1f"
+hash = "2cc0bcaf60203d1de119a7c56d2e48f8f1454e070455077b1f63ad2849586964"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -328,9 +328,8 @@ hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
 
 [[files]]
-[[files]]
 file = "datapacks/steamon-trainers.pw.toml"
-hash = "b22e2fecae7d6c27361902cd5a1609fa64780a30bc67bd0745d9185752d93a3c"
+hash = "4a40a55c45ec328179cce674eea35a997adb9b2297e98fe5611fb8c0cdfafd06"
 metafile = true
 
 [[files]]
@@ -1275,7 +1274,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "79660a6996fed44178bb1c9250b4c092cdd45e4b20af833686cab82ed7ef687c"
+hash = "6f97e7adce9e98459fb9aaa50cf628181aa20de0e1b01ba5c0c4ce97381a61cf"
 metafile = true
 
 [[files]]
@@ -1288,7 +1287,6 @@ file = "mods/steamon-wilds.pw.toml"
 hash = "bcb09d5bc79c43230a51029da9db7aad52b3fbe04ca60688e43e04724f4adea1"
 metafile = true
 
-[[files]]
 [[files]]
 file = "mods/subtle-skybox.pw.toml"
 hash = "ed372669a465c3c7e0881c27960c75040c50e66e9ccdfc6fbf6dabc8c4ef57ad"
@@ -1452,6 +1450,7 @@ metafile = true
 [[files]]
 file = "resourcepacks/simple-grass-flowers.pw.toml"
 hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
+metafile = true
 
 [[files]]
 file = "resourcepacks/steamon-trainers-resourcepack.pw.toml"
