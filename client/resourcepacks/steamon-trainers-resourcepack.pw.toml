@@ -2,10 +2,10 @@
 # dialogue lang file (assets/ in a datapack is never loaded by Minecraft)
 # and two custom trainer skins. See patches/steamon-trainers-resourcepack/.
 name = "Steamon Trainers Resource Pack"
-filename = "steamon-trainers-resourcepack-0.2.3.zip"
+filename = "steamon-trainers-resourcepack-0.2.4.zip"
 side = "client"
 
 [download]
-url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/steamon-trainers-resourcepack/steamon-trainers-resourcepack-0.2.3.zip"
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/steamon-trainers-resourcepack/steamon-trainers-resourcepack-0.2.4.zip"
 hash-format = "sha512"
-hash = "aad7b030b31cca18271cdc1a2d273e6449aa4bbd213dda8a3c9309a73e084a019e6f551d836adb02c72423929281af8bcfb1253de556cd80892a5aaaf64ada9e"
+hash = "3b975330a792336a26717bfe29fb8c875c39198993aa183552c72ebafe5a5ef97a117caf9573fcd15eb4be46012be7fff0c55558b28e5e12582bd2e45ce10232"
