@@ -209,20 +209,20 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "16b7475dd75cea90d7115a89d1e2483399432870de0b08cb77279e7708db4548"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/team_might.snbt"
-hash = "b3466d10e61faacd15d0b570f2d72da3434cd080110515f23db14a5792755d2b"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/team_relic.snbt"
-hash = "d7be8d9ff5cbe781a353bc882180e5c28054c5ce71493018acf021df460d036c"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/team_spark.snbt"
+file = "config/ftbquests/quests/chapters/1111111111111001.snbt"
 hash = "a839cc866cb8574d17325d7f24dffd125bad89d7cfd7795aa5b9a02823d5bb23"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/team_wooloo.snbt"
-hash = "9caa281581f37afda2af2992de5b614680b79494dc6bf00c73e92c9ecda6d6a4"
+file = "config/ftbquests/quests/chapters/1111111111111002.snbt"
+hash = "b3466d10e61faacd15d0b570f2d72da3434cd080110515f23db14a5792755d2b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/1111111111111003.snbt"
+hash = "d7be8d9ff5cbe781a353bc882180e5c28054c5ce71493018acf021df460d036c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/1111111111111004.snbt"
+hash = "d9a4ad0e11a13eca335a0da18d075e119e60f0cdaa90e3c6cf265c84cda3a5e6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -347,6 +347,51 @@ hash = "4af14bd6739a3f35add5cdcab6123eebdd4a9fb8993c619945aabbae34b388d0"
 [[files]]
 file = "datapacks/steamon-worldgen-fixes/pack.mcmeta"
 hash = "87cabe67f7617334970c52b92d23829a740c3942f74ab988ad09b9c1f4ada462"
+
+[[files]]
+file = "global_packs/required_resources/cobblemon-emissive-ores.pw.toml"
+hash = "ff320cd6d96b0c739a18af1220175c562b15b8c1114aae675718f12bbeee60df"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/comforts-modernized.pw.toml"
+hash = "385d74d9bbe10278d86d09f4cc4bfe206da1d91bf53744260bba37d8cd8a20c8"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/create-sophisticated-backpacks.pw.toml"
+hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/fresh-waystones-texture.pw.toml"
+hash = "570a8736d0b327b40c46d3a490bc683ce0596a8e6f5b3361d41214abbb95b3c1"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/low-on-fire.pw.toml"
+hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/low-shield-pack.pw.toml"
+hash = "49ce362dab16a0b74da1e388627bce9513495e9cd9bffac724674a456c60a46f"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/rct-trainer-textures-plus.pw.toml"
+hash = "8bd76c90d8c9b4d21e94bdb99ceee8e14d9a523b8e6cccf4ed64eaccdccc7852"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/simple-grass-flowers.pw.toml"
+hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
+metafile = true
+
+[[files]]
+file = "global_packs/required_resources/steamon-trainers-resourcepack.pw.toml"
+hash = "93f4f76ea648c1eb1611f6c9f18e4ca9fd3a8e1bb2d710b7f2f5116b62c189ac"
+metafile = true
 
 [[files]]
 file = "mods/abyssal-decor.pw.toml"
@@ -1295,7 +1340,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "5aeda607ab89dd230c0bd680e646d40f47327193a97d798b41cdd27a2daff803"
+hash = "ff20053ea486d5073a3b4ed0979d76f059d9d7ecaaaf99e1773a24b9d7acf746"
 metafile = true
 
 [[files]]
@@ -1431,51 +1476,6 @@ metafile = true
 [[files]]
 file = "mods/zambielib.pw.toml"
 hash = "2b81dc10e019213112cde02020e126fff8333c2c767ede68d40f812fcb5bd786"
-metafile = true
-
-[[files]]
-file = "resourcepacks/cobblemon-emissive-ores.pw.toml"
-hash = "ff320cd6d96b0c739a18af1220175c562b15b8c1114aae675718f12bbeee60df"
-metafile = true
-
-[[files]]
-file = "resourcepacks/comforts-modernized.pw.toml"
-hash = "385d74d9bbe10278d86d09f4cc4bfe206da1d91bf53744260bba37d8cd8a20c8"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fresh-waystones-texture.pw.toml"
-hash = "570a8736d0b327b40c46d3a490bc683ce0596a8e6f5b3361d41214abbb95b3c1"
-metafile = true
-
-[[files]]
-file = "resourcepacks/low-on-fire.pw.toml"
-hash = "0ce41000cbbb72e9c03ae3738500aae1056f1102ddc4e5a46784ec18cabf6ca7"
-metafile = true
-
-[[files]]
-file = "resourcepacks/low-shield-pack.pw.toml"
-hash = "49ce362dab16a0b74da1e388627bce9513495e9cd9bffac724674a456c60a46f"
-metafile = true
-
-[[files]]
-file = "resourcepacks/rct-trainer-textures-plus.pw.toml"
-hash = "8bd76c90d8c9b4d21e94bdb99ceee8e14d9a523b8e6cccf4ed64eaccdccc7852"
-metafile = true
-
-[[files]]
-file = "resourcepacks/simple-grass-flowers.pw.toml"
-hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
-metafile = true
-
-[[files]]
-file = "resourcepacks/steamon-trainers-resourcepack.pw.toml"
-hash = "66d5d29c22345aeb4c0eea29bf4755bbd77ec2aae0dae35166fe3732117bee56"
 metafile = true
 
 [[files]]
