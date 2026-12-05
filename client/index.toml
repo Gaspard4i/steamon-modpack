@@ -201,6 +201,10 @@ file = "config/ftbchecker.toml"
 hash = "e751812050f60d9ac1a212e027dfcee9ef35f1ad439831c95f9e7f1f10691bb1"
 
 [[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "cc13e70fab7639c7383915088da21575b343eccbc9f2619a6a13fba5f3f89f95"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "16b7475dd75cea90d7115a89d1e2483399432870de0b08cb77279e7708db4548"
 
@@ -254,7 +258,7 @@ hash = "ebdc35e452fb34d4fa30c2a2a48ab044abd29411bc1228db75c3c5d5b0af507e"
 
 [[files]]
 file = "config/mindfuldarkness-client.toml"
-hash = "2c671224b9f828b602d09010500d12ba7ea12844c2a585da77b82a9ce9d88d61"
+hash = "0588b3f08132e26dff7d04b09449a792711dd76f8e31c16839bcee8b2aa950e3"
 
 [[files]]
 file = "config/mythsandlegends/config.toml"
@@ -331,6 +335,18 @@ metafile = true
 file = "datapacks/steamon-trainers.pw.toml"
 hash = "3e6d7e89f1666d80a12897da04ce5f0624e500d37b41e0b869d8e538e67d9788"
 metafile = true
+
+[[files]]
+file = "datapacks/steamon-worldgen-fixes.zip"
+hash = "b35dcd82e0c5aa5a38e5fb1bb23397e43ce3f74ab7a8f31020a9626dc35337a7"
+
+[[files]]
+file = "datapacks/steamon-worldgen-fixes/data/biomeswevegone/worldgen/structure_set/ironwood_gour_plateau.json"
+hash = "4af14bd6739a3f35add5cdcab6123eebdd4a9fb8993c619945aabbae34b388d0"
+
+[[files]]
+file = "datapacks/steamon-worldgen-fixes/pack.mcmeta"
+hash = "87cabe67f7617334970c52b92d23829a740c3942f74ab988ad09b9c1f4ada462"
 
 [[files]]
 file = "mods/abyssal-decor.pw.toml"
@@ -1279,12 +1295,12 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "fa1710210e03d9416bf77c0ea7b72c904d63b77e82e50c9671d319d2112099ec"
+hash = "5aeda607ab89dd230c0bd680e646d40f47327193a97d798b41cdd27a2daff803"
 metafile = true
 
 [[files]]
 file = "mods/steamon-origin.pw.toml"
-hash = "edec573ba9dd7f5eface17edf99816f3b6801d266127b1e6787b0dc70810dd31"
+hash = "fc07b9e73de72574c69c88e71a9eb3b2dc9ea35b61adc35c4c7ffd476f19dbdf"
 metafile = true
 
 [[files]]

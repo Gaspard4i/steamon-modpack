@@ -25,7 +25,7 @@
 				{
 					id: "1111111111111124"
 					type: "command"
-					command: "/advancement grant @s only steamon:team/spark"
+					command: "/function steamoncore:wooloo/follow_spark"
 					permission_level: 2
 				}
 			]
@@ -45,7 +45,7 @@
 				{
 					id: "1111111111111125"
 					type: "command"
-					command: "/advancement grant @s only steamon:team/might"
+					command: "/function steamoncore:wooloo/follow_might"
 					permission_level: 2
 				}
 			]
@@ -65,7 +65,7 @@
 				{
 					id: "1111111111111126"
 					type: "command"
-					command: "/advancement grant @s only steamon:team/relic"
+					command: "/function steamoncore:wooloo/follow_relic"
 					permission_level: 2
 				}
 			]

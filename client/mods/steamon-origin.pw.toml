@@ -1,13 +1,13 @@
 name = "Steamon : Origin"
-filename = "steamon-origin-1.0.2.jar"
+filename = "steamon-origin-1.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iIHRMh7S/versions/hx6ItJnd/steamon-origin-1.0.2.jar"
+url = "https://cdn.modrinth.com/data/iIHRMh7S/versions/wNzTcboV/steamon-origin-1.0.3.jar"
 hash-format = "sha512"
-hash = "aa218cf05284bf6a127e0b97b5e300a8c4bf77eb6f5b4115a873770a17d13568b662ef31cc679a1ca3b49c98cfa27a5451f74ef47ea59dc9b4ae7a354d9d125c"
+hash = "5564cd68884eb849e42a200726e9f7ade4e6fe6510f8e6096264f619d5358a5eb7fb59f28395556f3afdd831f61880ce988af2ab7d4b78d286719d6263b777de"
 
 [update]
 [update.modrinth]
 mod-id = "iIHRMh7S"
-version = "hx6ItJnd"
+version = "wNzTcboV"
