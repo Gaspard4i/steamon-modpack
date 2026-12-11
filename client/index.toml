@@ -1028,6 +1028,11 @@ hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
 
 [[files]]
+file = "datapacks/steamon-no-turtles.pw.toml"
+hash = "08a69c76427180b335df16ad7debd581279c9f3846dac41a37d1b8899d82fab0"
+metafile = true
+
+[[files]]
 file = "datapacks/steamon-trainers.pw.toml"
 hash = "6ef7c9e45e04547b1c58619c1aabf0a2321d827de704c88db805efb09506b64b"
 metafile = true
@@ -1212,6 +1217,11 @@ metafile = true
 [[files]]
 file = "mods/catch-indicator.pw.toml"
 hash = "940f68ed490ebcf10e1e97521ef7c8a0ed7ea0425cbd74a4d0a63f24bdbe23af"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
