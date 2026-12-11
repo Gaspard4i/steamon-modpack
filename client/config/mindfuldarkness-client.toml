@@ -25,7 +25,7 @@ dark_mode_toggle_screens = "BOTH"
 #Default Value: [chat_screen.title, sign.edit, hanging_sign.edit, book.edit.title, book.view.title]
 font_color_blacklist = ["chat_screen.title", "sign.edit", "hanging_sign.edit", "book.edit.title", "book.view.title"]
 #Use a dark theme for the configuration screens.
-dark_theme = false
+dark_theme = true
 #Percentage of original interface brightness to apply.
 # Default: 0.5
 # Range: 0.0 ~ 1.0
