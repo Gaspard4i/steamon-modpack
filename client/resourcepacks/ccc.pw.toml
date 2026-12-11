@@ -1,0 +1,17 @@
+# Self-hosted port of the CCC resource pack (ComputerCraft Create textures)
+# to CC: Tweaked 1.122.0 / Minecraft 1.21.1. Upstream (sashakoshka/ccc) only
+# published up to CC: Tweaked ~1.100 / MC 1.20.1 and has been inactive since
+# July 2024, so a port was done and hosted here instead. PR open upstream:
+# https://github.com/sashakoshka/ccc/pull/6 (branch port-1.21.1,
+# Gaspard4i/ccc). See patches/ccc/DIAGNOSIS.md for the texture mapping
+# details. Licence CC BY-SA 4.0, credit to sashakoshka. Known upstream bug
+# carried over: lit wired modems (wired_modem_on, wired_modem_peripheral_on)
+# show a missing-texture checkerboard (upstream issue #3).
+name = "CCC (ComputerCraft Create textures, ported to 1.21.1)"
+filename = "ccc-1.21.1.zip"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/ccc/ccc-1.21.1.zip"
+hash-format = "sha512"
+hash = "2f91d99806153539aaaa22b193803807da4b13aac5d7876a1c230227cd861352a7dd49e3c956f0072dae94d473b85a4ade2253fd5dda78b8e9d16df0d2cd182d"
