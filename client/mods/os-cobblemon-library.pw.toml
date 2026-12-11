@@ -1,0 +1,13 @@
+name = "os-cobblemon-library"
+filename = "os-cobblemon-library-neoforge-1.7.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8hdkMUPs/versions/tpaR4hgi/os-cobblemon-library-neoforge-1.7.1.jar"
+hash-format = "sha512"
+hash = "de9842bc18710e686ecb303a8bfecd2e34490f43fcb7fcd31d05fe0d6301d25485066ff105c583917e59baa145ca28ff2a68b650f082034666af003537bce740"
+
+[update]
+[update.modrinth]
+mod-id = "8hdkMUPs"
+version = "tpaR4hgi"
