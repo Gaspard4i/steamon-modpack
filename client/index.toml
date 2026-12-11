@@ -1073,11 +1073,6 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
-file = "mods/applied-create.pw.toml"
-hash = "3bd87cccf0252580b6b7915f96bfb57af58ae169f8e327bf01cdcd3c548088ae"
-metafile = true
-
-[[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "0b00e3fcc86a4ab7744269fc576bb23180a29dc0e44954511907a8b5386e3f53"
 metafile = true
@@ -1923,11 +1918,6 @@ hash = "b3b444ca79a5786d5c7589a7119fcf4c3e4cf73c70860c17acb63c88fc06749a"
 metafile = true
 
 [[files]]
-file = "mods/simple-hats.pw.toml"
-hash = "b66eafdfececfbf620287485b229d72ae613dc4766e23879e590bb8508acfc4a"
-metafile = true
-
-[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "8eae737eb20a0488e9b57b6a59f0681d142732bcb22fc896ad4e5ff924ec5683"
 metafile = true
@@ -2125,6 +2115,11 @@ metafile = true
 [[files]]
 file = "mods/zambielib.pw.toml"
 hash = "2b81dc10e019213112cde02020e126fff8333c2c767ede68d40f812fcb5bd786"
+metafile = true
+
+[[files]]
+file = "resourcepacks/ccc.pw.toml"
+hash = "6760d0d82a01f1794bf6415b62d935b0d5dd2c6009e3710e579c037bcaae897d"
 metafile = true
 
 [[files]]
