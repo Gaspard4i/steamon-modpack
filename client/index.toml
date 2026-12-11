@@ -174,7 +174,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "c1b964c374018b56583d52beb8d787d3727c8d403e47a6f3f21faa9af19059a4"
+hash = "1f0feb847eb188d98e52efff9a82fa9db6bfd0ff11fad1d0ae05c845604495c8"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -2128,6 +2128,11 @@ hash = "2b81dc10e019213112cde02020e126fff8333c2c767ede68d40f812fcb5bd786"
 metafile = true
 
 [[files]]
+file = "resourcepacks/cobblemon-3d-pokenavs.pw.toml"
+hash = "7a4181d5f709d7c510bbae48910df19a2b082329727e48a28dc58b3aeb327a34"
+metafile = true
+
+[[files]]
 file = "resourcepacks/cobblemon-emissive-ores.pw.toml"
 hash = "ff320cd6d96b0c739a18af1220175c562b15b8c1114aae675718f12bbeee60df"
 metafile = true
@@ -2140,6 +2145,21 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
 hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-storages.pw.toml"
+hash = "4e069051ed9caad9723d82fac4c7dd195bf7ba313e3d34108a8ca6519ab889b0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/dinars-crafts-additions.pw.toml"
+hash = "e7d6b9fa4029b0b2e02dee119d35604adb8f8a11c0f47ee62f708e335a600f0c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/e19-cobblemon-minimap-icons.pw.toml"
+hash = "6429830f7e10c37979fc3b6cb1ff3aca349ab452de4bf53b15525ecb446734bc"
 metafile = true
 
 [[files]]
