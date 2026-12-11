@@ -174,7 +174,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "1f0feb847eb188d98e52efff9a82fa9db6bfd0ff11fad1d0ae05c845604495c8"
+hash = "f00ed70e5bdab8176d4928450d2ba187c830029f032e1d5e7f076c3c32e54df1"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -310,7 +310,7 @@ hash = "b8a81fe72de9c919106ee516ebd30cd73051cd486f7b2ec42fe40ef57736f21c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4713c78e4fd52732.snbt"
-hash = "9114db479443af6dc526f3c31ef46d3a0c7664b2855c8cab5253e02e3454c22e"
+hash = "beb4770776356d646295661d6e4c5cf627aae593b7fb3d4c803e1643e5258971"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/47b738f805128eb5.snbt"
@@ -386,7 +386,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2cc6354f35575003013981bb1a1dbd1f2343d3782fce8f5f58858cb2cac14cc0"
+hash = "baa57a88e751628dc66c4131be042ef64f452a1a6a13113844fb5879c0ea1989"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/009dacb1bf7bb7e7.snbt"
@@ -1979,7 +1979,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "3aea9b0c1ec2da797945f45cad63c0d705b2d1bb9a107ba6cf5ac6b395b4cc96"
+hash = "e3228a95f5a18ba6e60b82a56e12217e4d64d950453169a9bf692e4ed5f5ca30"
 metafile = true
 
 [[files]]
@@ -2115,6 +2115,11 @@ metafile = true
 [[files]]
 file = "mods/zambielib.pw.toml"
 hash = "2b81dc10e019213112cde02020e126fff8333c2c767ede68d40f812fcb5bd786"
+metafile = true
+
+[[files]]
+file = "resourcepacks/aether-regenerated.pw.toml"
+hash = "a71a4d2cb78c83f42c2f51a45ab82fa25eae220dfa8321c4fb69fbda6ad5b2b2"
 metafile = true
 
 [[files]]
