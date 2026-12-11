@@ -97,78 +97,6 @@ file = "config/customwindowtitle/icon.png"
 hash = "22905f5bbc736f874cee64e09ae3b1baf2b14d19922e8ff9c83441e4a74595e1"
 
 [[files]]
-file = "config/defaultoptions/extra/config/iris.properties"
-hash = "a89270b1eeef0ce86e0a88ef7799f257997cc804a23f88add8c77b3a701be4c2"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/lib/client.cfg"
-hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/lib/common.cfg"
-hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/lib/profiles/default.cfg"
-hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/lib/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/client.cfg"
-hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/common.cfg"
-hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/default_radar_categories_client.json"
-hash = "c63fa9862b71e4d7d39f0ba3c214ec8482c622d960574003eabe56dd021cbead"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/default_radar_categories_server.json"
-hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/profiles/default.cfg"
-hash = "a51ddc755c84743849b8bdbac5b14403bb60e53a5375bfbc3cd0d0038ac54a12"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
-hash = "91d179279d960ef0a142608d3ceccba5062f7461d11d0cfe3a4d4b067782c537"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/world-map/client.cfg"
-hash = "deece0fe0d29f2203a9699143a6209c451e91d7ecb799489c328b0d0fa31a90d"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/world-map/common.cfg"
-hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/world-map/profiles/default.cfg"
-hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaero/world-map/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
-
-[[files]]
-file = "config/defaultoptions/extra/config/xaerohud.txt"
-hash = "09dd38443a8f962f5c1b3d00f18ccc89144166a5b4c9933c293fc27950fb6c58"
-
-[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
@@ -937,6 +865,10 @@ file = "config/incontrol/spawn.json"
 hash = "5bb6db49ec0ea28c9ff86fdbcc6099fe010d2308aa4efbda25436f41fbfeb54b"
 
 [[files]]
+file = "config/iris.properties"
+hash = "a89270b1eeef0ce86e0a88ef7799f257997cc804a23f88add8c77b3a701be4c2"
+
+[[files]]
 file = "config/jei/blacklist.cfg"
 hash = "d6f232cfd57bb2dee13f1c83a947e87fa068977b07616a2e3834e2f0e53f3129"
 
@@ -954,7 +886,7 @@ hash = "ebdc35e452fb34d4fa30c2a2a48ab044abd29411bc1228db75c3c5d5b0af507e"
 
 [[files]]
 file = "config/mindfuldarkness-client.toml"
-hash = "99f5823908bb6f7958896e01aa2a25ffe12ec27f6fdd1a13c1716e26f6e97604"
+hash = "c7e2d6c81a4dddada46463a5f2f94fb94f6fff847d5d56bde0d472b8a453f6ec"
 
 [[files]]
 file = "config/mythsandlegends/config.toml"
@@ -965,8 +897,21 @@ file = "config/mythsandlegends/loot_tables_config.json"
 hash = "520bd88988fdaacd70de41dd6e83225beaf22e26741142b1d4a6813645ee160f"
 
 [[files]]
+file = "config/parcool-client.toml"
+hash = "71ab200a101d4d502e0243ffea7c323cdf7ab31e121f9ae0d123b5de7c544425"
+
+[[files]]
+file = "config/parcool-server.toml"
+hash = "a8ac0e5b755465edc7de1197430a49c471aaa465c774adbdf1e2f66321d77333"
+
+[[files]]
+file = "config/paxi/datapacks/steamon-trainers.pw.toml"
+hash = "6ef7c9e45e04547b1c58619c1aabf0a2321d827de704c88db805efb09506b64b"
+metafile = true
+
+[[files]]
 file = "config/rctmod-server.toml"
-hash = "e69a45842e82a70fb7ccea6bef0a23abb7c9e5ae13b8e9ef091b2bc6e76e3e26"
+hash = "02d35e73c3b64bd9c037ca5d634cc7c470c67ac9ade0ed26db79708c1a2d9f73"
 
 [[files]]
 file = "config/relics.yaml"
@@ -1013,6 +958,74 @@ file = "config/waystones-common.toml"
 hash = "54fc09c69f637a825b16f3c257111acc430e23e87d221a83367f5df6b5be6d94"
 
 [[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "c63fa9862b71e4d7d39f0ba3c214ec8482c622d960574003eabe56dd021cbead"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "a51ddc755c84743849b8bdbac5b14403bb60e53a5375bfbc3cd0d0038ac54a12"
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "91d179279d960ef0a142608d3ceccba5062f7461d11d0cfe3a4d4b067782c537"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "deece0fe0d29f2203a9699143a6209c451e91d7ecb799489c328b0d0fa31a90d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "09dd38443a8f962f5c1b3d00f18ccc89144166a5b4c9933c293fc27950fb6c58"
+
+[[files]]
 file = "datapacks/atm-x-msd.pw.toml"
 hash = "fac6c9eb2960e9655cad07351e3a3f3798097d68355580c98c827cdb642c6fd5"
 metafile = true
@@ -1020,11 +1033,6 @@ metafile = true
 [[files]]
 file = "datapacks/no-creeper-grief.pw.toml"
 hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
-metafile = true
-
-[[files]]
-file = "datapacks/steamon-trainers.pw.toml"
-hash = "6ef7c9e45e04547b1c58619c1aabf0a2321d827de704c88db805efb09506b64b"
 metafile = true
 
 [[files]]
@@ -1448,11 +1456,6 @@ hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
 metafile = true
 
 [[files]]
-file = "mods/default-options.pw.toml"
-hash = "16aa04ea994ad4259363094b8aabbe069435ae4ab666c27e1b11a0f20dd90c9c"
-metafile = true
-
-[[files]]
 file = "mods/dense-ores.pw.toml"
 hash = "c5160490ef9a20a1c72cb77b9e6d5020ed8ad6f4e85baa68d3901e9522e0c426"
 metafile = true
@@ -1555,11 +1558,6 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
-metafile = true
-
-[[files]]
-file = "mods/globalpacks.pw.toml"
-hash = "a7f2ae8ea415e95ce1a3518b66edcaf124d8903ff9101d07331f7fec92b3400f"
 metafile = true
 
 [[files]]
@@ -1843,6 +1841,11 @@ hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
+file = "mods/paxi.pw.toml"
+hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
+metafile = true
+
+[[files]]
 file = "mods/platform.pw.toml"
 hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
 metafile = true
@@ -1979,7 +1982,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "e3228a95f5a18ba6e60b82a56e12217e4d64d950453169a9bf692e4ed5f5ca30"
+hash = "8a47834ca40e9a3cb6f07a7b66fafe7d98679c55d70640dc117321f85a52f519"
 metafile = true
 
 [[files]]
