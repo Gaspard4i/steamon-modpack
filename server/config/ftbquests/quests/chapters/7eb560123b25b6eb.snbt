@@ -1,0 +1,366 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	default_quest_size: 1.1d
+	filename: "7eb560123b25b6eb"
+	group: "2ECC698678E35980"
+	icon: {
+		id: "minecraft:end_stone"
+	}
+	id: "7EB560123B25B6EB"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["668C2873761E2A38"]
+			hide_dependent_lines: true
+			id: "5A5AF9F5CD52DD9C"
+			rewards: [
+				{
+					id: "2D4A05A5BEB44875"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 3
+					id: "66C05059198659BB"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "799ECE415377020E"
+				type: "dimension"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69D9DBDF8BBF6199"]
+			id: "44A905FBC5D5195C"
+			rewards: [{
+				count: 5
+				id: "31A2926E14F60B9F"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "6EBA8AD8DCDAE03F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E073892B327473"]
+			id: "7D25C9ADEAA30EE2"
+			rewards: [{
+				count: 3
+				id: "54273666226F8709"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4AA99F147C43E441"
+				structure: "minecraft:end_city"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["7D25C9ADEAA30EE2"]
+			id: "0C228492D3E78F54"
+			rewards: [
+				{
+					count: 3
+					id: "5BBA3F2DC41ACAFE"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7EE49F4251654133"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "00B5606805D39900"
+				item: { count: 1, id: "minecraft:shulker_shell" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["7D25C9ADEAA30EE2"]
+			id: "72274EDB8E36A5BC"
+			rewards: [
+				{
+					count: 5
+					id: "088941C3C369A626"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "6FE29B0C2030DE02"
+					table_id: 2637162325257072229L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "31EE7FA2CF2B0096"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: -1.9d
+			y: 6.6d
+		}
+		{
+			id: "668C2873761E2A38"
+			rewards: [{
+				id: "10ABA279DC2751D2"
+				table_id: 7781010030527404748L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "3FAE4D8AF8945F6C"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: -7.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A5AF9F5CD52DD9C"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "69D9DBDF8BBF6199"
+			rewards: [{
+				id: "4829112C947F7B65"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "366768CFF31FE8FA"
+				type: "checkmark"
+			}]
+			x: -1.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A5AF9F5CD52DD9C"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "14E073892B327473"
+			rewards: [{
+				id: "7757E0969F589DCF"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2FA4562ADDBDE8E0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["44A905FBC5D5195C"]
+			id: "4CB891271B240E21"
+			rewards: [{
+				id: "33F1E56B15907D86"
+				table_id: 2637162325257072229L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "03DBFB346C007F8B"
+				item: { count: 1, id: "minecraft:dragon_breath" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44A905FBC5D5195C"]
+			id: "08C01062A8E18136"
+			rewards: [
+				{
+					id: "7ABC29481C140545"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "19A9DD1EB39BA8CE"
+					table_id: 2637162325257072229L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "5EEBAEBD91AC1006"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E073892B327473"]
+			id: "6E289C295E9F07BA"
+			rewards: [{
+				id: "120F46ED0122BFDA"
+				table_id: 7781010030527404748L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "4D87D24D6944F4FD"
+				item: { count: 1, id: "minecraft:chorus_fruit" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.9d
+		}
+		{
+			dependencies: ["14E073892B327473"]
+			id: "5D251289D2B7597E"
+			rewards: [{
+				id: "1B2339BFFF5A18F3"
+				table_id: 7781010030527404748L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				count: 16L
+				id: "6BF1B0520952B900"
+				item: { count: 1, id: "minecraft:purpur_block" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 6.6d
+		}
+		{
+			dependencies: ["14E073892B327473"]
+			id: "023BF38D06C85848"
+			rewards: [
+				{
+					id: "33B9D553CF98FCE8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "08B568E762FFC3A7"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "7F8B7F8D1A691E09"
+				type: "kill"
+				value: 10L
+			}]
+			x: 1.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["6E289C295E9F07BA"]
+			id: "229F8CC382461683"
+			rewards: [{
+				id: "6CFEA5D0A10EDDE8"
+				table_id: 2637162325257072229L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "1A68A998456A18CA"
+				item: { count: 1, id: "minecraft:end_rod" }
+				type: "item"
+			}]
+			x: -2.9d
+			y: 4.9d
+		}
+		{
+			dependencies: ["5A5AF9F5CD52DD9C"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "65B629773211F339"
+			rewards: [{
+				id: "0A04BF261AB7C531"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0E45DAA250A9018E"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65B629773211F339"]
+			id: "3BFD02E24806795E"
+			rewards: [
+				{
+					id: "701DC41F00558A40"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "73E2960764C43AEC"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "0EF0675D2D9FCD65"
+				structure: "steamon_wilds:shipwreck_coves/crashed_ender_shipwreck_cove"
+				type: "structure"
+			}]
+			x: 7.7d
+			y: 0.0d
+		}
+	]
+}

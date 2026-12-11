@@ -1,0 +1,180 @@
+{
+	icon: {
+		id: "cobblemon:potion"
+	}
+	id: "39C0F3992D7B19EC"
+	loot_size: 1
+	order_index: 44
+	rewards: [
+		{
+			count: 3
+			id: "158C1AB219483A86"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0B2C9B46E0AEAB8E"
+			item: {
+				count: 1
+				id: "cobblemon:full_restore"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "590A5826439CA7A6"
+			item: {
+				count: 1
+				id: "cobblemon:energy_root"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "408A9B17FAB84E1C"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6A4A4A813151EE56"
+			item: {
+				count: 1
+				id: "cobblemon:max_elixir"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "72083314E0AEF84D"
+			item: {
+				count: 1
+				id: "cobblemon:berry_juice"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4D5038EE08C2F775"
+			item: {
+				count: 1
+				id: "cobblemon:aprijuice_pink"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "32AD79C6838F6771"
+			item: {
+				count: 1
+				id: "cobblemon:x_attack"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "3412C75DCFAB9A2E"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "44107A45F5C46949"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "7D93E56896A0210F"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "42ABB2A3079F1FCD"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "0A1903197C1C81DF"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "73BAAD7D6526817D"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "02A05D831C122596"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6F3539A9CC4107B8"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "0B84B3D03619C8AA"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "5FFC803132B4187A"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "0B18662561D63AE5"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

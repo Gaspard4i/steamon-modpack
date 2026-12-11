@@ -1,0 +1,197 @@
+{
+	icon: {
+		id: "farmersdelight:cutting_board"
+	}
+	id: "253457A8F510B1E6"
+	loot_size: 1
+	order_index: 47
+	rewards: [
+		{
+			count: 3
+			id: "34C57C3EB55331C9"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "384490BA1A86BC32"
+			item: {
+				count: 1
+				id: "farmersdelight:flint_knife"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0045B5EF20622E9D"
+			item: {
+				count: 1
+				id: "farmersdelight:netherite_knife"
+			}
+		}
+		{
+			count: 3
+			id: "57938B96DF929221"
+			item: {
+				count: 1
+				id: "farmersdelight:safety_net"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "065E86B14AA3BF9A"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "5E0230CACB50B827"
+			item: {
+				count: 1
+				id: "farmersdelight:organic_compost"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "4416677F2FFD4DBA"
+			item: {
+				count: 1
+				id: "farmersdelight:wild_cabbages"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "69DD9C8DD991E594"
+			item: {
+				count: 1
+				id: "farmersdelight:bacon_and_eggs"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "50211B7B5E5202F7"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "310634A6C2CF9BFB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "788CC08EA8615374"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "1D7C06D8EE11125B"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "65DE14048771681E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2FA1B5EA0318A46B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "6A073A380D5B75C8"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "530638CF53736DD2"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "30CA346D09DCD0AD"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "208F8213D6E8C735"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "585E0D9A8B2128CA"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "47288F7ADA4B4705"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "0258C89D1F9FCA2C"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

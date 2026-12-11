@@ -1,0 +1,936 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	default_quest_size: 1.1d
+	filename: "5489130160cbebaf"
+	group: "5E3D87A8BF2CE9FA"
+	icon: {
+		id: "artifacts:cloud_in_a_bottle"
+	}
+	id: "5489130160CBEBAF"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:cowboy_hat"
+			}
+			id: "1C9D5E0834E4C8B1"
+			rewards: [
+				{
+					count: 3
+					id: "7E6C93B184E8BE33"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "414E8913BF758441"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "32BF80D260124AF4"
+				item: { count: 1, id: "artifacts:cowboy_hat" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:anglers_hat"
+			}
+			id: "6FCEAC4188D0FBDD"
+			rewards: [
+				{
+					count: 3
+					id: "2D2C7BBA1D304F33"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "215DDDBE8884B606"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "436531FAA5146508"
+				item: { count: 1, id: "artifacts:anglers_hat" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:night_vision_goggles"
+			}
+			id: "55927093CB929B68"
+			rewards: [
+				{
+					count: 3
+					id: "125DC65ABB4C08AC"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "745F67D610214D99"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6736C4083FA7152F"
+				item: { count: 1, id: "artifacts:night_vision_goggles" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			id: "7C9D1B7A9B8E3E16"
+			rewards: [
+				{
+					count: 3
+					id: "7A6BDB59F23FE76C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "671A187D99E5D86B"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B6CC1C45B164492"
+				item: { count: 1, id: "artifacts:running_shoes" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:bunny_hoppers"
+			}
+			id: "6C7428F4DC779350"
+			rewards: [
+				{
+					count: 3
+					id: "298826033462E05B"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "4DE2EB891A9332D2"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0F8B526D8187DADF"
+				item: { count: 1, id: "artifacts:bunny_hoppers" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: 1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:flippers"
+			}
+			id: "14F2ABDD53377563"
+			rewards: [
+				{
+					count: 3
+					id: "3D74A143E41721A7"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "360226071F782638"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4A5CE12E51A5103C"
+				item: { count: 1, id: "artifacts:flippers" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:aqua_dashers"
+			}
+			id: "50648945502E90CF"
+			rewards: [
+				{
+					count: 3
+					id: "3F7421A5E95F7E15"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "58A7BFA044E06C24"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "262CD6B91D52E401"
+				item: { count: 1, id: "artifacts:aqua_dashers" }
+				type: "item"
+			}]
+			x: -3.4d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:rooted_boots"
+			}
+			id: "3A2925B4472D4FC5"
+			rewards: [
+				{
+					count: 3
+					id: "24C74156FB6C7219"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "65C1E1BCB6402463"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3B1E543660C5400C"
+				item: { count: 1, id: "artifacts:rooted_boots" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:kitty_slippers"
+			}
+			id: "721736AF594100F3"
+			rewards: [
+				{
+					count: 3
+					id: "794D14583B6805D2"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "392674F8216CA427"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "438811412351648A"
+				item: { count: 1, id: "artifacts:kitty_slippers" }
+				type: "item"
+			}]
+			x: 3.4d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			id: "53A11C1FCFBDC764"
+			rewards: [
+				{
+					count: 3
+					id: "58C2BDB6E0391468"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "49E917B321FDE97D"
+					table_id: 7631527828529494352L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0E681AA15A2F9051"
+				item: { count: 1, id: "artifacts:cloud_in_a_bottle" }
+				type: "item"
+			}]
+			x: 3.4d
+			y: 1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:helium_flamingo"
+			}
+			id: "68BA299B3DB8FE93"
+			rewards: [
+				{
+					count: 3
+					id: "583BB975CF3B2B42"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3D119918829D493E"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "09016B1592E743FB"
+				item: { count: 1, id: "artifacts:helium_flamingo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:digging_claws"
+			}
+			id: "1F0BFA743C02DB3A"
+			rewards: [
+				{
+					count: 3
+					id: "218701BFC495FE40"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "18246AE5DE1F973A"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6565A42060FC71C1"
+				item: { count: 1, id: "artifacts:digging_claws" }
+				type: "item"
+			}]
+			x: -3.4d
+			y: 1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:feral_claws"
+			}
+			id: "3C0CC7CB3B1E09CB"
+			rewards: [
+				{
+					count: 3
+					id: "705D9390DE48AC3F"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7952E135C080E1B3"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "59DA609AE18E5F87"
+				item: { count: 1, id: "artifacts:feral_claws" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:power_glove"
+			}
+			id: "32263360FCA43301"
+			rewards: [
+				{
+					count: 3
+					id: "3F336D7EA223F148"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7FE8A1B5EEC4D748"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2EB7561029F6F533"
+				item: { count: 1, id: "artifacts:power_glove" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:fire_gauntlet"
+			}
+			id: "448C578002FE0C80"
+			rewards: [
+				{
+					count: 3
+					id: "5CAF08F8F117537C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "436D1648616519F7"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6CD597BE01AAA654"
+				item: { count: 1, id: "artifacts:fire_gauntlet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:pickaxe_heater"
+			}
+			id: "327002B51120A4D9"
+			rewards: [
+				{
+					count: 3
+					id: "15772C7F39218BEE"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "47E8A399CFA7475C"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0A7345B556DA67DE"
+				item: { count: 1, id: "artifacts:pickaxe_heater" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:flame_pendant"
+			}
+			id: "7390C9B7246EA6F3"
+			rewards: [
+				{
+					count: 3
+					id: "12D3D264E1023546"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "2D4CDF7D5B95D298"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7FB64DAD962C82EF"
+				item: { count: 1, id: "artifacts:flame_pendant" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:cross_necklace"
+			}
+			id: "6F2C417F7A41CFA3"
+			rewards: [
+				{
+					count: 3
+					id: "32D23D4E0D412AA0"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "21E10AE0186F116B"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6A565EC10E4C12E2"
+				item: { count: 1, id: "artifacts:cross_necklace" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:crystal_heart"
+			}
+			id: "377EDAD13DBCFD10"
+			rewards: [
+				{
+					count: 3
+					id: "5CCA912DE06E755A"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "1D547A9E859BAE3B"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "25D20B4BF1AE75ED"
+				item: { count: 1, id: "artifacts:crystal_heart" }
+				type: "item"
+			}]
+			x: -5.6d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:panic_necklace"
+			}
+			id: "00D8BC6DD5B8B9E9"
+			rewards: [
+				{
+					count: 3
+					id: "0D71FA57E0467394"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "16EE5EC2BF062E67"
+					table_id: 7275585690563592678L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "23F563551A7BEAD5"
+				item: { count: 1, id: "artifacts:panic_necklace" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:obsidian_skull"
+			}
+			id: "0C7D2AA671F44390"
+			rewards: [
+				{
+					count: 3
+					id: "04880E9EEA000342"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "27230F45CC640358"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "43F843A4DFDEB9D5"
+				item: { count: 1, id: "artifacts:obsidian_skull" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: -5.8d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:antidote_vessel"
+			}
+			id: "406BD9F54CD955A0"
+			rewards: [
+				{
+					count: 3
+					id: "6EAD0F5438D6E4AA"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5A243994079C4D2F"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "05507B0E4C4B1CE4"
+				item: { count: 1, id: "artifacts:antidote_vessel" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: -5.8d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:charm_of_sinking"
+			}
+			id: "3DD4F37015D62988"
+			rewards: [
+				{
+					count: 3
+					id: "47EBCBA25A304177"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "57C1774371135249"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2A90DE1D9C8D0131"
+				item: { count: 1, id: "artifacts:charm_of_sinking" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:lucky_scarf"
+			}
+			id: "491E130E8BA6430D"
+			rewards: [
+				{
+					count: 3
+					id: "0860EE4158BAFCE8"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "55699F15B544E7D5"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2B26378D0BB1ACCF"
+				item: { count: 1, id: "artifacts:lucky_scarf" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:golden_hook"
+			}
+			id: "6E59B5747ED266B2"
+			rewards: [
+				{
+					count: 3
+					id: "652704116E6D50F7"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5FC9A2B61CB9FBAE"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "460A2B33A2F9CFE1"
+				item: { count: 1, id: "artifacts:golden_hook" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 1.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:eternal_steak"
+			}
+			id: "780108061ABD74B3"
+			rewards: [
+				{
+					count: 3
+					id: "384DF41E8CAC8CEA"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3022E710AA19E93E"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4355381BB5566441"
+				item: { count: 1, id: "artifacts:eternal_steak" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:everlasting_beef"
+			}
+			id: "6D8BA447B116A596"
+			rewards: [
+				{
+					count: 3
+					id: "242980D31748C1F2"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "4E216B5376FB4CE9"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "25DF40B3306C6B65"
+				item: { count: 1, id: "artifacts:everlasting_beef" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 5.8d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:onion_ring"
+			}
+			id: "77CDD423DA14D680"
+			rewards: [
+				{
+					count: 3
+					id: "6407AC3B4960A00D"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "329444955FCD907C"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "127F0D2B3007424F"
+				item: { count: 1, id: "artifacts:onion_ring" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: 5.8d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:pocket_piston"
+			}
+			id: "35AB7527BCE0022E"
+			rewards: [
+				{
+					count: 3
+					id: "6887C8A27E44AC97"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "70C1881BC3F1EA13"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "632BF88454D83E57"
+				item: { count: 1, id: "artifacts:pocket_piston" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.9d
+		}
+		{
+			dependencies: ["37DE7FBC18A5A39B"]
+			icon: {
+				id: "artifacts:scarf_of_invisibility"
+			}
+			id: "21954A978B94D208"
+			rewards: [
+				{
+					count: 3
+					id: "5EAD028763240E49"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7B4E09F11B765214"
+					table_id: 9155013149842092232L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3CD79BB975AE0D7E"
+				item: { count: 1, id: "artifacts:scarf_of_invisibility" }
+				type: "item"
+			}]
+			x: -5.6d
+			y: 1.9d
+		}
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "artifacts:cowboy_hat"
+			}
+			id: "37DE7FBC18A5A39B"
+			rewards: [{
+				id: "28CAF301659F7186"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "68D06ECB73EE0E26"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

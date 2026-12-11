@@ -1,2080 +1,2286 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	hide_quest_until_deps_visible: true
 	filename: "1111111111111003"
 	group: "2222222222222201"
-	icon: { id: "cobblemon:relic_coin_pouch" }
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		id: "cobblemon:relic_coin_pouch"
+	}
 	id: "1111111111111003"
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			id: "9999999999999903"
-			dependencies: ["1111111111111103"]
-			x: -2.0d
-			y: -2.0d
-			tasks: [
-				{
-					id: "9999999999999913"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		}
-		// AUTO-GENERATED talk quests, see tools/generate_talk_quests.py
-		{
-			id: "9DCAAE304CB77F50"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8E7FC2AF2779FC45"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "17DBD59A48B83FD2"
-			dependencies: ["1111111111111103", "9DCAAE304CB77F50"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "DC327D1CEB2F473D"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C8A7BAECCF5D0DA7"
-			dependencies: ["1111111111111103", "17DBD59A48B83FD2"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "6BF46DE80C89DE53"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "3DC4AE75AB98349D"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "6ABEA9AEFD742074"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "4BB21B042C735B21"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "CD67FBC34574567C"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5900A712D9368741"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8D2EE6215C3C4452"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "EB4648E917673A7E"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "80AE7E0B017986B0"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E0F83D3FE5C5504F"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AC96C343D2348E83"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C8199E30348FEFC4"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "637073F3042D5307"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D2E6555DCD8246D4"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "71BD9DB824A0C86B"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "068A7C3635201016"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E785133467761A29"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AD87A95439981A1B"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "652A0C02573619BF"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "56D66766BA4EBC94"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "052D4C06E8927A06"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A7E106619110C493"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AE899D73B06989CB"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "9A53F3353CF205A6"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9F469748F466FEFE"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "48C368E9BBE8C776"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "D8D3B6C77AB591E0"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F00067B690135930"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "92BA825D2CCDEE54"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "99BA50C4E2FD9FC4"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "1F4938A2E3467F98"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BCB915FF86D12209"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3934187EF2EB6829"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D66A029507C3C7D2"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "213065FE4CF71602"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "58EDA914EF4737E7"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "316BD559EE6EBF80"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "72A29B4BF3A823EA"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E4FA5AF959575019"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5936218E9C6E4940"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "934732439AEFD9FD"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "ADA8492903D11D4C"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "017D8653E15F680A"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "19EDAF4945323990"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0DD5E33D6C916C81"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "402308018C4B1A3B"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "197E177338E0A08D"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "6487439920C1C45B"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "2010DC16339E4AB9"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D838206A070744F7"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "D35F319C7EB78BEE"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0A433AFA9307FC4F"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "74D2D24DC6F7B481"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "1527A13EAAC3FCFB"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9AD6D6B22FB1212A"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5CB567F90FEDD6DB"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "FCCDB8278B500069"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "8479A27BEAA1E523"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "53966CB078AD7795"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "086884734DEEDD23"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B2E617A0C5AA5CA5"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "7E1A118D96F43923"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "36F7D09674F41294"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5B64E6977A705977"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B0EA3E5C87932382"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E572E6C2C494B206"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8098949C426DE590"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C7BCFBA3916BEC2F"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0153DD4032146129"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "27FADBE9023F378A"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "789C0371C3830D33"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FA6AE9DEF3863DFE"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9AA985D2BE61E2CB"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "852164042225761E"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "EC38EFF9BC6C90B0"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "64A61B6C7A70F478"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "077F56911E1048C7"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C039C20654FEE6B7"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "6AE49B6E250E5EB7"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FD1E3218B71EED46"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "EBF148B9F35CF699"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F4052670A05BD99E"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4CD40FFE5AB728E2"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D43DBFA3B0125406"
-			dependencies: ["1111111111111103", "C8A7BAECCF5D0DA7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "77A7728CA97BF46B"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "17A0B84BF4F0606A"
-			dependencies: ["1111111111111103", "D43DBFA3B0125406"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B555D28BE5073050"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E23AA0515A9C27FF"
-			dependencies: ["1111111111111103", "17A0B84BF4F0606A"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "921CDA63E4635146"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "9689F620C424B9F7"
-			dependencies: ["1111111111111103", "E23AA0515A9C27FF"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E26C87777B6261A3"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "7CB66D4AA4785086"
-			dependencies: ["1111111111111103", "9689F620C424B9F7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "A04F1424B0DA1628"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "9481F06B6B89557A"
-			dependencies: ["1111111111111103", "7CB66D4AA4785086"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "2598DFD43672EF53"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "9537B6A4E80EAF4D"
-			dependencies: ["1111111111111103", "9481F06B6B89557A"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AB5BC3A1EC50B021"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "6EA98D31258F0EEB"
-			dependencies: ["1111111111111103", "9537B6A4E80EAF4D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "692673B9F7F87CC3"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "6BF35EF0B52C1F81"
-			dependencies: ["1111111111111103", "6EA98D31258F0EEB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AC94541A0C12D6CC"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FAA1A92563A5B6B7"
-			dependencies: ["1111111111111103", "6BF35EF0B52C1F81"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "A225F8113801CD62"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D55B660310BE1A40"
-			dependencies: ["1111111111111103", "FAA1A92563A5B6B7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9B69CE52E792C832"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C9F19C8B32C2DDF2"
-			dependencies: ["1111111111111103", "D55B660310BE1A40"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9A59C74E2B5B68C2"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "DDE69A8949B26A26"
-			dependencies: ["1111111111111103", "C9F19C8B32C2DDF2"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "A401E9BFC9E63656"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "20DDFE4D21EB1F0C"
-			dependencies: ["1111111111111103", "DDE69A8949B26A26"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "869A7C91C1F3CB66"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FCED837BB750C27C"
-			dependencies: ["1111111111111103", "20DDFE4D21EB1F0C"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3E5254ABE4CFD1D2"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "8DABFEA0DB643B58"
-			dependencies: ["1111111111111103", "FCED837BB750C27C"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "7FB0BC569C154C23"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F794E8E19E08A08D"
-			dependencies: ["1111111111111103", "8DABFEA0DB643B58"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F074CC6C971308D9"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FAB3AE8A7D52CAE4"
-			dependencies: ["1111111111111103", "F794E8E19E08A08D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B18F5B57EB31DF6A"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "3A6C6515762456E3"
-			dependencies: ["1111111111111103", "FAB3AE8A7D52CAE4"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "1904EDFD39CADBFF"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "40EF75B5B371036C"
-			dependencies: ["1111111111111103", "3A6C6515762456E3"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3A88549A4EA4B3C2"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "63EBFFBE42715E5E"
-			dependencies: ["1111111111111103", "40EF75B5B371036C"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "C3E085495D099466"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AC318F9DED25F646"
-			dependencies: ["1111111111111103", "63EBFFBE42715E5E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "DB520FDCF6615BB9"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "016A5B6D6B77AAC4"
-			dependencies: ["1111111111111103", "AC318F9DED25F646"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "C5CBD72A637DD179"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "4A96F68CBD769FE4"
-			dependencies: ["1111111111111103", "016A5B6D6B77AAC4"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "616A57117DB0C836"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0D5AC8313656169E"
-			dependencies: ["1111111111111103", "4A96F68CBD769FE4"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "CD5D8CBCCEC6D72D"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "91A434D89A7FA69C"
-			dependencies: ["1111111111111103", "0D5AC8313656169E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "6DD5644557B4856A"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "8148212AD82993D7"
-			dependencies: ["1111111111111103", "91A434D89A7FA69C"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9A04A2FDD37BC545"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "75FE7B1601464E73"
-			dependencies: ["1111111111111103", "8148212AD82993D7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "1A6A3CB51F5A2C93"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "277F3E9F1E251F85"
-			dependencies: ["1111111111111103", "75FE7B1601464E73"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "07F000ACA72C201F"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C075FCFE16DDB490"
-			dependencies: ["1111111111111103", "277F3E9F1E251F85"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9972CD4AAA67CAD4"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "7E453507BABEEFE9"
-			dependencies: ["1111111111111103", "C075FCFE16DDB490"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4639AFECB9B1E091"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "39A87F83CDF083E8"
-			dependencies: ["1111111111111103", "7E453507BABEEFE9"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "D7237498BC688BF6"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "4D1F63F7E2A1B984"
-			dependencies: ["1111111111111103", "39A87F83CDF083E8"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "83451862AE3C065F"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F57A51152CE24EE5"
-			dependencies: ["1111111111111103", "4D1F63F7E2A1B984"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "2365F64346895ADF"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0669246ABC3589C7"
-			dependencies: ["1111111111111103", "F57A51152CE24EE5"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "D194149C8EDDE9BD"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0DE11B2769E88562"
-			dependencies: ["1111111111111103", "0669246ABC3589C7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F928B4746C9977AB"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C3C471961E14327F"
-			dependencies: ["1111111111111103", "0DE11B2769E88562"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E07352F3C42EF6AA"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5F8C16A347F16828"
-			dependencies: ["1111111111111103", "C3C471961E14327F"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "61D22B6B75F08D21"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "74F340F3945C6893"
-			dependencies: ["1111111111111103", "5F8C16A347F16828"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "32850990C0B0028B"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BDBB1F76EA46594E"
-			dependencies: ["1111111111111103", "74F340F3945C6893"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9030BB403AACF47D"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A6DB01F223437BE0"
-			dependencies: ["1111111111111103", "BDBB1F76EA46594E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F2925B8541991A2E"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BD2BD8FCC934F39E"
-			dependencies: ["1111111111111103", "A6DB01F223437BE0"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E737072F278F8877"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "2242B8019CA56A36"
-			dependencies: ["1111111111111103", "BD2BD8FCC934F39E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "17B171AEBDDA25F3"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0DD835E0962A5A36"
-			dependencies: ["1111111111111103", "2242B8019CA56A36"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "168F029F33DC6207"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E62CD90EAC343E43"
-			dependencies: ["1111111111111103", "0DD835E0962A5A36"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F3C2A72D75EAD928"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C707F6F27F85862D"
-			dependencies: ["1111111111111103", "E62CD90EAC343E43"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4ED4766F6E114068"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "2D633919E58EA4E2"
-			dependencies: ["1111111111111103", "C707F6F27F85862D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "BD76DBEAEEC7A781"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F448C7977BBC52F2"
-			dependencies: ["1111111111111103", "2D633919E58EA4E2"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8FA2EDCB8C419249"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "ED00040B03AD4199"
-			dependencies: ["1111111111111103", "F448C7977BBC52F2"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "82E9E672F483324A"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "343224351643FB8F"
-			dependencies: ["1111111111111103", "ED00040B03AD4199"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8FC2E1C7D085D95C"
-					type: "checkmark"
-				}
-			]
-			rewards: [ ]
-		}
-		// END AUTO-GENERATED talk quests
-		// AUTO-GENERATED trainer quests, see tools/generate_team_quests.py
-		{
+			dependencies: ["4583C55E7186BDD2"]
 			id: "4DEEA9A50958C9AC"
-			dependencies: ["1111111111111103"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
+			rewards: [
 				{
-					id: "9C58E684BF164607"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_cleo_marchetti_01"
+					id: "16FC5F2810005BA8"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5D1C440DC003F437"
+					table_id: 1531475423100797602L
+					type: "random"
 				}
 			]
-			rewards: [ ]
-		},
-		{
-			id: "1FD12A2476BEB4DA"
-			dependencies: ["1111111111111103", "4DEEA9A50958C9AC"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "35403A2DEB60ABD1"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "52F2FFDF0736E35B"
-			dependencies: ["1111111111111103", "1FD12A2476BEB4DA"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4342A84EF5D23D1F"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_jax_mercer_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "83EDDA96BD4DD6D4"
-			dependencies: ["1111111111111103", "52F2FFDF0736E35B"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "2A08CFDAA4F0CAC6"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_marlo_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "220DDF8AD5B03EFA"
-			dependencies: ["1111111111111103", "83EDDA96BD4DD6D4"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "C30B30251898FC49"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_captain_pell_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "39A3B5FF0A74DCB5"
-			dependencies: ["1111111111111103", "220DDF8AD5B03EFA"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "FC722B789221EB4D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_ranger_isa_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A8B84FBB0F8FB357"
-			dependencies: ["1111111111111103", "39A3B5FF0A74DCB5"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "65D10CCD8D14FCC1"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_wanda_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C9CEA33CCA421E0C"
-			dependencies: ["1111111111111103", "A8B84FBB0F8FB357"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B599BADDE4D72E6B"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_king_of_the_wooloo_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "27E36FDD96F17F76"
-			dependencies: ["1111111111111103", "C9CEA33CCA421E0C"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "A537DA92320B2262"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_sael_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "8C1A2B88C931AA29"
-			dependencies: ["1111111111111103", "27E36FDD96F17F76"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "597D559EAAB1E0FD"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dr_amara_eze_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "10D1785D31A84967"
-			dependencies: ["1111111111111103", "8C1A2B88C931AA29"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "FEEF9564778859CA"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_maren_solberg_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E48467EF5724A37D"
-			dependencies: ["1111111111111103", "10D1785D31A84967"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4825E1AC4DC21B9D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A228D12CF91CF1F7"
-			dependencies: ["1111111111111103", "E48467EF5724A37D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "994C1A16FF389A4D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dax_moreau_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "3418860D26310BFF"
-			dependencies: ["1111111111111103", "A228D12CF91CF1F7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "111C14F24EA942F4"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_kitu_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AE60AA0E0190BBAC"
-			dependencies: ["1111111111111103", "3418860D26310BFF"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F2E9D7CCD3AC603D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_brann_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5C7B8743E07FF49F"
-			dependencies: ["1111111111111103", "AE60AA0E0190BBAC"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "76653BB4CAC082B8"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_pertinax_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E786286F62F0C7D9"
-			dependencies: ["1111111111111103", "5C7B8743E07FF49F"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0B22F2A3556DEE7B"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_ekayon_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "38F37CF77CA6ACD0"
-			dependencies: ["1111111111111103", "E786286F62F0C7D9"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4A03D994491298B7"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_elder_pax_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AC157645F04494C0"
-			dependencies: ["1111111111111103", "38F37CF77CA6ACD0"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0013F97290745D24"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_03"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "420FB76655B44EC5"
-			dependencies: ["1111111111111103", "AC157645F04494C0"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "B7BCF7E028119639"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dax_moreau_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F2525C644D682329"
-			dependencies: ["1111111111111103", "420FB76655B44EC5"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "EF00C8051A793ED3"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_prof_anselm_dray_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AE03E55A2AF6E6A9"
-			dependencies: ["1111111111111103", "F2525C644D682329"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "DD2FBBE72DEE21FA"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_zuri_nakamura_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0A4E22704B5CE976"
-			dependencies: ["1111111111111103", "AE03E55A2AF6E6A9"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "C41B9EED47E632B8"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_digger_holt_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "61D9B30A49FE5039"
-			dependencies: ["1111111111111103", "0A4E22704B5CE976"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3AB2E072B775821D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_hacker_nox_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "2B77FAED144BE6EB"
-			dependencies: ["1111111111111103", "61D9B30A49FE5039"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "DFE7FEEE2C5013C5"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_raider_wren_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "CE34F7905BA2A25E"
-			dependencies: ["1111111111111103", "2B77FAED144BE6EB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "99DA23533EB0818A"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_ophelia_crane_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A2886C35EAD9951A"
-			dependencies: ["1111111111111103", "CE34F7905BA2A25E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E7DA1E5DA8063A38"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_silas_rook_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BE7C58ED97F28BBD"
-			dependencies: ["1111111111111103", "A2886C35EAD9951A"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "869CC595DE1BDDB5"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_vex_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "F07B14822F152BFB"
-			dependencies: ["1111111111111103", "BE7C58ED97F28BBD"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "EBD596FC34C9D10A"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_pike_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "74C42256E8210737"
-			dependencies: ["1111111111111103", "F07B14822F152BFB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "86D2F1185FC2A364"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_sable_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "50AD09464D591270"
-			dependencies: ["1111111111111103", "74C42256E8210737"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E9008A5596A28182"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_quill_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "7D4BA8E02DC5F8B8"
-			dependencies: ["1111111111111103", "50AD09464D591270"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "C84967A80BDB11F2"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_ash_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BB8B7E7090F99336"
-			dependencies: ["1111111111111103", "7D4BA8E02DC5F8B8"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9AFA10164D6522D5"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_flare_grunt_dross_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "533B0D43177165C0"
-			dependencies: ["1111111111111103", "BB8B7E7090F99336"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0C3A4656499D947E"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dr_mordecai_vane_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "2BC9CD4D936F95AB"
-			dependencies: ["1111111111111103", "533B0D43177165C0"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "1914FBB5C00B334D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_a_z_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E97A82637B0F1D5E"
-			dependencies: ["1111111111111103", "2BC9CD4D936F95AB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8A25BAFE0134FCE9"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_tilda_rowe_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E416D574137D582B"
-			dependencies: ["1111111111111103", "E97A82637B0F1D5E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "A03CEA4E1A5AAF50"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_04"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "A11C3331EB4DFC96"
-			dependencies: ["1111111111111103", "E416D574137D582B"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "E862878977E05897"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dax_moreau_03"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "9ED7FD433A59B8F7"
-			dependencies: ["1111111111111103", "A11C3331EB4DFC96"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "07C062FF3B11CFAF"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_05"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "DB3737C3C942AA16"
-			dependencies: ["1111111111111103", "9ED7FD433A59B8F7"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "8F9F629D74F9DDE1"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dax_moreau_04"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "B565A4C89D93502E"
-			dependencies: ["1111111111111103", "DB3737C3C942AA16"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3E00F506744744E9"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_ophelia_crane_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C314490AAB09B905"
-			dependencies: ["1111111111111103", "B565A4C89D93502E"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0C0B0877C1D11425"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_silas_rook_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "288F0962DD6DBA1D"
-			dependencies: ["1111111111111103", "C314490AAB09B905"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "834B3DDA9649EC97"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_lysandre_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "D640DFB14F5EEF80"
-			dependencies: ["1111111111111103", "288F0962DD6DBA1D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AAE0BE8167DA9917"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_lysandre_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "AF0A0BAE412DDEF4"
-			dependencies: ["1111111111111103", "D640DFB14F5EEF80"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "33AC9C2664523484"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_a_z_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "2019FB6F20DEEE0B"
-			dependencies: ["1111111111111103", "AF0A0BAE412DDEF4"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "DEB0146446BDD075"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_king_of_the_wooloo_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "3A389AAF2CD24470"
-			dependencies: ["1111111111111103", "2019FB6F20DEEE0B"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4A7A727DD5F43F55"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_marlo_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "FA0943CDAE2F0E78"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "0F10573F1293FA7C"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_sergeant_elara_brandt_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "0DA2D89AB5524D9D"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "3245F0EEFED3B4D0"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_kenji_aoki_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "5ACCB2C867CF2000"
-			dependencies: ["1111111111111103", "FA0943CDAE2F0E78", "0DA2D89AB5524D9D"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "2552C5AAB569547F"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_captain_armstrong_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "583BFB1A6247721A"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "199054CA02EC27E1"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dr_ingrid_valk_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "533F307A9B590F8F"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "16A994B4E05AFEE2"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_tomas_reyes_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "56E1C39905913030"
-			dependencies: ["1111111111111103", "583BFB1A6247721A", "533F307A9B590F8F"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "F2D93F7F04E32BCF"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_richard_nuevo_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "BD62406643A02EAA"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "6A017A445B2C05FB"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_prof_anselm_dray_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "E0B37EFA94020427"
-			dependencies: ["1111111111111103", "3A389AAF2CD24470"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "4F66CEDBD52989AB"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_zuri_nakamura_02"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "8D1226D068979DCB"
-			dependencies: ["1111111111111103", "BD62406643A02EAA", "E0B37EFA94020427"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "43D75030F3B1461D"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_crystal_isla_01"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "ED17B5BAB0430484"
-			dependencies: ["1111111111111103", "5ACCB2C867CF2000", "56E1C39905913030", "8D1226D068979DCB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "AB5787F7EA67B18E"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_mira_okoye_06"
-				}
-			]
-			rewards: [ ]
-		},
-		{
-			id: "C3653C232F96BA11"
-			dependencies: ["1111111111111103", "5ACCB2C867CF2000", "56E1C39905913030", "8D1226D068979DCB"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [
-				{
-					id: "9448D12C1BA83ED8"
-					type: "advancement"
-					advancement: "rctmod:trainers/defeat_relic_dax_moreau_05"
-				}
-			]
-			rewards: [ ]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_cleo_marchetti_01"
+				criterion: ""
+				id: "7E092FCBE2A4A67A"
+				type: "advancement"
+			}]
+			x: 9.4d
+			y: -2.9d
 		}
-				// END AUTO-GENERATED trainer quests
+		{
+			dependencies: [
+				"1111111111111103"
+				"4DEEA9A50958C9AC"
+				"4DEEA9A50958C9AC"
+			]
+			id: "1FD12A2476BEB4DA"
+			rewards: [
+				{
+					id: "534829EA11E2B9CF"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4E10D6BAB5F45E3C"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_01"
+				criterion: ""
+				id: "35403A2DEB60ABD1"
+				type: "advancement"
+			}]
+			x: 9.8d
+			y: -0.9d
+		}
+		{
+			dependencies: [
+				"1FD12A2476BEB4DA"
+				"1FD12A2476BEB4DA"
+			]
+			id: "52F2FFDF0736E35B"
+			rewards: [
+				{
+					count: 2
+					id: "1C43CAE65808EE14"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "66F4F8815402E132"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_jax_mercer_01"
+				criterion: ""
+				id: "4342A84EF5D23D1F"
+				type: "advancement"
+			}]
+			x: 9.8d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"52F2FFDF0736E35B"
+				"52F2FFDF0736E35B"
+			]
+			id: "0E26DA31DCC7414E"
+			rewards: [
+				{
+					count: 2
+					id: "3516F91DAFEFCE5E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "515E93BCB1477249"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_marlo_01"
+				criterion: ""
+				id: "2A08CFDAA4F0CAC6"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: 2.9d
+		}
+		{
+			dependencies: ["0E26DA31DCC7414E"]
+			id: "220DDF8AD5B03EFA"
+			rewards: [
+				{
+					id: "75D258CD42FC5C9F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "14FAFADB4B54401D"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_captain_pell_01"
+				criterion: ""
+				id: "7EFB9F0829E4B837"
+				type: "advancement"
+			}]
+			x: 8.8d
+			y: 4.7d
+		}
+		{
+			dependencies: ["05205BDB85C2F43C"]
+			id: "39A3B5FF0A74DCB5"
+			rewards: [
+				{
+					count: 2
+					id: "704DCB9FD93F360B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "669DEBED1E825C90"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_ranger_isa_01"
+				criterion: ""
+				id: "325E290F53C902D8"
+				type: "advancement"
+			}]
+			x: 1.4d
+			y: 10.3d
+		}
+		{
+			dependencies: [
+				"39A3B5FF0A74DCB5"
+				"39A3B5FF0A74DCB5"
+			]
+			id: "28D1C7EA408A1034"
+			rewards: [
+				{
+					count: 2
+					id: "306E9EB4B605ED88"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "70971526CA4E52A6"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_wanda_01"
+				criterion: ""
+				id: "65D10CCD8D14FCC1"
+				type: "advancement"
+			}]
+			x: -0.4d
+			y: 10.4d
+		}
+		{
+			dependencies: ["28D1C7EA408A1034"]
+			id: "4EE219985D7F88C0"
+			rewards: [
+				{
+					id: "0132E609F91407B1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "73C5313D3C47A6AA"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_king_of_the_wooloo_01"
+				criterion: ""
+				id: "25068EC28DD1CDBC"
+				type: "advancement"
+			}]
+			x: -2.3d
+			y: 10.3d
+		}
+		{
+			dependencies: ["4EE219985D7F88C0"]
+			id: "27E36FDD96F17F76"
+			rewards: [
+				{
+					id: "1E3DAA27F6A1D4A6"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "08A1DBF76A2A8689"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_sael_01"
+				criterion: ""
+				id: "356CF51D776C340C"
+				type: "advancement"
+			}]
+			x: -4.2d
+			y: 9.6d
+		}
+		{
+			dependencies: [
+				"27E36FDD96F17F76"
+				"27E36FDD96F17F76"
+			]
+			id: "2CC2E1E1370C26CE"
+			rewards: [
+				{
+					count: 2
+					id: "184B8CDE8D79D939"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2F445A32B2324C75"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dr_amara_eze_01"
+				criterion: ""
+				id: "597D559EAAB1E0FD"
+				type: "advancement"
+			}]
+			x: -5.9d
+			y: 8.7d
+		}
+		{
+			dependencies: ["2CC2E1E1370C26CE"]
+			id: "10D1785D31A84967"
+			rewards: [
+				{
+					count: 2
+					id: "0461BFD01690845C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "77A38A6833E9BCEB"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_maren_solberg_01"
+				criterion: ""
+				id: "5EB2CBA58207ACD6"
+				type: "advancement"
+			}]
+			x: -7.3d
+			y: 7.4d
+		}
+		{
+			dependencies: [
+				"10D1785D31A84967"
+				"10D1785D31A84967"
+			]
+			id: "37FE476293681944"
+			rewards: [
+				{
+					count: 2
+					id: "549C279D43736537"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "10BBE8DE4BA0A3AB"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_02"
+				criterion: ""
+				id: "4825E1AC4DC21B9D"
+				type: "advancement"
+			}]
+			x: -8.5d
+			y: 5.9d
+		}
+		{
+			dependencies: ["39A3B5FF0A74DCB5"]
+			id: "3628463A1BCB30B6"
+			rewards: [
+				{
+					count: 2
+					id: "54E61EAEA88B501B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "21F11BF388DF537D"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dax_moreau_01"
+				criterion: ""
+				id: "1B484C91372877AE"
+				type: "advancement"
+			}]
+			x: -9.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["5CBB194023D3564C"]
+			id: "3418860D26310BFF"
+			rewards: [
+				{
+					id: "7ABA6880255D7C7C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "110B1F75E3A7091B"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_kitu_01"
+				criterion: ""
+				id: "111C14F24EA942F4"
+				type: "advancement"
+			}]
+			x: -8.7d
+			y: -3.2d
+		}
+		{
+			dependencies: [
+				"3418860D26310BFF"
+				"3418860D26310BFF"
+			]
+			id: "3A1DC688C3B78CBF"
+			rewards: [
+				{
+					count: 2
+					id: "3F2065628D67A260"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "25B715328967AE87"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_brann_01"
+				criterion: ""
+				id: "7A6B2559F06D06B8"
+				type: "advancement"
+			}]
+			x: -6.2d
+			y: -6.2d
+		}
+		{
+			dependencies: ["3A1DC688C3B78CBF"]
+			id: "5C7B8743E07FF49F"
+			rewards: [
+				{
+					count: 2
+					id: "74370539C8B687B7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "281047F955DBF030"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_pertinax_01"
+				criterion: ""
+				id: "76653BB4CAC082B8"
+				type: "advancement"
+			}]
+			x: -4.7d
+			y: -7.2d
+		}
+		{
+			dependencies: [
+				"5C7B8743E07FF49F"
+				"5C7B8743E07FF49F"
+			]
+			id: "789F78D6F27F424B"
+			rewards: [
+				{
+					count: 2
+					id: "11937854A99CE21F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "372A496F5433F050"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_ekayon_01"
+				criterion: ""
+				id: "0B22F2A3556DEE7B"
+				type: "advancement"
+			}]
+			x: -2.9d
+			y: -7.8d
+		}
+		{
+			dependencies: ["789F78D6F27F424B"]
+			id: "38F37CF77CA6ACD0"
+			rewards: [
+				{
+					count: 3
+					id: "1B0D79818DD6E8F2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "107BB5042E5876E5"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_elder_pax_01"
+				criterion: ""
+				id: "4A03D994491298B7"
+				type: "advancement"
+			}]
+			x: -0.9d
+			y: -7.9d
+		}
+		{
+			dependencies: [
+				"38F37CF77CA6ACD0"
+				"38F37CF77CA6ACD0"
+			]
+			id: "1DB5D683CABB4ACF"
+			rewards: [
+				{
+					count: 3
+					id: "03741828ED741E02"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "16DB3D1A7DDFFAE1"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_03"
+				criterion: ""
+				id: "0013F97290745D24"
+				type: "advancement"
+			}]
+			x: 0.9d
+			y: -7.8d
+		}
+		{
+			dependencies: ["1DB5D683CABB4ACF"]
+			id: "420FB76655B44EC5"
+			rewards: [
+				{
+					count: 3
+					id: "63571AE225C13E64"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "090545A9D96D8AB9"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dax_moreau_02"
+				criterion: ""
+				id: "23B31F5CF4B09D82"
+				type: "advancement"
+			}]
+			x: 2.7d
+			y: -7.2d
+		}
+		{
+			dependencies: [
+				"420FB76655B44EC5"
+				"3418860D26310BFF"
+			]
+			id: "10AE3C9E53A23CDD"
+			rewards: [
+				{
+					id: "200615975DC2B572"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "49A2598181064227"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_prof_anselm_dray_01"
+				criterion: ""
+				id: "421206739C468201"
+				type: "advancement"
+			}]
+			x: 5.7d
+			y: -4.7d
+		}
+		{
+			dependencies: ["10AE3C9E53A23CDD"]
+			id: "7FF0D0262C0FB3D8"
+			rewards: [
+				{
+					id: "58B8EFC6AA992AA2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "10A954445595966B"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_zuri_nakamura_01"
+				criterion: ""
+				id: "3CB1F944FADE70A9"
+				type: "advancement"
+			}]
+			x: 6.6d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7AE6C069EE9FDE4E"]
+			id: "0A4E22704B5CE976"
+			rewards: [
+				{
+					count: 2
+					id: "0AD0AEDE8705CD5E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0863F13765FE503E"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_digger_holt_01"
+				criterion: ""
+				id: "268644663420ED83"
+				type: "advancement"
+			}]
+			x: 7.4d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"0A4E22704B5CE976"
+				"0A4E22704B5CE976"
+			]
+			id: "61D9B30A49FE5039"
+			rewards: [
+				{
+					count: 2
+					id: "0A3D2F4FB27697A5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3AF6EE0FF91462"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_hacker_nox_01"
+				criterion: ""
+				id: "3AB2E072B775821D"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"61D9B30A49FE5039"
+				"61D9B30A49FE5039"
+			]
+			id: "2B77FAED144BE6EB"
+			rewards: [
+				{
+					count: 2
+					id: "16D78345BC59DD14"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7DB70D26DF5E1285"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_raider_wren_01"
+				criterion: ""
+				id: "176F027C88D42A6D"
+				type: "advancement"
+			}]
+			x: 6.2d
+			y: 4.3d
+		}
+		{
+			dependencies: [
+				"2B77FAED144BE6EB"
+				"2B77FAED144BE6EB"
+			]
+			id: "3C804B7420AB8ECA"
+			rewards: [
+				{
+					count: 3
+					id: "0903095583ABAAE7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "36F24F0AE16101CD"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_ophelia_crane_01"
+				criterion: ""
+				id: "40C5C330C3F5659E"
+				type: "advancement"
+			}]
+			x: 5.1d
+			y: 5.9d
+		}
+		{
+			dependencies: ["3C804B7420AB8ECA"]
+			id: "149EAF73B9483452"
+			rewards: [
+				{
+					count: 3
+					id: "22A641F24C0254EB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7132BE1D0FFAACD1"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_silas_rook_01"
+				criterion: ""
+				id: "5CD714112911D418"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["149EAF73B9483452"]
+			id: "384710339070BCE5"
+			rewards: [
+				{
+					count: 4
+					id: "0EDE425D64588627"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1E53A2F467490D9E"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_vex_01"
+				criterion: ""
+				id: "5956D2EA00BDDD7E"
+				type: "advancement"
+			}]
+			x: 1.7d
+			y: 7.7d
+		}
+		{
+			dependencies: ["384710339070BCE5"]
+			id: "0B61A244D27D828F"
+			rewards: [
+				{
+					count: 4
+					id: "2E5FB172FA0E867B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "345144281CCD7126"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_pike_01"
+				criterion: ""
+				id: "58971506BD9F999B"
+				type: "advancement"
+			}]
+			x: -0.1d
+			y: 7.9d
+		}
+		{
+			dependencies: ["0A4E22704B5CE976"]
+			id: "74C42256E8210737"
+			rewards: [
+				{
+					count: 2
+					id: "0F4232D6DF1106F2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1B49A243F48CDA94"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_sable_01"
+				criterion: ""
+				id: "1CBEEA79EDC1FEF6"
+				type: "advancement"
+			}]
+			x: -2.1d
+			y: 7.8d
+		}
+		{
+			dependencies: [
+				"74C42256E8210737"
+				"74C42256E8210737"
+			]
+			id: "50AD09464D591270"
+			rewards: [
+				{
+					count: 2
+					id: "470F6A07A1EF23DD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0C7FF7D5B935CF21"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_quill_01"
+				criterion: ""
+				id: "5D03C46DE8A036A5"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"50AD09464D591270"
+				"50AD09464D591270"
+			]
+			id: "7D4BA8E02DC5F8B8"
+			rewards: [
+				{
+					count: 3
+					id: "617B96BB441DFB3F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "09E4C11BA555CFED"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_ash_01"
+				criterion: ""
+				id: "1FA4885C20B0F0FE"
+				type: "advancement"
+			}]
+			x: -5.3d
+			y: 5.9d
+		}
+		{
+			dependencies: [
+				"7D4BA8E02DC5F8B8"
+				"7D4BA8E02DC5F8B8"
+			]
+			id: "055D2D73E825CD1A"
+			rewards: [
+				{
+					count: 3
+					id: "670AAB127F7FF612"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "03FC06C2943C5547"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_flare_grunt_dross_01"
+				criterion: ""
+				id: "18C105CFF2BF4FE7"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 4.3d
+		}
+		{
+			dependencies: ["055D2D73E825CD1A"]
+			id: "533B0D43177165C0"
+			rewards: [
+				{
+					count: 4
+					id: "3A7147E5D0FDC9BB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6EE493A12A760CFD"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dr_mordecai_vane_01"
+				criterion: ""
+				id: "0C3A4656499D947E"
+				type: "advancement"
+			}]
+			x: -7.2d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"533B0D43177165C0"
+				"533B0D43177165C0"
+			]
+			id: "2BC9CD4D936F95AB"
+			rewards: [
+				{
+					count: 4
+					id: "3553025717E790F7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7FDAFDBF314DB729"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_a_z_01"
+				criterion: ""
+				id: "1914FBB5C00B334D"
+				type: "advancement"
+			}]
+			x: -7.4d
+			y: 0.7d
+		}
+		{
+			dependencies: [
+				"2BC9CD4D936F95AB"
+				"2BC9CD4D936F95AB"
+			]
+			id: "1A515F4B624D72F1"
+			rewards: [
+				{
+					count: 5
+					id: "4A7138C466C8007C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "219312E7EA56CC51"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_tilda_rowe_01"
+				criterion: ""
+				id: "1C12B4E8E2D036F0"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["74C42256E8210737"]
+			id: "5F5A20D61DE8223E"
+			rewards: [
+				{
+					count: 2
+					id: "6AA5B98855C2E9AA"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6C2E75DD977EB6F3"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_04"
+				criterion: ""
+				id: "79BE488045E91DAC"
+				type: "advancement"
+			}]
+			x: -4.7d
+			y: -4.3d
+		}
+		{
+			dependencies: ["5F5A20D61DE8223E"]
+			id: "10CDE012CA385105"
+			rewards: [
+				{
+					count: 3
+					id: "2535FB6FEB07FEC7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7A0C5AA4E6A06523"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dax_moreau_03"
+				criterion: ""
+				id: "219082E73D111D6C"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["2ED745FE3CCE6309"]
+			id: "1590FECABC2192AF"
+			rewards: [
+				{
+					count: 4
+					id: "24827C3101CDFBF8"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "168370F0E00F984B"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_05"
+				criterion: ""
+				id: "07C062FF3B11CFAF"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: -4.4d
+		}
+		{
+			dependencies: ["1590FECABC2192AF"]
+			id: "6210929C0ABB11F2"
+			rewards: [
+				{
+					count: 4
+					id: "1D3D28953226BF3A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4049A2EFC359464C"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dax_moreau_04"
+				criterion: ""
+				id: "0B714CE547EC29AA"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: -3.1d
+		}
+		{
+			dependencies: ["6210929C0ABB11F2"]
+			id: "254090B9BE47F6F8"
+			rewards: [
+				{
+					count: 5
+					id: "2DCB0BDF58A033B6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2530BAC6448D0BDA"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_ophelia_crane_02"
+				criterion: ""
+				id: "3E00F506744744E9"
+				type: "advancement"
+			}]
+			x: 4.7d
+			y: -1.3d
+		}
+		{
+			dependencies: ["254090B9BE47F6F8"]
+			id: "5EFEAB5E701E958D"
+			rewards: [
+				{
+					count: 6
+					id: "451D73CFC6FCC779"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "38FEAC67A92C04A1"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_silas_rook_02"
+				criterion: ""
+				id: "0C0B0877C1D11425"
+				type: "advancement"
+			}]
+			x: 4.9d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5EFEAB5E701E958D"]
+			id: "288F0962DD6DBA1D"
+			rewards: [
+				{
+					count: 7
+					id: "41C77F62CA0B7494"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "010B41E7D291FF9B"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_lysandre_01"
+				criterion: ""
+				id: "4FC681B6FBCD76C0"
+				type: "advancement"
+			}]
+			x: 4.4d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"288F0962DD6DBA1D"
+				"288F0962DD6DBA1D"
+			]
+			id: "645D4538E8D52FBC"
+			rewards: [
+				{
+					id: "50AE7C7058F1343E"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "669C9F79E7174EDC"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_lysandre_02"
+				criterion: ""
+				id: "66E97EECE94A27C1"
+				type: "advancement"
+			}]
+			x: 3.4d
+			y: 4.0d
+		}
+		{
+			dependencies: ["645D4538E8D52FBC"]
+			id: "40B3EE55C86BA237"
+			rewards: [
+				{
+					id: "774B289F5127551D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "0C3032DA604FEB7D"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_a_z_02"
+				criterion: ""
+				id: "33AC9C2664523484"
+				type: "advancement"
+			}]
+			x: 1.8d
+			y: 5.1d
+		}
+		{
+			dependencies: ["1590FECABC2192AF"]
+			id: "2019FB6F20DEEE0B"
+			rewards: [
+				{
+					count: 4
+					id: "15AD4DEBE5FF697B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "28833B522508F63C"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_king_of_the_wooloo_02"
+				criterion: ""
+				id: "20F99245867BC689"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 4.2d
+		}
+		{
+			dependencies: [
+				"2019FB6F20DEEE0B"
+				"2019FB6F20DEEE0B"
+			]
+			id: "3A389AAF2CD24470"
+			rewards: [
+				{
+					count: 5
+					id: "48C60FAA3BD6A18B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "07894D38CC6F0BEE"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_marlo_02"
+				criterion: ""
+				id: "4A7A727DD5F43F55"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"0DA2D89AB5524D9D"
+			]
+			id: "7D408C80741C5064"
+			rewards: [
+				{
+					count: 7
+					id: "18D9CB7083C2E7ED"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "08B23C9A20576EE1"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_sergeant_elara_brandt_01"
+				criterion: ""
+				id: "0F10573F1293FA7C"
+				type: "advancement"
+			}]
+			x: -4.3d
+			y: -1.2d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"3A389AAF2CD24470"
+			]
+			id: "0DA2D89AB5524D9D"
+			rewards: [
+				{
+					count: 6
+					id: "1C22199551D6795A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "014CE372EBE6513A"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_kenji_aoki_01"
+				criterion: ""
+				id: "3245F0EEFED3B4D0"
+				type: "advancement"
+			}]
+			x: -4.9d
+			y: 0.7d
+		}
+		{
+			dependencies: [
+				"0DA2D89AB5524D9D"
+				"7D408C80741C5064"
+				"0DA2D89AB5524D9D"
+			]
+			id: "5ACCB2C867CF2000"
+			rewards: [
+				{
+					id: "565853472ED66FD0"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "5D77BDAD118A3D85"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_captain_armstrong_01"
+				criterion: ""
+				id: "2552C5AAB569547F"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"5ACCB2C867CF2000"
+			]
+			id: "583BFB1A6247721A"
+			rewards: [
+				{
+					id: "4DAE281C0C062257"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "36CBE6141B17D4EA"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dr_ingrid_valk_01"
+				criterion: ""
+				id: "199054CA02EC27E1"
+				type: "advancement"
+			}]
+			x: -1.2d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"583BFB1A6247721A"
+			]
+			id: "533F307A9B590F8F"
+			rewards: [
+				{
+					id: "15163158F4185B28"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "0C62A03406B31B6D"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_tomas_reyes_01"
+				criterion: ""
+				id: "16A994B4E05AFEE2"
+				type: "advancement"
+			}]
+			x: 0.7d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"583BFB1A6247721A"
+				"533F307A9B590F8F"
+				"583BFB1A6247721A"
+				"533F307A9B590F8F"
+			]
+			id: "56E1C39905913030"
+			rewards: [
+				{
+					count: 2
+					id: "69B894F0EB46F51B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "70655FB252385C11"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_richard_nuevo_01"
+				criterion: ""
+				id: "71F6FACD966BA4FB"
+				type: "advancement"
+			}]
+			x: 2.1d
+			y: -1.3d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"56E1C39905913030"
+			]
+			id: "00584FDA22B66065"
+			rewards: [
+				{
+					count: 2
+					id: "7AFFED3CE8A55EDD"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "3717DE2427112E5F"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_prof_anselm_dray_02"
+				criterion: ""
+				id: "6A017A445B2C05FB"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"3A389AAF2CD24470"
+				"7D408C80741C5064"
+			]
+			id: "42AEB9701F87D4AA"
+			rewards: [
+				{
+					id: "026BECD196D570D0"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "7A7454BFE06B3757"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_zuri_nakamura_02"
+				criterion: ""
+				id: "4F66CEDBD52989AB"
+				type: "advancement"
+			}]
+			x: 1.7d
+			y: 2.2d
+		}
+		{
+			dependencies: ["42AEB9701F87D4AA"]
+			id: "11C10DA9FAEFB099"
+			rewards: [
+				{
+					id: "4CAB61B380DD6F0A"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "686B1F63370B0C4F"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_crystal_isla_01"
+				criterion: ""
+				id: "43D75030F3B1461D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"5ACCB2C867CF2000"
+				"5ACCB2C867CF2000"
+				"56E1C39905913030"
+				"11C10DA9FAEFB099"
+			]
+			id: "3130AEA77A4C1B8E"
+			rewards: [
+				{
+					count: 2
+					id: "5D0A0FDB593A3719"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "53054DCF2E4F29B6"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_mira_okoye_06"
+				criterion: ""
+				id: "358524EAFF18A04D"
+				type: "advancement"
+			}]
+			x: -1.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5ACCB2C867CF2000"
+				"5ACCB2C867CF2000"
+				"56E1C39905913030"
+				"11C10DA9FAEFB099"
+			]
+			id: "463A2A3E80ED17EE"
+			rewards: [
+				{
+					count: 2
+					id: "3E699AAA4A9578A8"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "50D2CD740F3C5BAD"
+					table_id: 7673227107211164685L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_relic_dax_moreau_05"
+				criterion: ""
+				id: "4F2D315DE4B2A565"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 0.8d
+		}
 		{
 			id: "1111111111111103"
 			invisible: true
-			x: 0.0d
-			y: 0.0d
-			tasks: [
+			rewards: [{
+				id: "59ADDEE4F3F4C1BE"
+				table_id: 1531475423100797602L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "steamon:team/relic"
+				criterion: ""
+				id: "1111111111111113"
+				type: "advancement"
+			}]
+			x: -0.7d
+			y: -10.4d
+		}
+		{
+			dependencies: ["1111111111111103"]
+			id: "4583C55E7186BDD2"
+			rewards: [
 				{
-					id: "1111111111111113"
-					type: "advancement"
-					advancement: "steamon:team/relic"
-					criterion: ""
+					id: "54C955FA3AED7AA1"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+				{
+					id: "77028828D1632EFB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
 				}
 			]
-			rewards: [ ]
+			tasks: [{
+				id: "78DE7211E1416F2D"
+				item: { count: 1, id: "minecraft:filled_map" }
+				type: "item"
+			}]
+			x: 7.7d
+			y: -6.2d
+		}
+		{
+			dependencies: ["4DEEA9A50958C9AC"]
+			id: "05205BDB85C2F43C"
+			rewards: [
+				{
+					count: 5
+					id: "7D6A76202BD897F1"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "4E1152FB1FD0BDAB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "1C0478FA7C6D67A4"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "steamoncore:story/catch_any_5"
+					criterion: ""
+					id: "4AA2469710871B40"
+					type: "advancement"
+				}
+				{
+					advancement: "steamoncore:story/catch_rock"
+					criterion: ""
+					id: "553136732167FAA9"
+					type: "advancement"
+				}
+			]
+			x: 6.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["3628463A1BCB30B6"]
+			id: "5CBB194023D3564C"
+			rewards: [
+				{
+					id: "72F6ADE658088C8A"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "1C8F6F855C490144"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "22CF724F5EB10443"
+					table_id: 1531475423100797602L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:story/lanugo_shrine_visited"
+				criterion: ""
+				id: "7B03592350FBCA9A"
+				type: "advancement"
+			}]
+			x: -9.5d
+			y: -1.6d
+		}
+		{
+			dependencies: ["7FF0D0262C0FB3D8"]
+			id: "7AE6C069EE9FDE4E"
+			rewards: [
+				{
+					count: 5
+					id: "29DA6DF3AA0386F3"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "5240447C31062D69"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6FE788AC9B56B928"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:story/artifact_found"
+				criterion: ""
+				id: "6FC176ACFD3DECA9"
+				type: "advancement"
+			}]
+			x: 7.3d
+			y: -1.2d
+		}
+		{
+			dependencies: ["10CDE012CA385105"]
+			id: "2ED745FE3CCE6309"
+			rewards: [
+				{
+					count: 3
+					id: "054EEC035938BE85"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6A2880F1A2A3194F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0D4743BC05577C14"
+					table_id: 3765222439127991674L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "steamoncore:story/catch_any_15"
+					criterion: ""
+					id: "42332431EB099B50"
+					type: "advancement"
+				}
+				{
+					advancement: "steamoncore:story/catch_psychic"
+					criterion: ""
+					id: "107AAC19211C97AA"
+					type: "advancement"
+				}
+			]
+			x: -1.2d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1111111111111103"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "49EF39E6E9A7A4BD"
+			rewards: [{
+				id: "5E6311B3B11896A2"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3DD60CF89DF2AD27"
+				type: "checkmark"
+			}]
+			x: 7.8d
+			y: 6.4d
+		}
+		{
+			dependencies: ["1111111111111103"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "481F3CA1197AA388"
+			rewards: [{
+				id: "4B6B0DDC664FB06A"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3DEDAC568A356928"
+				type: "checkmark"
+			}]
+			x: 8.7d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1FD12A2476BEB4DA"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "69045EE400D6A63C"
+			rewards: [{
+				count: 2
+				id: "708BA93D6C2A4141"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "42A0CB34ABFCDEC7"
+				type: "checkmark"
+			}]
+			x: 5.1d
+			y: 9.0d
+		}
+		{
+			dependencies: ["52F2FFDF0736E35B"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "0D9A84DE49CF6DD2"
+			rewards: [{
+				count: 2
+				id: "01512635EA6DDB4C"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3FC9FC5DB7CDA09B"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: 9.8d
+		}
+		{
+			dependencies: ["39A3B5FF0A74DCB5"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5347535423C25020"
+			rewards: [{
+				count: 2
+				id: "01CA5B062FE81FC4"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "6B3322C6BEE862CA"
+				type: "checkmark"
+			}]
+			x: -9.2d
+			y: 4.2d
+		}
+		{
+			dependencies: ["27E36FDD96F17F76"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "64E904CFA669EE75"
+			rewards: [{
+				count: 2
+				id: "7D67B143F8CEDC77"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2F622CB6A9515774"
+				type: "checkmark"
+			}]
+			x: -9.8d
+			y: 2.3d
+		}
+		{
+			dependencies: ["3418860D26310BFF"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "00AB80EDF4319EC6"
+			rewards: [{
+				count: 2
+				id: "0B325BFA11247915"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "656E247BB67C56CF"
+				type: "checkmark"
+			}]
+			x: -7.7d
+			y: -4.8d
+		}
+		{
+			dependencies: ["38F37CF77CA6ACD0"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3DC6AA04AB1E90B2"
+			rewards: [{
+				count: 3
+				id: "72E3AE97D2A0E289"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "324118F1033E016B"
+				type: "checkmark"
+			}]
+			x: 4.4d
+			y: -6.1d
+		}
+		{
+			dependencies: ["533B0D43177165C0"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6BFF7EFFE82F3BC6"
+			rewards: [{
+				count: 4
+				id: "408D539421B0788A"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2AF628AB197611C0"
+				type: "checkmark"
+			}]
+			x: -6.1d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5F5A20D61DE8223E"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "524B815A61688541"
+			rewards: [{
+				count: 3
+				id: "0389A013C037C5B5"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "51A9127749E904F5"
+				type: "checkmark"
+			}]
+			x: 0.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["288F0962DD6DBA1D"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4ADA7CC44C467E68"
+			rewards: [{
+				id: "750414AA7431FC4D"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4E6F7AFAF70BBA87"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["645D4538E8D52FBC"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "66539E477D9E2C62"
+			rewards: [{
+				id: "528C3C380F645CCF"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7132F7CDB754A59B"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["1111111111111103"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "08AC94CC39E10C7E"
+			rewards: [{
+				id: "00BBFA15B7CFA528"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "08A1DCFD5CE77579"
+				type: "checkmark"
+			}]
+			x: 1.3d
+			y: -10.3d
+		}
+		{
+			dependencies: ["08AC94CC39E10C7E"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "00248195642FCD71"
+			rewards: [{
+				id: "7326374B08AFE51B"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "080F2AF63862EEFD"
+				type: "checkmark"
+			}]
+			x: 3.1d
+			y: -9.6d
+		}
+		{
+			dependencies: ["08AC94CC39E10C7E"]
+			id: "3BF10D98A28E3C64"
+			rewards: [{
+				id: "2E4AD247DCDB2D66"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "5EA27DCAE74E4364"
+				item: { count: 1, id: "rctmod:trainer_card" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: -8.7d
+		}
+		{
+			dependencies: ["08AC94CC39E10C7E"]
+			id: "120D21BF41AC280D"
+			rewards: [{
+				id: "59F6665008FD85A6"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "27AD130A8E559BB6"
+				item: { count: 1, id: "rctmod:trainer_repel_rod" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: -7.7d
 		}
 	]
 }

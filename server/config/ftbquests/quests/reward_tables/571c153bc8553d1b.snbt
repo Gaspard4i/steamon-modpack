@@ -1,0 +1,193 @@
+{
+	icon: {
+		id: "ends_delight:chorus_fruit_milk_tea"
+	}
+	id: "571C153BC8553D1B"
+	loot_size: 1
+	order_index: 78
+	rewards: [
+		{
+			count: 2
+			id: "02FE3BD1B89F4D9B"
+			item: {
+				count: 1
+				id: "ends_delight:chorus_fruit_milk_tea"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "455362D6212CD1E0"
+			item: {
+				count: 1
+				id: "ends_delight:bubble_tea"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "3261833239509781"
+			item: {
+				count: 1
+				id: "ends_delight:chorus_fruit_wine"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "440D93A73C08E990"
+			item: {
+				count: 1
+				id: "ends_delight:chorus_sauce"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "59CF0715C4E0711C"
+			item: {
+				count: 1
+				id: "ends_delight:raw_dragon_meat"
+			}
+		}
+		{
+			count: 2
+			id: "5FAD798C11580F4D"
+			item: {
+				count: 1
+				id: "ends_delight:roasted_dragon_meat"
+			}
+		}
+		{
+			count: 2
+			id: "158B6CAD74AFDE4A"
+			item: {
+				count: 1
+				id: "ends_delight:dragon_leg"
+			}
+		}
+		{
+			count: 2
+			id: "62190A8B520347F1"
+			item: {
+				count: 1
+				id: "ends_delight:dragon_meat_stew"
+			}
+		}
+		{
+			count: 5
+			id: "7035BA0D295B17FD"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "031E4F35F53E1FEF"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "169F658A5798C7CD"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "0C3B4961786CC85E"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "7EF293F508D082D8"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "600A65CE900CFE09"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2F52CDC2ACAC0090"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "257CE4D5BD7EDB3E"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "26E0E5F67F1340CC"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "7A7F5B45B4A7402F"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 16
+			id: "29FEAC315DC4FB36"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "21481D75698205D7"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "77805CE3783C0128"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+	]
+}

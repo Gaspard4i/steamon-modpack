@@ -1,0 +1,115 @@
+{
+	icon: {
+		id: "minecraft:diamond"
+	}
+	id: "6A7CC76646383C0D"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			count: 4
+			id: "4E007AA6DB07E84D"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "31AFC29EE76942F4"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+		}
+		{
+			id: "57A4C8D7456D66EB"
+			item: {
+				count: 1
+				id: "cobblemon:ability_capsule"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "0B4B0840BD8D5C22"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "4C0A253B5B256B0B"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "1E5B55F9FE90FB0F"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "1BDA2ACEC95A1C21"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "3A81CD7E9550DC50"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "46197F7730C4005F"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "7DD70071724F0048"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "19D7F3776B38C460"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "2DB968FC10ACEB8E"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+	]
+}

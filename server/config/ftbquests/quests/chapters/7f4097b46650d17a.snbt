@@ -1,0 +1,123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7f4097b46650d17a"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "create_integrated_farming:vacuum_harvester"
+	}
+	id: "7F4097B46650D17A"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create_integrated_farming:vacuum_harvester"
+			}
+			id: "0E16708FB7C3DC8A"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3C934F6FB944DC5D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E16708FB7C3DC8A"]
+			icon: {
+				id: "create_integrated_farming:chicken_roost"
+			}
+			id: "5B93ACA98D55D34E"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "65B2CDDBFECBC735"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5B93ACA98D55D34E"]
+			id: "639726EEE209A658"
+			rewards: [{
+				id: "30B64D38DF31A379"
+				table_id: 8539448112558356843L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D8414C4549AE297"
+				item: { count: 1, id: "create_integrated_farming:roost" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5B93ACA98D55D34E"]
+			id: "70871446A50BFADC"
+			rewards: [{
+				id: "4D5F07434556760E"
+				table_id: 3124983333600523178L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54829116032A3A45"
+				item: { count: 1, id: "create_integrated_farming:chicken_roost" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["0E16708FB7C3DC8A"]
+			icon: {
+				id: "create_integrated_farming:fishing_net"
+			}
+			id: "09DC93AA58A8AE22"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "05EE56AD2D216BA1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["09DC93AA58A8AE22"]
+			id: "51F3DA4FFF955325"
+			rewards: [{
+				id: "2FC560160DC64725"
+				table_id: 2521702162160489822L
+				type: "random"
+			}]
+			tasks: [{
+				id: "212A1BDA7758D286"
+				item: { count: 1, id: "create_integrated_farming:fishing_net" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["09DC93AA58A8AE22"]
+			id: "5F0C6E24F17255D7"
+			rewards: [{
+				id: "3E9AED11F42943D1"
+				table_id: 2521702162160489822L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6465373CC80857EC"
+				item: { count: 1, id: "create_integrated_farming:vacuum_harvester" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+	]
+}

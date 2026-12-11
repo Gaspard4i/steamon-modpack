@@ -1,0 +1,1221 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4861838cd90ad695"
+	group: "2222222222222201"
+	icon: {
+		id: "numismatics:cog"
+	}
+	id: "4861838CD90AD695"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "numismatics:sun"
+			}
+			id: "1A57D4EF94BFBFAF"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2D645662FA3E3FD9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A57D4EF94BFBFAF"]
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "0F62B7F9089A4FC5"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "718A613C504E0168"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -3.1d
+		}
+		{
+			dependencies: ["0F62B7F9089A4FC5"]
+			icon: {
+				id: "numismatics:spur"
+			}
+			id: "476639500E7F841E"
+			rewards: [
+				{
+					id: "070D79A3EF7FE5AB"
+					table_id: 439107451326377449L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "7D01C3986CA23917"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67C77D375852BB55"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "384F79A9DA6EE350"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "160E25B39E38A9FE"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "508972C369CF562E"
+				type: "checkmark"
+			}]
+			x: 1.4d
+			y: -4.6d
+		}
+		{
+			dependencies: ["476639500E7F841E"]
+			icon: {
+				id: "numismatics:bevel"
+			}
+			id: "5BB8E5ECFEB5C9E8"
+			rewards: [{
+				id: "32B4AD182E6838E3"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2EF8624D5ECDA046"
+					item: { count: 1, id: "numismatics:spur" }
+					type: "item"
+				}
+				{
+					id: "6456694A012F51B5"
+					item: { count: 1, id: "numismatics:bevel" }
+					type: "item"
+				}
+				{
+					id: "63394E402F519217"
+					item: { count: 1, id: "numismatics:sprocket" }
+					type: "item"
+				}
+				{
+					id: "115F34D689185D74"
+					item: { count: 1, id: "numismatics:cog" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -6.3d
+		}
+		{
+			dependencies: ["5BB8E5ECFEB5C9E8"]
+			icon: {
+				id: "numismatics:sprocket"
+			}
+			id: "687AA6B7D7C8E5CD"
+			rewards: [{
+				id: "3841265C24CA520D"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "766520C5F5D6D484"
+				type: "checkmark"
+			}]
+			x: 1.3d
+			y: -8.3d
+		}
+		{
+			dependencies: ["687AA6B7D7C8E5CD"]
+			icon: {
+				id: "numismatics:sun"
+			}
+			id: "733C4B85B3EF88C3"
+			optional: true
+			rewards: [{
+				id: "3F4C1CD59EE176C4"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2380B53B76A6AC88"
+					item: { count: 1, id: "numismatics:crown" }
+					type: "item"
+				}
+				{
+					id: "1E0E4AE190806150"
+					item: { count: 1, id: "numismatics:sun" }
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0F62B7F9089A4FC5"]
+			icon: {
+				id: "numismatics:bank_terminal"
+			}
+			id: "63378BAA5920A1A3"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "05BD47301B22E7D4"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["63378BAA5920A1A3"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "301997488ED149FA"
+			rewards: [{
+				id: "2A8A82ED6B9C0B87"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1C4E98A4C440F4E9"
+					item: { count: 1, id: "create:precision_mechanism" }
+					type: "item"
+				}
+				{
+					id: "20709551A88CD334"
+					item: { count: 1, id: "create:electron_tube" }
+					type: "item"
+				}
+				{
+					id: "7EFA1228B306231A"
+					item: { count: 1, id: "create:industrial_iron_block" }
+					type: "item"
+				}
+			]
+			x: 3.7d
+			y: -3.1d
+		}
+		{
+			dependencies: ["301997488ED149FA"]
+			icon: {
+				id: "numismatics:bank_terminal"
+			}
+			id: "3C0E3B7A8433F788"
+			rewards: [{
+				id: "5D2AFC98C679C5C3"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49443A9336FB802C"
+				item: { count: 1, id: "numismatics:bank_terminal" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.2d
+		}
+		{
+			dependencies: ["3C0E3B7A8433F788"]
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "5EE506464DB0D4FD"
+			rewards: [{
+				id: "46B40837172CB757"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F51E58A2C607F95"
+				type: "checkmark"
+			}]
+			x: 6.6d
+			y: 0.7d
+		}
+		{
+			dependencies: ["5EE506464DB0D4FD"]
+			icon: {
+				id: "numismatics:white_card"
+			}
+			id: "671E4AEA37FA701A"
+			rewards: [{
+				id: "1260EC16B3C40B7F"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D37297B0382100B"
+				item: { count: 1, id: "numismatics:white_card" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["671E4AEA37FA701A"]
+			icon: {
+				id: "numismatics:blue_card"
+			}
+			id: "7197968B9057E09E"
+			optional: true
+			rewards: [{
+				id: "7E2BBE253E3723A5"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3866E9F71408B3D0"
+					item: { count: 1, id: "numismatics:blue_card" }
+					type: "item"
+				}
+				{
+					id: "0FD45490AB2FB7DF"
+					item: { count: 1, id: "numismatics:red_card" }
+					type: "item"
+				}
+			]
+			x: 5.9d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7197968B9057E09E"]
+			icon: {
+				id: "numismatics:white_id_card"
+			}
+			id: "5B5490AC09C300E3"
+			rewards: [{
+				id: "4074CEF45F89C640"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6355899244085C7A"
+				item: { count: 1, id: "numismatics:white_id_card" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: -4.6d
+		}
+		{
+			dependencies: ["5B5490AC09C300E3"]
+			icon: {
+				id: "numismatics:white_id_card"
+			}
+			id: "07DCC37A0B37CB50"
+			rewards: [{
+				id: "21F57900BA6FB7F2"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41735F8ACEEF9295"
+				type: "checkmark"
+			}]
+			x: 5.8d
+			y: -6.1d
+		}
+		{
+			dependencies: ["07DCC37A0B37CB50"]
+			icon: {
+				id: "numismatics:white_authorized_card"
+			}
+			id: "60C67C8FC138B993"
+			rewards: [{
+				id: "2B7C1DF8EC93F694"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "797A2CD916234ED9"
+				item: { count: 1, id: "numismatics:white_authorized_card" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -4.5d
+		}
+		{
+			dependencies: ["60C67C8FC138B993"]
+			icon: {
+				id: "numismatics:bank_terminal"
+			}
+			id: "69155888D2533096"
+			rewards: [{
+				id: "57D5AEF7195B4155"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "76C11CA4D6E22BD0"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -2.7d
+		}
+		{
+			dependencies: ["69155888D2533096"]
+			icon: {
+				id: "numismatics:banking_guide"
+			}
+			id: "016BB9D5B974FBE3"
+			rewards: [{
+				id: "1C2084B62526E846"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "73FF5D5A12294133"
+					item: { count: 1, id: "create:sturdy_sheet" }
+					type: "item"
+				}
+				{
+					id: "22ACFD3C706048E9"
+					item: { count: 1, id: "numismatics:banking_guide" }
+					type: "item"
+				}
+			]
+			x: 8.4d
+			y: -0.7d
+		}
+		{
+			dependencies: ["016BB9D5B974FBE3"]
+			icon: {
+				id: "numismatics:blaze_banker"
+			}
+			id: "321C0B27B410E40D"
+			rewards: [{
+				id: "512CF232A1A190CC"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				id: "17EA82D1F95F21A4"
+				item: { count: 1, id: "numismatics:blaze_banker" }
+				type: "item"
+			}]
+			x: 8.3d
+			y: 1.3d
+		}
+		{
+			dependencies: ["63378BAA5920A1A3"]
+			icon: {
+				id: "numismatics:vendor"
+			}
+			id: "7398E7DF335F8A0D"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "5A4CBE9A87C11DEF"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7398E7DF335F8A0D"]
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "7789B321925E0A9E"
+			rewards: [{
+				id: "3E39328AD841DD01"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "619948D4F8803E65"
+					item: { count: 1, id: "create:framed_glass" }
+					type: "item"
+				}
+				{
+					id: "2CF73208E29B6CBC"
+					item: { count: 1, id: "create:brass_casing" }
+					type: "item"
+				}
+				{
+					id: "6509989BDEAC16D0"
+					item: { count: 1, id: "create:electron_tube" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7789B321925E0A9E"]
+			icon: {
+				id: "numismatics:vendor"
+			}
+			id: "2C4AF6A75237D4E6"
+			rewards: [{
+				id: "59A5A00F82334E46"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "652ED7D706BAEFB7"
+				item: { count: 1, id: "numismatics:vendor" }
+				type: "item"
+			}]
+			x: 1.7d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2C4AF6A75237D4E6"]
+			icon: {
+				id: "numismatics:bevel"
+			}
+			id: "16F425E766BDE453"
+			rewards: [{
+				id: "38DD47A15B8EDB4C"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3739E86100C5A24F"
+				type: "checkmark"
+			}]
+			x: 1.9d
+			y: 6.3d
+		}
+		{
+			dependencies: ["16F425E766BDE453"]
+			icon: {
+				id: "numismatics:cog"
+			}
+			id: "0259542F55F9BBFC"
+			rewards: [{
+				id: "5F60E87ACB8B24E3"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C568EA50A1D6D49"
+				type: "checkmark"
+			}]
+			x: 4.1d
+			y: 5.1d
+		}
+		{
+			dependencies: ["0259542F55F9BBFC"]
+			icon: {
+				id: "numismatics:white_card"
+			}
+			id: "6A9DE273EB35405A"
+			rewards: [{
+				id: "75F750562D5E2505"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74CE0BBC52488E56"
+				type: "checkmark"
+			}]
+			x: 5.8d
+			y: 3.2d
+		}
+		{
+			dependencies: ["6A9DE273EB35405A"]
+			icon: {
+				id: "numismatics:andesite_depositor"
+			}
+			id: "44B2545F4A23E351"
+			rewards: [{
+				id: "4CC214EF4D05121B"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E12910A3B4B944B"
+				item: { count: 1, id: "numismatics:andesite_depositor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.7d
+		}
+		{
+			dependencies: ["44B2545F4A23E351"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "634DB8313C5E709A"
+			optional: true
+			rewards: [{
+				id: "43A2EDA6E23D3865"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54FD8B4503957FF4"
+				type: "checkmark"
+			}]
+			x: 6.6d
+			y: 5.3d
+		}
+		{
+			dependencies: ["634DB8313C5E709A"]
+			icon: {
+				id: "numismatics:brass_depositor"
+			}
+			id: "59D74742C898846A"
+			rewards: [{
+				id: "48BD26E7762A9AB5"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "362A9C5FB36B63E9"
+				item: { count: 1, id: "numismatics:brass_depositor" }
+				type: "item"
+			}]
+			x: 5.3d
+			y: 6.5d
+		}
+		{
+			dependencies: ["59D74742C898846A"]
+			icon: {
+				id: "create:placard"
+			}
+			id: "494CE7FE2D1C41AA"
+			rewards: [{
+				id: "2D50AC61A60F4E38"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BBD70D879C5F409"
+				item: { count: 1, id: "create:placard" }
+				type: "item"
+			}]
+			x: 3.8d
+			y: 7.5d
+		}
+		{
+			dependencies: ["494CE7FE2D1C41AA"]
+			icon: {
+				id: "numismatics:salepoint"
+			}
+			id: "4674DE04E16979C4"
+			optional: true
+			rewards: [{
+				id: "29C3962627CDF31D"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7130E3A6CF0E3CEC"
+				item: { count: 1, id: "numismatics:salepoint" }
+				type: "item"
+			}]
+			x: 2.1d
+			y: 8.1d
+		}
+		{
+			dependencies: ["7398E7DF335F8A0D"]
+			icon: {
+				id: "spudaciousshops:crate_shop"
+			}
+			id: "14D3E0C275881554"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "40025E0C7CCCB3AA"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.8d
+		}
+		{
+			dependencies: ["14D3E0C275881554"]
+			icon: {
+				id: "spudaciousshops:contract_scroll"
+			}
+			id: "64ACCB00FC4C65CC"
+			rewards: [{
+				id: "57DD36E91AD9C121"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38D3246799FAE097"
+				item: { count: 1, id: "spudaciousshops:contract_scroll" }
+				type: "item"
+			}]
+			x: -0.8d
+			y: 4.7d
+		}
+		{
+			dependencies: ["64ACCB00FC4C65CC"]
+			icon: {
+				id: "spudaciousshops:contract_scroll"
+			}
+			id: "2FF2DD20036EC724"
+			rewards: [{
+				id: "305D82360CA8BA3D"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FB6A1989BA7B4B0"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 3.3d
+		}
+		{
+			dependencies: ["2FF2DD20036EC724"]
+			icon: {
+				id: "spudaciousshops:crate_shop"
+			}
+			id: "25D6A2BA090AE117"
+			rewards: [{
+				id: "6EFDD2BACC1D9332"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18E6FE7B95462F14"
+				item: { count: 1, id: "spudaciousshops:crate_shop" }
+				type: "item"
+			}]
+			x: -5.1d
+			y: 4.2d
+		}
+		{
+			dependencies: ["25D6A2BA090AE117"]
+			icon: {
+				id: "spudaciousshops:contract_scroll"
+			}
+			id: "5D2BB37B4DB99B45"
+			rewards: [{
+				id: "51976732B7F43EEF"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "693A55C305F43862"
+				type: "checkmark"
+			}]
+			x: -3.1d
+			y: 5.8d
+		}
+		{
+			dependencies: ["5D2BB37B4DB99B45"]
+			icon: {
+				id: "spudaciousshops:crate_shop"
+			}
+			id: "49D897E0A02438B2"
+			rewards: [{
+				id: "45271887AADBCF3A"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "440F643C58C0A81E"
+				type: "checkmark"
+			}]
+			x: -0.7d
+			y: 6.6d
+		}
+		{
+			dependencies: ["49D897E0A02438B2"]
+			icon: {
+				id: "spudaciousshops:rug_shop"
+			}
+			id: "7D1F7AD310B5A171"
+			rewards: [{
+				id: "69629790DB6A5475"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "611906C6DD0B7B38"
+				item: { count: 1, id: "spudaciousshops:rug_shop" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.4d
+		}
+		{
+			dependencies: ["7D1F7AD310B5A171"]
+			icon: {
+				id: "spudaciousshops:shop_oak_white"
+			}
+			id: "4655BC7DBB1FCF44"
+			optional: true
+			rewards: [{
+				id: "7603E5D9DB155BCD"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0DA4C3E2C6FFDFC3"
+				item: { count: 1, id: "spudaciousshops:shop_oak_white" }
+				type: "item"
+			}]
+			x: -2.3d
+			y: 8.1d
+		}
+		{
+			dependencies: ["4655BC7DBB1FCF44"]
+			icon: {
+				id: "spudaciousshops:shop_window_andesite"
+			}
+			id: "33A977314B165D7A"
+			optional: true
+			rewards: [{
+				id: "253D0C5F76C2671E"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38C1B662AFB79C9A"
+				item: { count: 1, id: "spudaciousshops:shop_window_andesite" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.4d
+		}
+		{
+			dependencies: ["33A977314B165D7A"]
+			icon: {
+				id: "spudaciousshops:hook_shop"
+			}
+			id: "22EAEBBE4F0D1154"
+			optional: true
+			rewards: [{
+				id: "1EA012BA73AA719F"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18FF736F6D828AD0"
+				item: { count: 1, id: "spudaciousshops:hook_shop" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.4d
+		}
+		{
+			dependencies: ["22EAEBBE4F0D1154"]
+			icon: {
+				id: "spudaciousshops:shelf_shop_oak"
+			}
+			id: "26F53305BA055D99"
+			optional: true
+			rewards: [{
+				id: "6AEEA595C3108111"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6546AF4C134324B3"
+				item: { count: 1, id: "spudaciousshops:shelf_shop_oak" }
+				type: "item"
+			}]
+			x: -6.7d
+			y: 5.1d
+		}
+		{
+			dependencies: ["14D3E0C275881554"]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "1CFAD9D1F6D57DD3"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "29C1B21CB5737494"
+				type: "checkmark"
+			}]
+			x: -3.1d
+			y: -0.7d
+		}
+		{
+			dependencies: ["1CFAD9D1F6D57DD3"]
+			icon: {
+				id: "create:item_vault"
+			}
+			id: "023EB7321662CA87"
+			rewards: [{
+				id: "04035ABEF5AB7F43"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7249A992852C1FC1"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: -4.7d
+			y: 1.1d
+		}
+		{
+			dependencies: ["023EB7321662CA87"]
+			icon: {
+				id: "create:stock_link"
+			}
+			id: "39950C25BD1C8507"
+			rewards: [{
+				id: "138515AF8152565E"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3AEE9E88CAAFB60B"
+					item: { count: 1, id: "create:transmitter" }
+					type: "item"
+				}
+				{
+					id: "1E0D1F63A50AC396"
+					item: { count: 1, id: "create:stock_link" }
+					type: "item"
+				}
+			]
+			x: -4.7d
+			y: -1.1d
+		}
+		{
+			dependencies: ["39950C25BD1C8507"]
+			icon: {
+				id: "create:cardboard"
+			}
+			id: "74E9405F2881C814"
+			rewards: [{
+				id: "034146301C661701"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "038A5A2F1E475818"
+				item: { count: 1, id: "create:cardboard" }
+				type: "item"
+			}]
+			x: -3.7d
+			y: -3.1d
+		}
+		{
+			dependencies: ["74E9405F2881C814"]
+			icon: {
+				id: "create:packager"
+			}
+			id: "5BDF03D3877F4DFA"
+			rewards: [{
+				id: "13D00E0DA66C15F8"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2C51C2C1525E600B"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
+			x: -4.8d
+			y: -4.6d
+		}
+		{
+			dependencies: ["5BDF03D3877F4DFA"]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "5459CA34D5867252"
+			rewards: [{
+				id: "09D5E1F2D43A48F2"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69F446D8BFA4610C"
+				item: { count: 1, id: "create:stock_ticker" }
+				type: "item"
+			}]
+			x: -6.1d
+			y: -2.6d
+		}
+		{
+			dependencies: ["5459CA34D5867252"]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "61AF9B1ABBF6A5B0"
+			rewards: [{
+				id: "213487CFC44237AC"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7EE237C9061C2FFB"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: -6.6d
+			y: -0.4d
+		}
+		{
+			dependencies: ["61AF9B1ABBF6A5B0"]
+			icon: {
+				id: "create:white_table_cloth"
+			}
+			id: "3FC6C5219BBF734A"
+			rewards: [{
+				id: "2DD933200DFA16AD"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "726CB5B554E90CFF"
+				item: { count: 1, id: "create:white_table_cloth" }
+				type: "item"
+			}]
+			x: -6.3d
+			y: 1.9d
+		}
+		{
+			dependencies: ["3FC6C5219BBF734A"]
+			icon: {
+				id: "create:brass_table_cloth"
+			}
+			id: "448A0062D7247679"
+			optional: true
+			rewards: [{
+				id: "0410515CD9DB7606"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "59EBD5945B959D6C"
+					item: { count: 1, id: "create:andesite_table_cloth" }
+					type: "item"
+				}
+				{
+					id: "0A8306CB2FF0587B"
+					item: { count: 1, id: "create:brass_table_cloth" }
+					type: "item"
+				}
+			]
+			x: -7.9d
+			y: 2.8d
+		}
+		{
+			dependencies: ["448A0062D7247679"]
+			icon: {
+				id: "numismatics:white_card"
+			}
+			id: "1C9F77C0BD113220"
+			rewards: [{
+				id: "3B16CC4FB6374589"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58AA061410A048A1"
+				type: "checkmark"
+			}]
+			x: -8.4d
+			y: 0.9d
+		}
+		{
+			dependencies: ["1C9F77C0BD113220"]
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "52C89C739F5219AC"
+			optional: true
+			rewards: [{
+				id: "70B682380CECD51F"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "007112CF0910D2A1"
+				item: { count: 1, id: "create:package_frogport" }
+				type: "item"
+			}]
+			x: -8.3d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52C89C739F5219AC"]
+			icon: {
+				id: "create:white_postbox"
+			}
+			id: "1D4242A4E36C4555"
+			optional: true
+			rewards: [{
+				id: "2646F52AEC1D3FEE"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77F1D61527506FF9"
+				item: { count: 1, id: "create:white_postbox" }
+				type: "item"
+			}]
+			x: -7.9d
+			y: -2.9d
+		}
+		{
+			dependencies: ["1D4242A4E36C4555"]
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "6578F2F8C69EECCE"
+			optional: true
+			rewards: [{
+				id: "02DE619C11984582"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "168689060E6D7858"
+				item: { count: 1, id: "create:clipboard" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.6d
+		}
+		{
+			dependencies: ["6578F2F8C69EECCE"]
+			icon: {
+				id: "create:display_link"
+			}
+			id: "744D7409961D3067"
+			optional: true
+			rewards: [{
+				id: "32F857F8F4B1E3A3"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49C4EB6D97F5A968"
+				item: { count: 1, id: "create:display_link" }
+				type: "item"
+			}]
+			x: -5.8d
+			y: -6.1d
+		}
+		{
+			dependencies: ["1CFAD9D1F6D57DD3"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "54DD4D915CD9D097"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "78A9DF20E9650E74"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -3.1d
+		}
+		{
+			dependencies: ["54DD4D915CD9D097"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "4CE558E7A50EEC6F"
+			rewards: [{
+				id: "1F83F2D69BA7533B"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				count: 8L
+				id: "28B43639EC36106D"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: -1.4d
+			y: -4.6d
+		}
+		{
+			dependencies: ["4CE558E7A50EEC6F"]
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "5D25FFDC98980CB0"
+			optional: true
+			rewards: [{
+				id: "749174C8A98D1371"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1014A54BEF5D9A67"
+				item: { count: 1, id: "minecraft:emerald_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.3d
+		}
+		{
+			dependencies: ["5D25FFDC98980CB0"]
+			icon: {
+				id: "minecraft:lectern"
+			}
+			id: "72B5E1C3E3E4C655"
+			rewards: [{
+				id: "6FCFCA6C474288A5"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "097DBE075CA0978A"
+				type: "checkmark"
+			}]
+			x: -3.7d
+			y: -7.5d
+		}
+		{
+			dependencies: ["72B5E1C3E3E4C655"]
+			icon: {
+				id: "numismatics:crown"
+			}
+			id: "1A038191BA203B09"
+			rewards: [{
+				id: "718353A031D8E289"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BE90B91614ACA33"
+				type: "checkmark"
+			}]
+			x: -1.3d
+			y: -8.3d
+		}
+	]
+}

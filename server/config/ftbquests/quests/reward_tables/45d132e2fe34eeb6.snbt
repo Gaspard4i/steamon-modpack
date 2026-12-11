@@ -1,0 +1,198 @@
+{
+	icon: {
+		id: "deeperdarker:ancient_compass"
+	}
+	id: "45D132E2FE34EEB6"
+	loot_size: 1
+	order_index: 74
+	rewards: [
+		{
+			count: 3
+			id: "31AEC22F5B24C5D3"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "43876EABCAEA8778"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_vase"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "33990144FA7F8407"
+			item: {
+				count: 1
+				id: "deeperdarker:blooming_moss_block"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "078D8969922944F0"
+			item: {
+				count: 1
+				id: "deeperdarker:blooming_sculk_stone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "26EDAE65CB1B003A"
+			item: {
+				count: 1
+				id: "deeperdarker:bloom_planks"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "31E5A0068A0902F3"
+			item: {
+				count: 1
+				id: "deeperdarker:bloom_door"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "05515E8296443C9C"
+			item: {
+				count: 1
+				id: "deeperdarker:bloom_boat"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "417031ECDDA880AE"
+			item: {
+				count: 1
+				id: "deeperdarker:cobbled_gloomslate"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "3DD98D0AFAEE3D05"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "5FDF4C73DE78A3F3"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "58A2439E1976F65C"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "00D998207F39C3D8"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "7E36700F3960A0D7"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "3F33CB49CAF345E3"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1121B8975BCA3EB8"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1261FE65288F5D17"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "718F6B19AE236C85"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "1BD4D65714061D8E"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "101D66B8E9557C95"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "734B45F371337254"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "1C5D8AA0AEA86EEE"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+	]
+}

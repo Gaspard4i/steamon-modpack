@@ -1,0 +1,198 @@
+{
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "167404F1D16450FD"
+	loot_size: 1
+	order_index: 122
+	rewards: [
+		{
+			count: 3
+			id: "5AB50DD0DDFB3125"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "2FA878AF00F6F070"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "7FA49C7A0960DAC7"
+			item: {
+				count: 1
+				id: "create:wrench"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "370AE555540DBBAB"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "044B183AD1C5D72F"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "76D92E5C7F13180C"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "01A3B32CA0FCF3C1"
+			item: {
+				count: 1
+				id: "create:clutch"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "42A42B012E800D58"
+			item: {
+				count: 1
+				id: "create:gearshift"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "28DFFFE25F33F11B"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "34EE1975D8CE0F58"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "47041C205E15C7F2"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "1A1CC3B241474F9C"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "69BB3FA86229CF1A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "07C37050FD5F8375"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "7220C30D6D3AC3A2"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5B902FC7A8712C95"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6253CC0AD0EA0894"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "0667F8B7F710717C"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "041A705811760FAD"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "210D4255F9FC5443"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "07D873972751D629"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+	]
+}

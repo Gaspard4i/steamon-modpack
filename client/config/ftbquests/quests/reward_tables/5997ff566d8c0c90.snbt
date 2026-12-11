@@ -1,0 +1,131 @@
+{
+	icon: {
+		id: "cobblemon:black_belt"
+	}
+	id: "5997FF566D8C0C90"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 5
+			id: "25BFDA315C5BE4F6"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "50EEFD861916ACB4"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 2
+			id: "092557A2EE3648A4"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "2F835BA28CE91638"
+			item: {
+				count: 1
+				id: "cobblemon:focus_band"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "04531598E4445077"
+			item: {
+				count: 1
+				id: "cobblemon:muscle_band"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "165AB779626B3282"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "0C0D607C6041B3C0"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "26F9C7016C2F8BA3"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "04BD2FBEDD79FB11"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "475DCF576D97E8C4"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "15CD171D3CF09583"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "0A9BECDEF485D4E9"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "44A25C9A90095888"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "0A5B9A9DC1FBD155"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+	]
+}

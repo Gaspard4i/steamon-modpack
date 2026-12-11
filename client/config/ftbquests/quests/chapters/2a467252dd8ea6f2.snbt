@@ -1,0 +1,538 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2a467252dd8ea6f2"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "minersdelight:copper_pot"
+	}
+	id: "2A467252DD8EA6F2"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minersdelight:copper_pot"
+			}
+			id: "6755E9EBBFCA1631"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "797B598EBE5C291B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6755E9EBBFCA1631"]
+			icon: {
+				id: "minersdelight:copper_pot"
+			}
+			id: "74C21BE8F7FD1024"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "0E01FCF2DFA01220"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["74C21BE8F7FD1024"]
+			id: "4C6AC8F15E63D185"
+			rewards: [{
+				id: "3A01BB6C23015056"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "353D5D11A8072644"
+				item: { count: 1, id: "minersdelight:copper_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.9d
+		}
+		{
+			dependencies: ["74C21BE8F7FD1024"]
+			id: "752C428FFDB7C887"
+			rewards: [{
+				id: "25237C5AACD11CD4"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "64C1D0A1B3C993BC"
+				item: { count: 1, id: "minersdelight:copper_cup" }
+				type: "item"
+			}]
+			x: 2.4d
+			y: -4.5d
+		}
+		{
+			dependencies: ["74C21BE8F7FD1024"]
+			id: "7381E021FCB3B5BE"
+			rewards: [{
+				id: "281E1E997D41D0DC"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "523509AD8B10BEC3"
+				item: { count: 1, id: "minersdelight:sticky_basket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.1d
+		}
+		{
+			dependencies: ["74C21BE8F7FD1024"]
+			id: "2D26176ABE1DFCDA"
+			rewards: [{
+				id: "3A9300FDA9FE4C2F"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4455475779B1E25A"
+				item: { count: 1, id: "minersdelight:improvised_barbecue_stick" }
+				type: "item"
+			}]
+			x: -2.4d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6755E9EBBFCA1631"]
+			icon: {
+				id: "minersdelight:cave_carrot"
+			}
+			id: "787A69239667665A"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "37DB19359C79CE3A"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "0ED4132B21B24783"
+			rewards: [{
+				id: "1C7D07C7D7E4834B"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BCFE723A288B9A2"
+				item: { count: 1, id: "minersdelight:cave_carrot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.4d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "5F1BD34CB853326A"
+			rewards: [{
+				id: "6B778CD0AB990CA1"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B48EFD4E64B35AC"
+				item: { count: 1, id: "minersdelight:baked_cave_carrot" }
+				type: "item"
+			}]
+			x: 6.2d
+			y: -1.7d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "77EE4D537B73B321"
+			rewards: [{
+				id: "085A1B98916C049F"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "791CD9798238F8CB"
+				item: { count: 1, id: "minersdelight:squid" }
+				type: "item"
+			}]
+			x: 6.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "028B9D0F9E308385"
+			rewards: [{
+				id: "6AEB45FE00974117"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C913650A744B7DB"
+				item: { count: 1, id: "minersdelight:glow_squid" }
+				type: "item"
+			}]
+			x: 6.2d
+			y: 1.7d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "00C99409E4C2C781"
+			rewards: [{
+				id: "7D64496B44C0F099"
+				table_id: 2741695809407545531L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74E8F7FA42170054"
+				item: { count: 1, id: "minersdelight:bat_wing" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "579DF6471580EAFB"
+			rewards: [{
+				id: "6D7DD39CD1F12491"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B46CC7CBFC223AD"
+				item: { count: 1, id: "minersdelight:spider_leg" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 1.7d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "4769BAD71E287925"
+			rewards: [{
+				id: "7D44FEAFCE5FEB75"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29E8202A5F540BF4"
+				item: { count: 1, id: "minersdelight:silverfish_eggs" }
+				type: "item"
+			}]
+			x: 2.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["787A69239667665A"]
+			id: "67FAB72EFC9DA97F"
+			rewards: [{
+				id: "3AB4EFB041E60652"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "04D37FA9FC1DF645"
+				item: { count: 1, id: "minersdelight:weird_caviar" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -1.7d
+		}
+		{
+			dependencies: ["6755E9EBBFCA1631"]
+			icon: {
+				id: "minersdelight:cave_soup"
+			}
+			id: "1D09A204D4445720"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "771D0B6B4C9DE467"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "0217897A95C34122"
+			rewards: [{
+				id: "3312E0BC9F0DE516"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5EC52815388C2F89"
+				item: { count: 1, id: "minersdelight:cave_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "3D5D2E1EE05C79E7"
+			rewards: [{
+				id: "5B45FBF07FF31E80"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "310BC9410C7E0D93"
+				item: { count: 1, id: "minersdelight:bat_soup" }
+				type: "item"
+			}]
+			x: 2.3d
+			y: 3.7d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "193FAAF82D5B1B44"
+			rewards: [{
+				id: "5682FC24FBA70B4C"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F4E9D32B446F18D"
+				item: { count: 1, id: "minersdelight:cave_hamburger" }
+				type: "item"
+			}]
+			x: 3.7d
+			y: 5.8d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "2B30C53E7CB187E5"
+			rewards: [{
+				id: "137BEDBD51D98027"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "500AB9FD0C25E4FD"
+				item: { count: 1, id: "minersdelight:baked_squid" }
+				type: "item"
+			}]
+			x: 1.7d
+			y: 6.2d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "75423942FFFB3475"
+			rewards: [{
+				id: "46243EF7CE1FDCBE"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58F25EC5B200EB47"
+				item: { count: 1, id: "minersdelight:takoyaki" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "2D262429DDB33949"
+			rewards: [{
+				id: "09A07BF3482151B3"
+				table_id: 4133252530166114406L
+				type: "random"
+			}]
+			tasks: [{
+				id: "590E6DDE0513936F"
+				item: { count: 1, id: "minersdelight:tentacles_on_a_stick" }
+				type: "item"
+			}]
+			x: -1.7d
+			y: 6.2d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "155C17D9FDF5DE8D"
+			rewards: [{
+				id: "019AD2048C5EC71C"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3AA43547ED5E5C36"
+				item: { count: 1, id: "minersdelight:insect_stew" }
+				type: "item"
+			}]
+			x: -2.4d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1D09A204D4445720"]
+			id: "76F38053382BE5E2"
+			rewards: [{
+				id: "2193A8053A25A1BB"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2AD9AB614B914D4D"
+				item: { count: 1, id: "minersdelight:glazed_arachnid_limbs" }
+				type: "item"
+			}]
+			x: -1.7d
+			y: 2.8d
+		}
+		{
+			dependencies: ["6755E9EBBFCA1631"]
+			icon: {
+				id: "minersdelight:nutritional_bar"
+			}
+			id: "4003337B524713A2"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "69FF862C512A3818"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "7680496B12C86DC5"
+			rewards: [{
+				id: "45C2D51D92B58FF8"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D0E1AA3F9EB2C66"
+				item: { count: 1, id: "minersdelight:nutritional_bar" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.4d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "25EBE93D120BE2A3"
+			rewards: [{
+				id: "7114CA6B548A0096"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7713B5B45DB5F390"
+				item: { count: 1, id: "minersdelight:crunchy_bar" }
+				type: "item"
+			}]
+			x: -2.6d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "1B1DE0FB9BFFB8EC"
+			rewards: [{
+				id: "699507579EBB8F9D"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "44EA9AAFF31126CF"
+				item: { count: 1, id: "minersdelight:golden_nutritional_bar" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "595FF4C9C57FBD62"
+			rewards: [{
+				id: "270B1D63B1FDAF9D"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7140EC9E93F82845"
+				item: { count: 1, id: "minersdelight:bat_cookie" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "6E10CD6AEFA8689A"
+			rewards: [{
+				id: "4ABA87146BF7F820"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "63B630DBAF86B820"
+					item: { count: 1, id: "minersdelight:beef_stew_cup" }
+					type: "item"
+				}
+				{
+					id: "2CDA9BD137B5F160"
+					item: { count: 1, id: "minersdelight:chicken_soup_cup" }
+					type: "item"
+				}
+				{
+					id: "57CED18195A00921"
+					item: { count: 1, id: "minersdelight:vegetable_soup_cup" }
+					type: "item"
+				}
+				{
+					id: "4DECD54DF5BEBF27"
+					item: { count: 1, id: "minersdelight:noodle_soup_cup" }
+					type: "item"
+				}
+			]
+			x: -5.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "0B11C31BEBCA8AAA"
+			rewards: [{
+				id: "7DA4E7D7D2AD392F"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "127761D0D07A9C48"
+				item: { count: 1, id: "minersdelight:vegan_hamburger" }
+				type: "item"
+			}]
+			x: -6.9d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4003337B524713A2"]
+			id: "387C1C13C88C7F10"
+			rewards: [{
+				id: "6914B69B9CE1D5EC"
+				table_id: 3592119683129242444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0981009F67094F55"
+				item: { count: 1, id: "minersdelight:vegan_wrap" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: -1.5d
+		}
+	]
+}

@@ -1,0 +1,190 @@
+{
+	icon: {
+		id: "mynethersdelight:ghast_sourdough"
+	}
+	id: "009DACB1BF7BB7E7"
+	loot_size: 1
+	order_index: 112
+	rewards: [
+		{
+			count: 2
+			id: "7A7AF9679A3DCB15"
+			item: {
+				count: 1
+				id: "mynethersdelight:ghast_sourdough"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "4B6BEA3C9421032F"
+			item: {
+				count: 1
+				id: "mynethersdelight:fries_ghasta"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6636012A02BDF67B"
+			item: {
+				count: 1
+				id: "mynethersdelight:hotdog"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "28301E12AF5EA11D"
+			item: {
+				count: 1
+				id: "mynethersdelight:scotch_eggs"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "2BF91E6485931C88"
+			item: {
+				count: 1
+				id: "mynethersdelight:stuffed_pepper"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "45206E9565DC7F7A"
+			item: {
+				count: 1
+				id: "mynethersdelight:magma_cake_slice"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "7D1AE8751C00D109"
+			item: {
+				count: 1
+				id: "mynethersdelight:hot_cream_cone"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "4563A4FEA9EB7EA0"
+			item: {
+				count: 1
+				id: "mynethersdelight:sizzling_pudding"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "2E5E9E1C213A615B"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "68E3FE037AA7C2E9"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "50303274F67FFEB3"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "28520E5208767548"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "7612C7B20289ECA9"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5830B9A29BA4947B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "7566E09DF68CF494"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "607B800CE5C9B875"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "76973BE552013915"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "01E2CBF38654F7AD"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "683F987E2C7DF550"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "500AD9876A958884"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "572D4630D995BFAE"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

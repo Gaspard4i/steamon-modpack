@@ -1,0 +1,170 @@
+{
+	icon: {
+		id: "cobblemon:healing_machine"
+	}
+	id: "659AFD6438EEC748"
+	loot_size: 1
+	order_index: 42
+	rewards: [
+		{
+			count: 2
+			id: "76A13FDA002E51E4"
+			item: {
+				count: 1
+				id: "cobblemon:healing_machine"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "44995FB040FF16F9"
+			item: {
+				count: 1
+				id: "cobblemon:red_apricorn"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "47AB1B066D8C6BC7"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "08517E0AEA5F2DF6"
+			item: {
+				count: 1
+				id: "cobblemon:pc"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "27D467DC707EA795"
+			item: {
+				count: 1
+				id: "cobblemon:pasture"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "7B565CE7E844912A"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "64309678829A23CF"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "0BECB4C3A32F3B7D"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "10E6A33CA4B90DA2"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "5EDC1B6E0574205D"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "4BB3029B5C73434F"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "3E0B6BEA68809365"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7F651807E7B92E43"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "66F4C0908903A3A5"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "292FA90761CBB04C"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1BE71901228C4A37"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "00F23301039C0A07"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "74D5CF723BD0C2F1"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+	]
+}

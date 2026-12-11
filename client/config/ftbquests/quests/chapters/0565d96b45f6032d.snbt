@@ -1,0 +1,419 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0565d96b45f6032d"
+	group: "2222222222222201"
+	icon: {
+		id: "numismatics:crown"
+	}
+	id: "0565D96B45F6032D"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "numismatics:sun"
+			}
+			id: "483A47B4CC5CF55A"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4BA5C75B347EA569"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["483A47B4CC5CF55A"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "1150625F3B7A04F6"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "67474FAB4DCA920D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.6d
+		}
+		{
+			dependencies: ["1150625F3B7A04F6"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "29EF74DA3D424739"
+			rewards: [{
+				id: "79C2ACEF255EBBFC"
+				table_id: 439107451326377449L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "7192D128AB9E5F4A"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -1.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["1150625F3B7A04F6"]
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "3662C6A007B2C0F2"
+			rewards: [{
+				id: "0B70D488F470865C"
+				table_id: 8377813511146278637L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "1720CECD7D32DBC0"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1150625F3B7A04F6"]
+			icon: {
+				id: "minecraft:shulker_box"
+			}
+			id: "44DFB9A6E2F3792B"
+			rewards: [{
+				id: "1CB3947B642E94B2"
+				table_id: 6744442807716287936L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "63DC8BC36192F504"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["483A47B4CC5CF55A"]
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "0C48B195126646BE"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "711D9512CD74217E"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: -1.1d
+		}
+		{
+			dependencies: ["0C48B195126646BE"]
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "042B8C40ADD38250"
+			rewards: [{
+				id: "15C1A339C9D74294"
+				table_id: 9057534809862969751L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "129A8565FF40C423"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 4.4d
+			y: -3.3d
+		}
+		{
+			dependencies: ["0C48B195126646BE"]
+			icon: {
+				id: "cobblemon:great_ball"
+			}
+			id: "27708CB85807BE32"
+			rewards: [{
+				id: "2554D06B1ED3A169"
+				table_id: 1802325414545110284L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "19FC18D0F26788EA"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 5.7d
+			y: -1.9d
+		}
+		{
+			dependencies: ["0C48B195126646BE"]
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "4A8D1C3D24A32C27"
+			rewards: [{
+				id: "4764972B70825EFF"
+				table_id: 2832002200131237731L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "6AC9FDE5FA0E5DEB"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.1d
+		}
+		{
+			dependencies: ["483A47B4CC5CF55A"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "3CD66028979D29E6"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "7905A14F00D6BEE3"
+				type: "checkmark"
+			}]
+			x: 2.1d
+			y: 2.9d
+		}
+		{
+			dependencies: ["3CD66028979D29E6"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "1F42FF1E7B43E059"
+			rewards: [{
+				id: "51B2CACE1358E845"
+				table_id: 9132978039519737189L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "0ECD26ACED144191"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.2d
+		}
+		{
+			dependencies: ["3CD66028979D29E6"]
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "3D93668E27EC2607"
+			rewards: [{
+				id: "2236A1AABAB2E4B2"
+				table_id: 1345539314362075744L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4395F2D815E5BC93"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.9d
+		}
+		{
+			dependencies: ["3CD66028979D29E6"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "43B56F4D299C8BF7"
+			rewards: [{
+				id: "0A6D628EE2E198AB"
+				table_id: 1792289431213297351L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "364A87E2F17265E2"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 5.3d
+		}
+		{
+			dependencies: ["483A47B4CC5CF55A"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "154E163A7D114311"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "7EB5F48511666BEC"
+				type: "checkmark"
+			}]
+			x: -2.1d
+			y: 2.9d
+		}
+		{
+			dependencies: ["154E163A7D114311"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "14C6544D535BECB3"
+			rewards: [{
+				id: "51E4FFF2F56F31D0"
+				table_id: 6455909337529060496L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "50E0A3EE7F26E3C9"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: 5.3d
+		}
+		{
+			dependencies: ["154E163A7D114311"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "15E8DAC0C7247A0F"
+			rewards: [{
+				id: "17ECA90D3CA99CBC"
+				table_id: 5317035702464790003L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "0BE5900C22CA63D8"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.9d
+		}
+		{
+			dependencies: ["154E163A7D114311"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "75F76E89DC8C81F6"
+			rewards: [{
+				id: "7F298B54C934E16C"
+				table_id: 5919779549121584588L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "6B2AD4CC737175B3"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.2d
+		}
+		{
+			dependencies: ["483A47B4CC5CF55A"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "354C860B7B2397D0"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "774A917AF9ABE355"
+				type: "checkmark"
+			}]
+			x: -3.4d
+			y: -1.1d
+		}
+		{
+			dependencies: ["354C860B7B2397D0"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "2299BC79FAC8CB8B"
+			rewards: [{
+				id: "4954A0CB50D08A43"
+				table_id: 1531475423100797602L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "4229F2CE5629922B"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.1d
+		}
+		{
+			dependencies: ["354C860B7B2397D0"]
+			icon: {
+				id: "minecraft:amethyst_block"
+			}
+			id: "3ED4F0C9EB731C61"
+			rewards: [{
+				id: "439130DB255FC865"
+				table_id: 3765222439127991674L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4CCBA69865496089"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -5.7d
+			y: -1.9d
+		}
+		{
+			dependencies: ["354C860B7B2397D0"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "2D3121A366878DE3"
+			rewards: [{
+				id: "4229915F7E139B30"
+				table_id: 7673227107211164685L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "6C32A3FB31F8F67F"
+				item: { count: 1, id: "numismatics:sun" }
+				type: "item"
+			}]
+			x: -4.4d
+			y: -3.3d
+		}
+	]
+}

@@ -1,0 +1,189 @@
+{
+	icon: {
+		id: "cobblemonarmory:cobblemon_smithing_upgrade"
+	}
+	id: "3E8913CBCAE58316"
+	loot_size: 1
+	order_index: 95
+	rewards: [
+		{
+			count: 3
+			id: "577D5BDAB15DAB77"
+			item: {
+				count: 1
+				id: "cobblemonarmory:cobblemon_smithing_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "18BEB850A2883A09"
+			item: {
+				count: 1
+				id: "cobblemonarmory:starmie_pieces"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "7171856E3B2F325A"
+			item: {
+				count: 1
+				id: "cobblemonarmory:tinkaton_handle_piece"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1DD822D6C33B6C2F"
+			item: {
+				count: 1
+				id: "cobblemonarmory:decidueye_feathers"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6E2BDC9A48A5BE85"
+			item: {
+				count: 1
+				id: "cobblemonarmory:feraligatr_scale"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "27E9BCEF4E35D357"
+			item: {
+				count: 1
+				id: "cobblemonarmory:inteleon_shed"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "4726FAF7DB9642D2"
+			item: {
+				count: 1
+				id: "cobblemonarmory:serperior_tail"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "789AC0C7963A1C9B"
+			item: {
+				count: 1
+				id: "cobblemonarmory:venusaur_flower"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "14456235E1105B97"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "20037678461A5882"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "50D76FD2FC7EFCAE"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "04176243F06B6BF9"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1C1C4BA21346CE47"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "75D23C57AB34267F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "6D84C4190BE6477C"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2DA10339718959E0"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "29150ADE6798F8D7"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "4BA61C2FCF814195"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "18B957E04B49CF12"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "25EB53BA2B0FA728"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+	]
+}

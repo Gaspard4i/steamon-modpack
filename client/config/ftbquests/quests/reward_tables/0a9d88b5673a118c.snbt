@@ -1,0 +1,171 @@
+{
+	icon: {
+		id: "cobblemon:healing_machine"
+	}
+	id: "0A9D88B5673A118C"
+	loot_size: 1
+	order_index: 84
+	rewards: [
+		{
+			count: 2
+			id: "552DC1358FEEFA78"
+			item: {
+				count: 1
+				id: "cobblemon:healing_machine"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "4C424510D51B7A80"
+			item: {
+				count: 1
+				id: "cobblemon:pc"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "51ACDA528AEA7DE9"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "11EDF2BAEC900AB4"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "47E9ADD990CB4397"
+			item: {
+				count: 1
+				id: "comforts:sleeping_bag_blue"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "535244B9C6144414"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "737983442B49C039"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "1EF27BFF9F022F3D"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "1198770FA1BED1EB"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "735433E3ACB250AB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "7CCDFA8250D5FD48"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4AFFA83E4012C105"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "56FF79EE5BAA9AEA"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "25F2F8C76CB15E9F"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "49778A6497F61346"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "19432061A4FFBAF8"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "6719A45871C98AA4"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "5BB16566C5CA2DEE"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

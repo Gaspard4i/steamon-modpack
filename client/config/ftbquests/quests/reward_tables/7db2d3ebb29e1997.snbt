@@ -1,0 +1,152 @@
+{
+	icon: {
+		id: "cobblemon:great_ball"
+	}
+	id: "7DB2D3EBB29E1997"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			count: 6
+			id: "5CAA6944D6B4A288"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "417B70D22B793610"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "55CF3D9586679DBC"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "732DB1E71E3B6E4F"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "0C206A29969BECF1"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "0AEA676B1F5AC1CB"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 3
+			id: "7B807E5B9FC64A0D"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "25D1ABACAB3C3A8A"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "4EDBEB1DE242A4C8"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "57DA575D40073F61"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "3A0715ED3B6B1D1C"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "090C8572014E7482"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "01CB21E6909CF709"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "6373C7B545422A18"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "1D984CAB42A808D0"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "487A486AF3DAB1ED"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

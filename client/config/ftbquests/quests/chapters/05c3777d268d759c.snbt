@@ -1,0 +1,1006 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05c3777d268d759c"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "vinery:red_wine"
+	}
+	id: "05C3777D268D759C"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "vinery:red_wine"
+			}
+			id: "4C21F10330B45FA9"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0F3F30FB03F5DDF9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:red_grape"
+			}
+			id: "11E07B008541CB3B"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "444BF5921ACD0578"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "083936EBE273675C"
+			rewards: [{
+				id: "2F944301875293B9"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5E9EE264D27EEB43"
+					item: { count: 1, id: "vinery:red_grape" }
+					type: "item"
+				}
+				{
+					id: "6B1FA825BA985B91"
+					item: { count: 1, id: "vinery:red_grape_seeds" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -11.9d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "290F01B0C80C26FE"
+			rewards: [{
+				id: "4417F88C5B8F6E0E"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "209B4E3CCAFC3516"
+					item: { count: 1, id: "vinery:white_grape" }
+					type: "item"
+				}
+				{
+					id: "0BE6910CBE1BE9E0"
+					item: { count: 1, id: "vinery:white_grape_seeds" }
+					type: "item"
+				}
+			]
+			x: 1.9d
+			y: -11.0d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "27570810530EC485"
+			rewards: [{
+				id: "39D7DA4578914287"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "0B6F02A96E797A45"
+					item: { count: 1, id: "vinery:jungle_grapes_red" }
+					type: "item"
+				}
+				{
+					id: "539546D9E83F2D46"
+					item: { count: 1, id: "vinery:jungle_grapes_white" }
+					type: "item"
+				}
+			]
+			x: 2.3d
+			y: -9.0d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "5A3E518644604834"
+			rewards: [{
+				id: "07FDC8C3EFD453AA"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4B7B3D8444C0A3A3"
+					item: { count: 1, id: "vinery:savanna_grapes_red" }
+					type: "item"
+				}
+				{
+					id: "41857A65DE6A835F"
+					item: { count: 1, id: "vinery:savanna_grapes_white" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -7.4d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "396E603491E7FEDB"
+			rewards: [{
+				id: "014778884ED593EB"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "73A07B15E74ADA72"
+					item: { count: 1, id: "vinery:taiga_grapes_red" }
+					type: "item"
+				}
+				{
+					id: "30B53FB44B9A40C6"
+					item: { count: 1, id: "vinery:taiga_grapes_white" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -7.4d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "400DB58B35075A78"
+			rewards: [{
+				id: "5C9B16F64EEF105C"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2017252FC999FC3F"
+				item: { count: 1, id: "vinery:apple_tree_sapling" }
+				type: "item"
+			}]
+			x: -2.3d
+			y: -9.0d
+		}
+		{
+			dependencies: ["11E07B008541CB3B"]
+			id: "29FC64F82B9621B1"
+			rewards: [{
+				id: "6A8A73D2A2A327CD"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BDD82107B475FF0"
+				item: { count: 1, id: "vinery:cherry" }
+				type: "item"
+			}]
+			x: -1.9d
+			y: -11.0d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:fermentation_barrel"
+			}
+			id: "62A878F0BB2A6C08"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "413E4CC4B58C0AC4"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "7A4F29D7A0817278"
+			rewards: [{
+				id: "3B70D57ED2EFF931"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "64D9AC7391A94690"
+				item: { count: 1, id: "vinery:grapevine_stem" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -8.4d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "65E63092BEC9A43B"
+			rewards: [{
+				id: "6D89DC07CC6E4FCA"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FB102EF2E7BECCC"
+				item: { count: 1, id: "vinery:oak_lattice" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: -7.6d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "26BE1DF1FBDA0ABA"
+			rewards: [{
+				id: "23D73EEC5767D0FB"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5402C54806AC604E"
+				item: { count: 1, id: "vinery:grapevine_pot" }
+				type: "item"
+			}]
+			x: 9.9d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "15B857BA56140622"
+			rewards: [{
+				id: "50D477C28267309B"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B0738202146B236"
+				item: { count: 1, id: "vinery:apple_press" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: -4.3d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "4E98A9E33BE45A08"
+			rewards: [{
+				id: "7C6CBC37204ADD08"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "050236BC96DFD714"
+				item: { count: 1, id: "vinery:fermentation_barrel" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.6d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "56818ADC1486B114"
+			rewards: [{
+				id: "378E9C2CA133C046"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F8DFC504C5404EB"
+				item: { count: 1, id: "vinery:wine_bottle" }
+				type: "item"
+			}]
+			x: 5.8d
+			y: -4.3d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "0EA7823472667805"
+			rewards: [{
+				id: "701E73A8520798BE"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4CA34C42EBBBA7D0"
+				item: { count: 1, id: "vinery:storage_pot" }
+				type: "item"
+			}]
+			x: 5.1d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62A878F0BB2A6C08"]
+			id: "61534B98C2C98282"
+			rewards: [{
+				id: "7898659550200CF8"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0E56101DF072CBD9"
+				item: { count: 1, id: "vinery:oak_wine_rack_small" }
+				type: "item"
+			}]
+			x: 5.8d
+			y: -7.6d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:red_grapejuice"
+			}
+			id: "1B117CE198F9ED5F"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "0B847047B16613F6"
+				type: "checkmark"
+			}]
+			x: 9.3d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "54968858D75EDF75"
+			rewards: [{
+				id: "70B54301C92ED179"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36E83AE774F5A1FB"
+				item: { count: 1, id: "vinery:red_grapejuice" }
+				type: "item"
+			}]
+			x: 9.3d
+			y: -0.3d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "5DF38CBA92949918"
+			rewards: [{
+				id: "3C26749FA9C4A092"
+				table_id: 3852413683687309025L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E28324B6130E6E0"
+				item: { count: 1, id: "vinery:white_grapejuice" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 0.6d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "063D15659BE1C7A7"
+			rewards: [{
+				id: "3D1B806B96A265A1"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B0B9906D3EFE23E"
+				item: { count: 1, id: "vinery:apple_juice" }
+				type: "item"
+			}]
+			x: 11.6d
+			y: 2.7d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "4859391B804CA8C4"
+			rewards: [{
+				id: "33424EADD7122633"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2260373644350305"
+				item: { count: 1, id: "vinery:apple_mash" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: 4.3d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "0D63213401FEE4B9"
+			rewards: [{
+				id: "64D1E07BBE4D3290"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4A760B89258CDA1B"
+					item: { count: 1, id: "vinery:red_jungle_grapejuice" }
+					type: "item"
+				}
+				{
+					id: "3D36927341ED65C4"
+					item: { count: 1, id: "vinery:white_jungle_grapejuice" }
+					type: "item"
+				}
+			]
+			x: 8.3d
+			y: 4.3d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "10DAD1898790FFE2"
+			rewards: [{
+				id: "57F5CF89CA8D28A0"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7BEDC499DFCE9376"
+					item: { count: 1, id: "vinery:red_savanna_grapejuice" }
+					type: "item"
+				}
+				{
+					id: "644832FB54AC5604"
+					item: { count: 1, id: "vinery:white_savanna_grapejuice" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["1B117CE198F9ED5F"]
+			id: "5F21635DE0815087"
+			rewards: [{
+				id: "1BF73B5AAACB99F0"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "44BA912AAE589BCB"
+					item: { count: 1, id: "vinery:red_taiga_grapejuice" }
+					type: "item"
+				}
+				{
+					id: "148DB92E52A8CCFE"
+					item: { count: 1, id: "vinery:white_taiga_grapejuice" }
+					type: "item"
+				}
+			]
+			x: 7.4d
+			y: 0.6d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:noir_wine"
+			}
+			id: "2384E40FA5C6ABCF"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "420BA42D8D8A5468"
+				type: "checkmark"
+			}]
+			x: 4.1d
+			y: 8.6d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "53B16CBC4F38D7CA"
+			rewards: [{
+				id: "394A0901F793C1A8"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B85A078A57FDA8F"
+				item: { count: 1, id: "vinery:red_wine" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 6.1d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "014EF1B5A9C92C3F"
+			rewards: [{
+				id: "052D65766202E5CB"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "692843AF4980F656"
+				item: { count: 1, id: "vinery:noir_wine" }
+				type: "item"
+			}]
+			x: 5.8d
+			y: 6.7d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "3FD8F19A552DFF43"
+			rewards: [{
+				id: "0514738404140349"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5670D6FA8CA775EC"
+				item: { count: 1, id: "vinery:mellohi_wine" }
+				type: "item"
+			}]
+			x: 6.6d
+			y: 8.2d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "33EC5095D7075F75"
+			rewards: [{
+				id: "4A14D4EC7F20B7DE"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "188576158692034C"
+				item: { count: 1, id: "vinery:strad_wine" }
+				type: "item"
+			}]
+			x: 6.3d
+			y: 9.9d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "5F2889FD5683E846"
+			rewards: [{
+				id: "59FBD5070FD6B856"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "085CD87FC3AF0F2E"
+				item: { count: 1, id: "vinery:solaris_wine" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "42FD463BE384D944"
+			rewards: [{
+				id: "32FBF067C2844541"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6962E2196757548D"
+				item: { count: 1, id: "vinery:bolvar_wine" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "030F959DB73C93D4"
+			rewards: [{
+				id: "299E2421C255819D"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FE1790117C0A9EF"
+				item: { count: 1, id: "vinery:chenet_wine" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.9d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "10A3341C38F6736C"
+			rewards: [{
+				id: "5EE44FB071F6D121"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3ADD258D896FB29F"
+				item: { count: 1, id: "vinery:clark_wine" }
+				type: "item"
+			}]
+			x: 1.7d
+			y: 8.2d
+		}
+		{
+			dependencies: ["2384E40FA5C6ABCF"]
+			id: "048AF1E9866CC6E8"
+			rewards: [{
+				id: "0F351328470B73CF"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62848FC22C3C62DE"
+				item: { count: 1, id: "vinery:cristel_wine" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.7d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:glowing_wine"
+			}
+			id: "7765CC0CD97F5D95"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "2F9BAC4DAD49CCBA"
+				type: "checkmark"
+			}]
+			x: -4.1d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "357DF231DF1BF3A1"
+			rewards: [{
+				id: "51A2563354A836C1"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69928F38FD487CFE"
+				item: { count: 1, id: "vinery:apple_wine" }
+				type: "item"
+			}]
+			x: -4.1d
+			y: 5.3d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "574C114E6CF741C2"
+			rewards: [{
+				id: "66C08B92ACB97E84"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E2804764A81765B"
+				item: { count: 1, id: "vinery:cherry_wine" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.7d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "3673F52991B24F51"
+			rewards: [{
+				id: "301BC927E4DF3542"
+				table_id: 4541943787926813295L
+				type: "random"
+			}]
+			tasks: [{
+				id: "228C3EB363C96B1C"
+				item: { count: 1, id: "vinery:chorus_wine" }
+				type: "item"
+			}]
+			x: -1.2d
+			y: 6.9d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "480E6E0753D221FC"
+			rewards: [{
+				id: "1100DFAC5FDB1CDF"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A31D6A1C6C74EDD"
+				item: { count: 1, id: "vinery:eiswein" }
+				type: "item"
+			}]
+			x: -0.8d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "7BB3FB5D2A2488DC"
+			rewards: [{
+				id: "7874D2A037FC449F"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "296098F1DB655C3B"
+				item: { count: 1, id: "vinery:glowing_wine" }
+				type: "item"
+			}]
+			x: -1.2d
+			y: 10.3d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "2E424F2D720F09A5"
+			rewards: [{
+				id: "56EF628DAE966F8E"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "619DAA9D56012E0C"
+				item: { count: 1, id: "vinery:magnetic_wine" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "6B8DB58CC00BA507"
+			rewards: [{
+				id: "27FDCBFC157D6654"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "248845852E901A73"
+				item: { count: 1, id: "vinery:stal_wine" }
+				type: "item"
+			}]
+			x: -4.1d
+			y: 11.9d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "7B623DC585BB652E"
+			rewards: [{
+				id: "0E25A0C560FAB139"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "008C36F14DA3E009"
+				item: { count: 1, id: "vinery:lilitu_wine" }
+				type: "item"
+			}]
+			x: -5.8d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "423BDF97BAF36F4D"
+			rewards: [{
+				id: "0196B3DAAFB324EA"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37C0CDE95755D70B"
+				item: { count: 1, id: "vinery:jellie_wine" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 10.3d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "1499D9D6631AD51C"
+			rewards: [{
+				id: "74D46776D2BFEC38"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "259439E2580F95CF"
+				item: { count: 1, id: "vinery:aegis_wine" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "04BC79F2E07E24B6"
+			rewards: [{
+				id: "60F339BB67854CAC"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "563817FD64CFF3AF"
+				item: { count: 1, id: "vinery:creepers_crush" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.9d
+		}
+		{
+			dependencies: ["7765CC0CD97F5D95"]
+			id: "7E194D10F32E7630"
+			rewards: [{
+				id: "3C27DCC818708E5A"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FBB5A2398F6E10C"
+				item: { count: 1, id: "vinery:villagers_fright" }
+				type: "item"
+			}]
+			x: -5.8d
+			y: 5.7d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:mead"
+			}
+			id: "3893C2502CFBA9A4"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "0DEAA51E2A7DB29B"
+				type: "checkmark"
+			}]
+			x: -9.3d
+			y: 2.1d
+		}
+		{
+			dependencies: ["3893C2502CFBA9A4"]
+			id: "087E2478F34DD405"
+			rewards: [{
+				id: "7D096271C63519D2"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "159A62AD6A4C0172"
+				item: { count: 1, id: "vinery:apple_cider" }
+				type: "item"
+			}]
+			x: -9.3d
+			y: -0.3d
+		}
+		{
+			dependencies: ["3893C2502CFBA9A4"]
+			id: "38E0E8B3E9E829FA"
+			rewards: [{
+				id: "24341632EC931EC1"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41FCF4FEB588E893"
+				item: { count: 1, id: "vinery:kelp_cider" }
+				type: "item"
+			}]
+			x: -6.9d
+			y: 2.1d
+		}
+		{
+			dependencies: ["3893C2502CFBA9A4"]
+			id: "47D12E24FAE71C66"
+			rewards: [{
+				id: "2C5CE8C4B6FC94A7"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75100F086C0FEDAE"
+				item: { count: 1, id: "vinery:mead" }
+				type: "item"
+			}]
+			x: -9.3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3893C2502CFBA9A4"]
+			id: "6D06C03681718605"
+			rewards: [{
+				id: "5A14F842EB33498B"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2169351EB5B715AC"
+				item: { count: 1, id: "vinery:jo_special_mixture" }
+				type: "item"
+			}]
+			x: -11.7d
+			y: 2.1d
+		}
+		{
+			dependencies: ["4C21F10330B45FA9"]
+			icon: {
+				id: "vinery:winemaker_apron"
+			}
+			id: "334F05CF32EB83CB"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "22AA3D1BBC7753C5"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["334F05CF32EB83CB"]
+			id: "5AA7113439048F3C"
+			rewards: [{
+				id: "29D7516806433356"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C864E82F070D594"
+				item: { count: 1, id: "vinery:winemaker_apron" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -8.4d
+		}
+		{
+			dependencies: ["334F05CF32EB83CB"]
+			id: "4034EEFCE8363780"
+			rewards: [{
+				id: "115F08477CE39F23"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D1C629EA0429EA4"
+				item: { count: 1, id: "vinery:winemaker_boots" }
+				type: "item"
+			}]
+			x: -5.1d
+			y: -6.0d
+		}
+		{
+			dependencies: ["334F05CF32EB83CB"]
+			id: "268B16A690FE4FA4"
+			rewards: [{
+				id: "07E3541413D5CC71"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DF5A2FC73B9F438"
+				item: { count: 1, id: "vinery:winemaker_leggings" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.6d
+		}
+		{
+			dependencies: ["334F05CF32EB83CB"]
+			id: "2B846584D2CB3925"
+			rewards: [{
+				id: "3CFE0ACED28D93F7"
+				table_id: 1359340372384366459L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12FDD6136169BD96"
+				item: { count: 1, id: "vinery:straw_hat" }
+				type: "item"
+			}]
+			x: -9.9d
+			y: -6.0d
+		}
+	]
+}

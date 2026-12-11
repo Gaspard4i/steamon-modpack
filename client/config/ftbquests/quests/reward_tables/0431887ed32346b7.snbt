@@ -1,0 +1,187 @@
+{
+	icon: {
+		id: "cobblemonarmory:nates_hat"
+	}
+	id: "0431887ED32346B7"
+	loot_size: 1
+	order_index: 97
+	rewards: [
+		{
+			id: "24FD53FEAC821A39"
+			item: {
+				count: 1
+				id: "cobblemonarmory:nates_hat"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6E8B02FCF4D093D0"
+			item: {
+				count: 1
+				id: "cobblemonarmory:elios_hat"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "784B9070568309AB"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_blaziken_armor_boots"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6489B6803353A580"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_eevee_armor_chestplate"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "0429F2D87461DC80"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_flareon_armor_boots"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "47CF0432EF0755EB"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_jolteon_armor_helmet"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "615E397349E4481A"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_metagross_armor_leggings"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "7F9C4561B80D3A47"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_torterra_armor_leggings"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "210281E8BDFA47E1"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "05E26E08A60CFC6C"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "39631A9A37575269"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "45A27C505A71C03D"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "322C20C1E53238A5"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "2E48DCB339AC6AB0"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "376D8100C2E5C96F"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "621F368275D4E25C"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "6C30E518BF854553"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "39E3D2BB2A36C05B"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "15E0E9B7A8095788"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "05BA4DC1EF689F3E"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "4D85689102394620"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

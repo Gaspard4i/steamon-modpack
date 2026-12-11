@@ -1,0 +1,152 @@
+{
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "19F577F09E893372"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 8
+			id: "2B9BD005403DEE42"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "50138484886BCA59"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 6
+			id: "0CFA888F9D477D3D"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 4
+			id: "26C1E9279E03DFAD"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "42E92BFD1F400279"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "32F6F236ED1716B7"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "6E59C127A97D2FB8"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "63AC157DB72FD583"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2FCC3E5B3EDE39E4"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "01A3CB422B705460"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "52EEA22F3DA7106C"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "78ADC75D22728621"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4EB3BDD9041A4E11"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "3EF573444902A8AD"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "5606E9990620E1D4"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "476A58346637AE26"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

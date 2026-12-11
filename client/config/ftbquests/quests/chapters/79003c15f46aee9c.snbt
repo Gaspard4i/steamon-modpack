@@ -1,0 +1,888 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "79003c15f46aee9c"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "cobblemon:oran_berry"
+	}
+	id: "79003C15F46AEE9C"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblemon:sitrus_berry"
+			}
+			id: "0AA28C8ED3511B75"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0547966ADEC6CD73"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "01BDDE09D49ED42D"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "2C4BF3CD3EBDEA56"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.4d
+		}
+		{
+			dependencies: ["01BDDE09D49ED42D"]
+			id: "33F063BD7416A2AC"
+			rewards: [{
+				id: "0860CB6726A1E3E6"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1E5758563CC9E9F0"
+					item: { count: 1, id: "cobblemon:oran_berry" }
+					type: "item"
+				}
+				{
+					id: "032F57134BFC1A47"
+					item: { count: 1, id: "cobblemon:sitrus_berry" }
+					type: "item"
+				}
+				{
+					id: "2E4FAACFAAFC88FF"
+					item: { count: 1, id: "cobblemon:leppa_berry" }
+					type: "item"
+				}
+				{
+					id: "0BB3C99FC30BB43C"
+					item: { count: 1, id: "cobblemon:cheri_berry" }
+					type: "item"
+				}
+				{
+					id: "52388DDBE8E1A526"
+					item: { count: 1, id: "cobblemon:chesto_berry" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["01BDDE09D49ED42D"]
+			id: "75C4448636A0A14A"
+			rewards: [{
+				id: "6F65C6110201C3E0"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "32150B85BA095E60"
+					item: { count: 1, id: "cobblemon:pecha_berry" }
+					type: "item"
+				}
+				{
+					id: "2A73FE7F0BEF1A2D"
+					item: { count: 1, id: "cobblemon:rawst_berry" }
+					type: "item"
+				}
+				{
+					id: "2C4E46357753DD64"
+					item: { count: 1, id: "cobblemon:aspear_berry" }
+					type: "item"
+				}
+				{
+					id: "0B7EF5306C083FF2"
+					item: { count: 1, id: "cobblemon:persim_berry" }
+					type: "item"
+				}
+				{
+					id: "560715F086273076"
+					item: { count: 1, id: "cobblemon:lum_berry" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:occa_berry"
+			}
+			id: "5C09C60C5850AEBB"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "73B09E39805B5E65"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["5C09C60C5850AEBB"]
+			id: "3600A718C7F4BB80"
+			rewards: [{
+				id: "5F1FC74F7D1C8D3D"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5FD3F4C6DF0DCEA2"
+					item: { count: 1, id: "cobblemon:occa_berry" }
+					type: "item"
+				}
+				{
+					id: "0AD376D4A40662C0"
+					item: { count: 1, id: "cobblemon:passho_berry" }
+					type: "item"
+				}
+				{
+					id: "401E7ADA0AAE756B"
+					item: { count: 1, id: "cobblemon:wacan_berry" }
+					type: "item"
+				}
+				{
+					id: "7546AE985BCD5D5C"
+					item: { count: 1, id: "cobblemon:rindo_berry" }
+					type: "item"
+				}
+				{
+					id: "73B9FA0B01113575"
+					item: { count: 1, id: "cobblemon:yache_berry" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -5.6d
+		}
+		{
+			dependencies: ["5C09C60C5850AEBB"]
+			id: "63EA420ACB767376"
+			rewards: [{
+				id: "590C564A40D199B1"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "756BB2044092C453"
+					item: { count: 1, id: "cobblemon:chople_berry" }
+					type: "item"
+				}
+				{
+					id: "569D5612DF2CA48C"
+					item: { count: 1, id: "cobblemon:kebia_berry" }
+					type: "item"
+				}
+				{
+					id: "02B82C37B848FAF6"
+					item: { count: 1, id: "cobblemon:shuca_berry" }
+					type: "item"
+				}
+				{
+					id: "3EABFE115EC38582"
+					item: { count: 1, id: "cobblemon:coba_berry" }
+					type: "item"
+				}
+				{
+					id: "1FA31F28691ABF87"
+					item: { count: 1, id: "cobblemon:payapa_berry" }
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: -3.2d
+		}
+		{
+			dependencies: ["5C09C60C5850AEBB"]
+			id: "619A92E1FC62902B"
+			rewards: [{
+				id: "7ED035973CD6EE20"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4EDDFE09A2DF68CB"
+					item: { count: 1, id: "cobblemon:tanga_berry" }
+					type: "item"
+				}
+				{
+					id: "7D6A02F36D1F0AC6"
+					item: { count: 1, id: "cobblemon:charti_berry" }
+					type: "item"
+				}
+				{
+					id: "4C114C2964ACC2FF"
+					item: { count: 1, id: "cobblemon:kasib_berry" }
+					type: "item"
+				}
+				{
+					id: "5EC8A721FFC92D34"
+					item: { count: 1, id: "cobblemon:haban_berry" }
+					type: "item"
+				}
+				{
+					id: "68596B7419625A70"
+					item: { count: 1, id: "cobblemon:colbur_berry" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["5C09C60C5850AEBB"]
+			id: "1D3C72C1E59FE095"
+			rewards: [{
+				id: "4289C694D5F3A844"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1199C3191D052F1D"
+					item: { count: 1, id: "cobblemon:babiri_berry" }
+					type: "item"
+				}
+				{
+					id: "257AD6C7B0885F66"
+					item: { count: 1, id: "cobblemon:roseli_berry" }
+					type: "item"
+				}
+				{
+					id: "17E60403630D0EEE"
+					item: { count: 1, id: "cobblemon:chilan_berry" }
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: -3.2d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:liechi_berry"
+			}
+			id: "022215C5897F9D92"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "1433DE752C3A47DA"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 3.2d
+		}
+		{
+			dependencies: ["022215C5897F9D92"]
+			id: "326AAE59807A57B0"
+			rewards: [{
+				id: "358495A210445A2A"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1EBAA83BD0E450F9"
+					item: { count: 1, id: "cobblemon:liechi_berry" }
+					type: "item"
+				}
+				{
+					id: "5F9747CE59EB589A"
+					item: { count: 1, id: "cobblemon:ganlon_berry" }
+					type: "item"
+				}
+				{
+					id: "7CCE4C4F489116DF"
+					item: { count: 1, id: "cobblemon:salac_berry" }
+					type: "item"
+				}
+				{
+					id: "7F3C1A7260B3F886"
+					item: { count: 1, id: "cobblemon:petaya_berry" }
+					type: "item"
+				}
+				{
+					id: "4868CD985076081F"
+					item: { count: 1, id: "cobblemon:apicot_berry" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.8d
+		}
+		{
+			dependencies: ["022215C5897F9D92"]
+			id: "1C545D171666BE48"
+			rewards: [{
+				id: "0D78756CA5A2829B"
+				table_id: 8384004425464096609L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "221A565611A8F7B7"
+					item: { count: 1, id: "cobblemon:lansat_berry" }
+					type: "item"
+				}
+				{
+					id: "5EC254AAF017038E"
+					item: { count: 1, id: "cobblemon:starf_berry" }
+					type: "item"
+				}
+				{
+					id: "63A41D5F9DCF94BF"
+					item: { count: 1, id: "cobblemon:micle_berry" }
+					type: "item"
+				}
+				{
+					id: "012A18F744C6C17C"
+					item: { count: 1, id: "cobblemon:custap_berry" }
+					type: "item"
+				}
+				{
+					id: "5F97153AB5EEADD2"
+					item: { count: 1, id: "cobblemon:enigma_berry" }
+					type: "item"
+				}
+			]
+			x: 7.6d
+			y: 4.4d
+		}
+		{
+			dependencies: ["022215C5897F9D92"]
+			id: "62930ECE4DF6F7E8"
+			rewards: [{
+				id: "0EF0262DCD47382C"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2BF655BB9B518F3C"
+					item: { count: 1, id: "cobblemon:jaboca_berry" }
+					type: "item"
+				}
+				{
+					id: "26D7FDAFD570ABF8"
+					item: { count: 1, id: "cobblemon:rowap_berry" }
+					type: "item"
+				}
+				{
+					id: "5DC23AA1824B5C52"
+					item: { count: 1, id: "cobblemon:kee_berry" }
+					type: "item"
+				}
+				{
+					id: "436D302A7F452C80"
+					item: { count: 1, id: "cobblemon:maranga_berry" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 4.4d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:pomeg_berry"
+			}
+			id: "0D1F44BF2E8E90C7"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "41F2581DB1552DFE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "79931C02CE2551D5"
+			rewards: [{
+				id: "2EA9736820D02373"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2C0F71DAEE8BB52B"
+					item: { count: 1, id: "cobblemon:pomeg_berry" }
+					type: "item"
+				}
+				{
+					id: "7A34C7CCEB864472"
+					item: { count: 1, id: "cobblemon:kelpsy_berry" }
+					type: "item"
+				}
+				{
+					id: "700E8017AB6213BD"
+					item: { count: 1, id: "cobblemon:qualot_berry" }
+					type: "item"
+				}
+				{
+					id: "47D0AB7492EDF0CE"
+					item: { count: 1, id: "cobblemon:hondew_berry" }
+					type: "item"
+				}
+				{
+					id: "1D2FC43033EA72E6"
+					item: { count: 1, id: "cobblemon:grepa_berry" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "166F5C043DB7D4DB"
+			rewards: [{
+				id: "3EEF338652B5A61C"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "47D9BBA6BD72136E"
+					item: { count: 1, id: "cobblemon:tamato_berry" }
+					type: "item"
+				}
+				{
+					id: "3B0089671DC26E06"
+					item: { count: 1, id: "cobblemon:figy_berry" }
+					type: "item"
+				}
+				{
+					id: "39EA84AD95196C99"
+					item: { count: 1, id: "cobblemon:wiki_berry" }
+					type: "item"
+				}
+				{
+					id: "49E0EF46BA5C0F89"
+					item: { count: 1, id: "cobblemon:mago_berry" }
+					type: "item"
+				}
+				{
+					id: "6B8A234C25CDCC56"
+					item: { count: 1, id: "cobblemon:aguav_berry" }
+					type: "item"
+				}
+			]
+			x: 2.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "33BE8D02E0688392"
+			rewards: [{
+				id: "045E447BC504B389"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4474661F76FB1DF0"
+					item: { count: 1, id: "cobblemon:iapapa_berry" }
+					type: "item"
+				}
+				{
+					id: "24E127DAEB93D1BE"
+					item: { count: 1, id: "cobblemon:belue_berry" }
+					type: "item"
+				}
+				{
+					id: "15824827DFE830B0"
+					item: { count: 1, id: "cobblemon:bluk_berry" }
+					type: "item"
+				}
+				{
+					id: "261E2DDC372482A8"
+					item: { count: 1, id: "cobblemon:candied_berry" }
+					type: "item"
+				}
+				{
+					id: "08A21D71B3ACB56A"
+					item: { count: 1, id: "cobblemon:cornn_berry" }
+					type: "item"
+				}
+			]
+			x: 2.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "69F78E369DE0AA61"
+			rewards: [{
+				id: "2C68139017DD4E42"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5E4BC314966F44C5"
+					item: { count: 1, id: "cobblemon:durin_berry" }
+					type: "item"
+				}
+				{
+					id: "53CAB83EAEBB7BB5"
+					item: { count: 1, id: "cobblemon:eggant_berry" }
+					type: "item"
+				}
+				{
+					id: "7765CCA9220E159F"
+					item: { count: 1, id: "cobblemon:hopo_berry" }
+					type: "item"
+				}
+				{
+					id: "0F9A483A9EF4CE96"
+					item: { count: 1, id: "cobblemon:magost_berry" }
+					type: "item"
+				}
+				{
+					id: "4A27C9684B650906"
+					item: { count: 1, id: "cobblemon:nanab_berry" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "316D7B72181B6B6C"
+			rewards: [{
+				id: "7FB2F18228066F72"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "231DEFE52F1F2131"
+					item: { count: 1, id: "cobblemon:nomel_berry" }
+					type: "item"
+				}
+				{
+					id: "69CE4D9CDA03DB12"
+					item: { count: 1, id: "cobblemon:pamtre_berry" }
+					type: "item"
+				}
+				{
+					id: "7CD1FFB6471BB333"
+					item: { count: 1, id: "cobblemon:pinap_berry" }
+					type: "item"
+				}
+				{
+					id: "2844EAE3375E516C"
+					item: { count: 1, id: "cobblemon:rabuta_berry" }
+					type: "item"
+				}
+				{
+					id: "1D6B292483B618F1"
+					item: { count: 1, id: "cobblemon:razz_berry" }
+					type: "item"
+				}
+			]
+			x: -2.1d
+			y: 7.6d
+		}
+		{
+			dependencies: ["0D1F44BF2E8E90C7"]
+			id: "3002A9200A7250DD"
+			rewards: [{
+				id: "264201D3847FC010"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7A4F2E30F49CB899"
+					item: { count: 1, id: "cobblemon:spelon_berry" }
+					type: "item"
+				}
+				{
+					id: "2E9BFCAC18AA0E6F"
+					item: { count: 1, id: "cobblemon:touga_berry" }
+					type: "item"
+				}
+				{
+					id: "65F5B2F3D1861C2D"
+					item: { count: 1, id: "cobblemon:watmel_berry" }
+					type: "item"
+				}
+				{
+					id: "424BDA0B815DBA32"
+					item: { count: 1, id: "cobblemon:wepear_berry" }
+					type: "item"
+				}
+			]
+			x: -2.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:big_malasada"
+			}
+			id: "2F657AB8B45DCF49"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "04E841E6D008D423"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: 3.2d
+		}
+		{
+			dependencies: ["2F657AB8B45DCF49"]
+			id: "092A342F018DAA6F"
+			rewards: [{
+				id: "279D5424DB9BE5BB"
+				table_id: 5544396291402452844L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "0A68BCB7B217824F"
+					item: { count: 1, id: "cobblemon:big_malasada" }
+					type: "item"
+				}
+				{
+					id: "1FE7AA06F99DD24A"
+					item: { count: 1, id: "cobblemon:jubilife_muffin" }
+					type: "item"
+				}
+				{
+					id: "3998D7F5C9D9931C"
+					item: { count: 1, id: "cobblemon:lava_cookie" }
+					type: "item"
+				}
+				{
+					id: "1E8CBFF07BA162EE"
+					item: { count: 1, id: "cobblemon:old_gateau" }
+					type: "item"
+				}
+				{
+					id: "2109AABF13519DBD"
+					item: { count: 1, id: "cobblemon:whipped_dream" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 0.8d
+		}
+		{
+			dependencies: ["2F657AB8B45DCF49"]
+			id: "2E4D29EED547F438"
+			rewards: [{
+				id: "551677B257711C26"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "5A73F38A6DB0125E"
+					item: { count: 1, id: "cobblemon:casteliacone" }
+					type: "item"
+				}
+				{
+					id: "2ED3C8C55A77B2E0"
+					item: { count: 1, id: "cobblemon:rage_candy_bar" }
+					type: "item"
+				}
+				{
+					id: "0C5E2C4002D6B9E3"
+					item: { count: 1, id: "cobblemon:pewter_crunchies" }
+					type: "item"
+				}
+				{
+					id: "5E38D02BDDBFB3B3"
+					item: { count: 1, id: "cobblemon:lumiose_galette" }
+					type: "item"
+				}
+			]
+			x: -3.1d
+			y: 3.2d
+		}
+		{
+			dependencies: ["2F657AB8B45DCF49"]
+			id: "1109E777E6AC1024"
+			rewards: [{
+				id: "4ABB6902ECF74EA1"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7351AA2BA1489A4B"
+					item: { count: 1, id: "cobblemon:leek_and_potato_stew" }
+					type: "item"
+				}
+				{
+					id: "56E39C71BFF3C10D"
+					item: { count: 1, id: "cobblemon:open_faced_sandwich" }
+					type: "item"
+				}
+				{
+					id: "2D315DA125DA572E"
+					item: { count: 1, id: "cobblemon:ponigiri" }
+					type: "item"
+				}
+				{
+					id: "494BDAD032361C25"
+					item: { count: 1, id: "cobblemon:smoked_tail_curry" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 5.6d
+		}
+		{
+			dependencies: ["2F657AB8B45DCF49"]
+			id: "1A8E151EE908F77B"
+			rewards: [{
+				id: "654726EB240FF4C8"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7236C69447A52AD5"
+				item: { count: 1, id: "cobblemon:sinister_tea" }
+				type: "item"
+			}]
+			x: -7.9d
+			y: 3.2d
+		}
+		{
+			dependencies: ["0AA28C8ED3511B75"]
+			icon: {
+				id: "cobblemon:medicinal_leek"
+			}
+			id: "3D6BEDEF59A0287D"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "49F09C08EDA9989F"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["3D6BEDEF59A0287D"]
+			id: "6AB221193016EA35"
+			rewards: [{
+				id: "457C5BE6927CB95E"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1FCFD549DCB36793"
+					item: { count: 1, id: "cobblemon:medicinal_leek" }
+					type: "item"
+				}
+				{
+					id: "5EFAF9EDFAE7A973"
+					item: { count: 1, id: "cobblemon:roasted_leek" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -5.6d
+		}
+		{
+			dependencies: ["3D6BEDEF59A0287D"]
+			id: "2A0C641238B44D76"
+			rewards: [{
+				id: "1EF8A15381234E2C"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49DB0FE9D3D76128"
+				item: { count: 1, id: "cobblemon:hearty_grains" }
+				type: "item"
+			}]
+			x: -3.3d
+			y: -3.9d
+		}
+		{
+			dependencies: ["3D6BEDEF59A0287D"]
+			id: "7C3B080F95A656AF"
+			rewards: [{
+				id: "7F8054C88B2C04BC"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "464CBA9A4CA7C0D1"
+					item: { count: 1, id: "cobblemon:vivichoke" }
+					type: "item"
+				}
+				{
+					id: "323C527FFC25A069"
+					item: { count: 1, id: "cobblemon:vivichoke_seeds" }
+					type: "item"
+				}
+				{
+					id: "61AE600D94C3D894"
+					item: { count: 1, id: "cobblemon:vivichoke_dip" }
+					type: "item"
+				}
+			]
+			x: -4.1d
+			y: -1.3d
+		}
+		{
+			dependencies: ["3D6BEDEF59A0287D"]
+			id: "260706A9EA51EFC4"
+			rewards: [{
+				id: "47BA19DFBD15D0E5"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6AFDDB8CEF68D266"
+				item: { count: 1, id: "cobblemon:luminous_moss" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["3D6BEDEF59A0287D"]
+			id: "773C4CA36AA144BB"
+			rewards: [{
+				id: "6EBD7B05B5F8C97A"
+				table_id: 3335182178709815580L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18ABAA34123D8CAA"
+				item: { count: 1, id: "cobblemon:poke_bait" }
+				type: "item"
+			}]
+			x: -7.8d
+			y: -3.9d
+		}
+	]
+}

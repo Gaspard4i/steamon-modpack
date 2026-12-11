@@ -1,0 +1,195 @@
+{
+	icon: {
+		id: "mega_showdown:keystone"
+	}
+	id: "334699D006D7E205"
+	loot_size: 1
+	order_index: 102
+	rewards: [
+		{
+			count: 2
+			id: "482A5A77C789D906"
+			item: {
+				count: 1
+				id: "mega_showdown:keystone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "052145B2DBA59EC2"
+			item: {
+				count: 1
+				id: "mega_showdown:lisia_mega_tiara"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "0C3D9D5860C94210"
+			item: {
+				count: 1
+				id: "mega_showdown:abomasite"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "1B9AE6CC8CF1518D"
+			item: {
+				count: 1
+				id: "mega_showdown:ampharosite"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "10C519E65945E5C2"
+			item: {
+				count: 1
+				id: "mega_showdown:blastoisinite"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "2097592AE4D6C302"
+			item: {
+				count: 1
+				id: "mega_showdown:chesnaughtite"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "6F5C3A89DFC34832"
+			item: {
+				count: 1
+				id: "mega_showdown:dragoninite"
+			}
+		}
+		{
+			count: 2
+			id: "77F9964B9AF4DA39"
+			item: {
+				count: 1
+				id: "mega_showdown:feraligite"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "3C24726F030EED50"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "7909837619E6E59F"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "0CE47073FA057C41"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "02BF61120C08EDE3"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "636A647DA7955FED"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "43F7D271A3ABD4F1"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "072B42916C94FCC9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "232DCD2656323FD5"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "3CF8B672330B76DD"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "767BA590F3DF6252"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "2A472B334EBE04E8"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "5B6764D539F8D35E"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "32FBC97A5E2B0859"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

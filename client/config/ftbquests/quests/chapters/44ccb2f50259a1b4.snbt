@@ -1,0 +1,944 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "44ccb2f50259a1b4"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "culturaldelights:corn_cob"
+	}
+	id: "44CCB2F50259A1B4"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "culturaldelights:corn_cob"
+			}
+			id: "5ECC93723EE50BF5"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "709D98A82E8C4168"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ECC93723EE50BF5"]
+			icon: {
+				id: "culturaldelights:corn_cob"
+			}
+			id: "073DC3F8A8A74B37"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "6F47A41913E7F61D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.8d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "5E34894FBC927B2D"
+			rewards: [{
+				id: "3111E769B1B21481"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7A05AA37A4B18474"
+					item: { count: 1, id: "culturaldelights:corn_cob" }
+					type: "item"
+				}
+				{
+					id: "2835247E0C0F6B00"
+					item: { count: 1, id: "culturaldelights:corn_kernels" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -10.3d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "3FB44FE4EAC1F3CF"
+			rewards: [{
+				id: "7775C06445F44E77"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "280B40766300E872"
+					item: { count: 1, id: "culturaldelights:cucumber" }
+					type: "item"
+				}
+				{
+					id: "6C025FDD4EEEA820"
+					item: { count: 1, id: "culturaldelights:cucumber_seeds" }
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: -9.7d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "7ECD14F43F123BB6"
+			rewards: [{
+				id: "2FFC6EF024225CC5"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3CB6346ADDC371A6"
+					item: { count: 1, id: "culturaldelights:eggplant" }
+					type: "item"
+				}
+				{
+					id: "0B9FCFE6ED84F16D"
+					item: { count: 1, id: "culturaldelights:white_eggplant" }
+					type: "item"
+				}
+				{
+					id: "5A1B2A11421CE8FC"
+					item: { count: 1, id: "culturaldelights:eggplant_seeds" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -8.3d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "1DD9A7BA90767124"
+			rewards: [{
+				id: "002745B242BC22D7"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "13E22469B4BDFC18"
+					item: { count: 1, id: "culturaldelights:avocado" }
+					type: "item"
+				}
+				{
+					id: "009A876846F20EF5"
+					item: { count: 1, id: "culturaldelights:avocado_pit" }
+					type: "item"
+				}
+				{
+					id: "1B1B1F562A6FC08D"
+					item: { count: 1, id: "culturaldelights:avocado_sapling" }
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: -6.6d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "27E1AA7052EB4232"
+			rewards: [{
+				id: "6121C3AF7E4B9329"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7BC628CB8786AB2D"
+				item: { count: 1, id: "culturaldelights:mint" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: -5.5d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "3F1BD70639BE1BE2"
+			rewards: [{
+				id: "2C1B2A8B52BA2F89"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "064CA35BC0440BE9"
+				item: { count: 1, id: "culturaldelights:beans" }
+				type: "item"
+			}]
+			x: -0.9d
+			y: -5.5d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "2860C7779646A7BF"
+			rewards: [{
+				id: "21EBCAB056CFF207"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "744B0A45C56454C5"
+				item: { count: 1, id: "culturaldelights:cinnamon" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: -6.6d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "3F728026606DE442"
+			rewards: [{
+				id: "2E2A360524004BBF"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50B8F4AC8D286AE8"
+				item: { count: 1, id: "culturaldelights:agave" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -8.3d
+		}
+		{
+			dependencies: ["073DC3F8A8A74B37"]
+			id: "3283D33B58549064"
+			rewards: [{
+				id: "749C056A1151C72C"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2F0DACAE3755D61C"
+					item: { count: 1, id: "culturaldelights:wild_corn" }
+					type: "item"
+				}
+				{
+					id: "48AB12435CAE928E"
+					item: { count: 1, id: "culturaldelights:wild_cucumbers" }
+					type: "item"
+				}
+				{
+					id: "5ECF32B3FA3EB226"
+					item: { count: 1, id: "culturaldelights:wild_eggplants" }
+					type: "item"
+				}
+				{
+					id: "5310ED464600667B"
+					item: { count: 1, id: "culturaldelights:wild_beans" }
+					type: "item"
+				}
+			]
+			x: -1.6d
+			y: -9.7d
+		}
+		{
+			dependencies: ["5ECC93723EE50BF5"]
+			icon: {
+				id: "culturaldelights:cheese_wheel"
+			}
+			id: "722CDC1BCBFD2889"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "0F6A8BC03742CEAE"
+				type: "checkmark"
+			}]
+			x: 7.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "1D88A24D0E254C46"
+			rewards: [{
+				id: "41035147F78DE58E"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "235C20BE87B521B6"
+				item: { count: 1, id: "culturaldelights:tortilla" }
+				type: "item"
+			}]
+			x: 7.8d
+			y: -3.1d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "5B4AFBA1FF484B39"
+			rewards: [{
+				id: "78A5895E4ECFDF67"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "369763E01C4AD436"
+				item: { count: 1, id: "culturaldelights:tortilla_chips" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "6689D584640483B6"
+			rewards: [{
+				id: "170A3072BA88990C"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A5B457064D85539"
+				item: { count: 1, id: "culturaldelights:cheese_wedge" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: -1.3d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "548079ED8279392F"
+			rewards: [{
+				id: "746214F52956C280"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54C1BFFD58C2ABBA"
+				item: { count: 1, id: "culturaldelights:cheese_wheel" }
+				type: "item"
+			}]
+			x: 10.9d
+			y: 0.4d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "779EBA975DF813DF"
+			rewards: [{
+				id: "089F704A2983DD17"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "562D2A9A715F46F7"
+				item: { count: 1, id: "culturaldelights:butter" }
+				type: "item"
+			}]
+			x: 10.1d
+			y: 2.0d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "74F63DF042CB5A2C"
+			rewards: [{
+				id: "2D2121D183A5DABE"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D28336ECC4E5B64"
+				item: { count: 1, id: "culturaldelights:tofu" }
+				type: "item"
+			}]
+			x: 8.7d
+			y: 2.9d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "6DD1467DB340935D"
+			rewards: [{
+				id: "04683E0EF0B26B67"
+				table_id: 4174458500843969326L
+				type: "random"
+			}]
+			tasks: [{
+				id: "38C7F1D2B0615CBB"
+				item: { count: 1, id: "culturaldelights:vinegar" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.9d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "2DED3F22B03BF58A"
+			rewards: [{
+				id: "39A2175C38596741"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "025D319614200499"
+				item: { count: 1, id: "culturaldelights:corn_dough" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "788056DAAF91AFB1"
+			rewards: [{
+				id: "33AB602D13E0179D"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4241D9EAB9A9648B"
+				item: { count: 1, id: "culturaldelights:popcorn" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "57B7189F402E10ED"
+			rewards: [{
+				id: "6C132E4A7D9C5AFB"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3CCD5F3F8C82AB6E"
+				item: { count: 1, id: "culturaldelights:pickle" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["722CDC1BCBFD2889"]
+			id: "170674DE76EF3A63"
+			rewards: [{
+				id: "5FDAC15D5C2177D5"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E87374E6B332360"
+				item: { count: 1, id: "culturaldelights:refried_beans" }
+				type: "item"
+			}]
+			x: 6.2d
+			y: -2.6d
+		}
+		{
+			dependencies: ["5ECC93723EE50BF5"]
+			icon: {
+				id: "culturaldelights:avocado_toast"
+			}
+			id: "5563E50725C44D08"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "27FB272EDC3ACB62"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "76238D00B19D67AA"
+			rewards: [{
+				id: "522F9E2FAB51AA53"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "537CEFA75C0E31E1"
+				item: { count: 1, id: "culturaldelights:avocado_toast" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.1d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "4A4A8AED55A9D2F3"
+			rewards: [{
+				id: "12429B6519182ED1"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "267888A217F099CF"
+				item: { count: 1, id: "culturaldelights:beef_burrito" }
+				type: "item"
+			}]
+			x: 1.7d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "5B807A90DE814EC3"
+			rewards: [{
+				id: "34496227A906818A"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7ABD7B98C7DF36AD"
+				item: { count: 1, id: "culturaldelights:chicken_taco" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "5B99C4CCF914BF57"
+			rewards: [{
+				id: "4162CB8AD826FAE1"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E223FEB5C060831"
+				item: { count: 1, id: "culturaldelights:fish_taco" }
+				type: "item"
+			}]
+			x: 4.2d
+			y: 5.7d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "2667692CA2045011"
+			rewards: [{
+				id: "49367D4C24A519F4"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "35F9E18011710AAF"
+				item: { count: 1, id: "culturaldelights:elote" }
+				type: "item"
+			}]
+			x: 4.7d
+			y: 7.4d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "2ED4A08A64B5DC29"
+			rewards: [{
+				id: "52B89CF17BA79A12"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E69394F601B3110"
+				item: { count: 1, id: "culturaldelights:empanada" }
+				type: "item"
+			}]
+			x: 4.6d
+			y: 9.1d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "2DCFD9F26EC6A4A8"
+			rewards: [{
+				id: "1E803DE565F19F24"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54EE33F6307CE522"
+				item: { count: 1, id: "culturaldelights:eggplant_parmesan" }
+				type: "item"
+			}]
+			x: 3.8d
+			y: 10.7d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "2A613285FE8B2A4A"
+			rewards: [{
+				id: "6584CEBFCE445514"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D37465BDB2F40F0"
+				item: { count: 1, id: "culturaldelights:creamed_corn" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 11.9d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "3BFBC73699A4EFDD"
+			rewards: [{
+				id: "4F48470F9E21F1CC"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FF2D2561D17F3E6"
+				item: { count: 1, id: "culturaldelights:corn_dog" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "66FB9B933B126653"
+			rewards: [{
+				id: "0F4A599FADB88190"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "195AEF763563AD78"
+				item: { count: 1, id: "culturaldelights:hot_dog" }
+				type: "item"
+			}]
+			x: -0.9d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "621DE0CD706FD0C0"
+			rewards: [{
+				id: "6C3F32EA92587DF1"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D13B8972E64510E"
+				item: { count: 1, id: "culturaldelights:rice_ball" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 11.9d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "4CC6D6AF923009D5"
+			rewards: [{
+				id: "2D767993F2DEEF44"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D2D3485C02BC614"
+				item: { count: 1, id: "culturaldelights:pork_wrap" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: 10.7d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "6316389E63048C60"
+			rewards: [{
+				id: "602827A4FBEF128B"
+				table_id: 7131628920398953582L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7DB96F7E8C065859"
+				item: { count: 1, id: "culturaldelights:calamari_roll" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: 9.1d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "3FDD32AD61BF34E8"
+			rewards: [{
+				id: "2FD220F24882CDF7"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "79574E65A73C1104"
+				item: { count: 1, id: "culturaldelights:midori_roll" }
+				type: "item"
+			}]
+			x: -4.7d
+			y: 7.4d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "0B8FBC02E4421E8B"
+			rewards: [{
+				id: "436C63F175CF260D"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74631CAF9481C2C8"
+				item: { count: 1, id: "culturaldelights:tropical_roll" }
+				type: "item"
+			}]
+			x: -4.2d
+			y: 5.7d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "5570A298E0E1C79E"
+			rewards: [{
+				id: "290E23208A29FAEC"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08611525485B31E1"
+				item: { count: 1, id: "culturaldelights:egg_roll" }
+				type: "item"
+			}]
+			x: -3.2d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5563E50725C44D08"]
+			id: "30B67E051A3805FD"
+			rewards: [{
+				id: "21F1A9DE2B12B969"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C3E230EA9751C22"
+				item: { count: 1, id: "culturaldelights:cheese_cracker" }
+				type: "item"
+			}]
+			x: -1.7d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5ECC93723EE50BF5"]
+			icon: {
+				id: "culturaldelights:beer"
+			}
+			id: "6C7F2CC97322C777"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "301252FD231BB7AF"
+				type: "checkmark"
+			}]
+			x: -7.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "1736A41D991C1415"
+			rewards: [{
+				id: "5F9A05CA27CF486A"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47D114C181D5B70B"
+				item: { count: 1, id: "culturaldelights:beer" }
+				type: "item"
+			}]
+			x: -7.8d
+			y: -3.6d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "1543FB8D8B2997F9"
+			rewards: [{
+				id: "4CB4DFC9C3EF4EBF"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5387B439A8C16542"
+				item: { count: 1, id: "culturaldelights:wine" }
+				type: "item"
+			}]
+			x: -6.1d
+			y: -3.2d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "2EB94F3C8A489AFA"
+			rewards: [{
+				id: "6DFCD8033B4D1E34"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2639BC89A688B0A7"
+				item: { count: 1, id: "culturaldelights:mojito" }
+				type: "item"
+			}]
+			x: -4.8d
+			y: -2.1d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "32C822045631841E"
+			rewards: [{
+				id: "66B77CA675D9444B"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "370D22B4BA2B11FD"
+				item: { count: 1, id: "culturaldelights:margarita" }
+				type: "item"
+			}]
+			x: -4.2d
+			y: -0.4d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "65005C39B1677E51"
+			rewards: [{
+				id: "677AFF4041494352"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A7B16BE1DBBBCDE"
+				item: { count: 1, id: "culturaldelights:bloody_mary" }
+				type: "item"
+			}]
+			x: -4.4d
+			y: 1.3d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "7F5ED3DCC9A3E356"
+			rewards: [{
+				id: "329DEFF30E70C218"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0DF184FB79B1D234"
+				item: { count: 1, id: "culturaldelights:gin" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "6C16BB81CC4122C8"
+			rewards: [{
+				id: "7F653BC5B87E0D7F"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "340F617AA0C7EC4F"
+				item: { count: 1, id: "culturaldelights:rum" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "74CA2EEF44C41857"
+			rewards: [{
+				id: "07B5277B89087C5E"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77AF15049FBEB4F5"
+				item: { count: 1, id: "culturaldelights:tequila" }
+				type: "item"
+			}]
+			x: -8.7d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "3C7E0477B886980A"
+			rewards: [{
+				id: "37889DC12F8185A3"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "14730D0775652EB8"
+				item: { count: 1, id: "culturaldelights:whiskey" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "20D952EAA75FE02D"
+			rewards: [{
+				id: "0A647FCFA236BBFC"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43858EF4397F2776"
+				item: { count: 1, id: "culturaldelights:vodka" }
+				type: "item"
+			}]
+			x: -11.2d
+			y: 1.3d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "09C47C9222DFE423"
+			rewards: [{
+				id: "1430F2AC9FDDC36F"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73B4F12BD76A12A0"
+				item: { count: 1, id: "culturaldelights:brandy" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: -0.4d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "124CD82366E32D65"
+			rewards: [{
+				id: "0BD72CDAFEC310DA"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "769D9CB0CE606F1B"
+				item: { count: 1, id: "culturaldelights:cola" }
+				type: "item"
+			}]
+			x: -10.8d
+			y: -2.1d
+		}
+		{
+			dependencies: ["6C7F2CC97322C777"]
+			id: "6DFBECD2B890A99A"
+			rewards: [{
+				id: "69DD72D35056FFC3"
+				table_id: 196610908055551762L
+				type: "random"
+			}]
+			tasks: [{
+				id: "00552817CE4258DC"
+				item: { count: 1, id: "culturaldelights:butterbeer" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.2d
+		}
+	]
+}

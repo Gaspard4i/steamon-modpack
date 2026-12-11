@@ -1,0 +1,183 @@
+{
+	icon: {
+		id: "minecraft:nether_wart"
+	}
+	id: "3991B161D1A193B4"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{
+			id: "1800ADA1068C4959"
+			item: {
+				count: 1
+				id: "minecraft:nether_wart"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "119112265E5D83C4"
+			item: {
+				count: 1
+				id: "minecraft:campfire"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "189DE2B50CA76457"
+			item: {
+				count: 1
+				id: "minecraft:smoker"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "57615EAB0FA88253"
+			item: {
+				count: 1
+				id: "minecraft:milk_bucket"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "751146FEA448CB84"
+			item: {
+				count: 1
+				id: "minecraft:egg"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "6A1CCD5E05CE4C60"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "26C7EB0CFA777A0A"
+			item: {
+				count: 1
+				id: "minecraft:shears"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "55D6AB15E07113DD"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "3E2FB225FE737BF7"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "0FA44EC424082573"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "00CF05CFCEEBC0C0"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "6801F6B354AA2848"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "450A5A178F3D99D4"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "78AEC4490955EF4A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "019A78F697902CD8"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "60DF5C079F06930D"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "669BA607B8429069"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "3968960C26EF017B"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "1C94989EDB496619"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "10880BE2EA4B3DEC"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+	]
+}

@@ -1,0 +1,188 @@
+{
+	icon: {
+		id: "create:crushed_raw_iron"
+	}
+	id: "6D6EFAD43C7CF955"
+	loot_size: 1
+	order_index: 124
+	rewards: [
+		{
+			id: "067808F8AC5BD44B"
+			item: {
+				count: 1
+				id: "create:crushed_raw_iron"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6372A699D7F4B565"
+			item: {
+				count: 1
+				id: "create:mechanical_drill"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6E0EB234BABCFC1A"
+			item: {
+				count: 1
+				id: "create:mechanical_harvester"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "61FB032E96E44270"
+			item: {
+				count: 1
+				id: "create:mechanical_plough"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6A095E22FC03A8FD"
+			item: {
+				count: 1
+				id: "create:mechanical_bearing"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "798B5013A71F33B2"
+			item: {
+				count: 1
+				id: "create:super_glue"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "35E29CA28150B1BC"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "753205E2E1F24D65"
+			item: {
+				count: 1
+				id: "create:chute"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "020347D01EBA83CA"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "4397ED73A84419BB"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "133336C5CAFC8C1E"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "14A14BCFD49A1191"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "6354AD3F386B8B56"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "0FC1D595B2DE05C2"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6EB0246CB6BA8EB5"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "05AF6437BDE39C7B"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "55635F8005F372E2"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "220CA342F5E89B8F"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "57448C3B1B5DEB20"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "1A8FF80A53AA5BF2"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "05928C0D89A365D0"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

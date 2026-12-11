@@ -1,0 +1,139 @@
+{
+	icon: {
+		id: "cobblemon:black_belt"
+	}
+	id: "52274822B6039DCC"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			id: "594869C621F97C48"
+			item: {
+				count: 1
+				id: "cobblemon:life_orb"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "3606A956882E2042"
+			item: {
+				count: 1
+				id: "cobblemon:leftovers"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "299699C4CF043374"
+			item: {
+				count: 1
+				id: "cobblemon:choice_scarf"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "26D0570783FDE6C5"
+			item: {
+				count: 1
+				id: "cobblemon:choice_specs"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "4CDF574813B83FBF"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+		}
+		{
+			count: 2
+			id: "44E97254F56807B0"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xl"
+			}
+		}
+		{
+			count: 4
+			id: "7F4C5C1D74DE0856"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "2D4D5D540C3C78F0"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "59650E49B49674EA"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "30B94EE58E5AE56E"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "6D9E76BF89F29EE6"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "78829AB3BC6CD0DD"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "7A9A433307B34D88"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "1C13B1241183D1E2"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "224154C3B32A583B"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+	]
+}

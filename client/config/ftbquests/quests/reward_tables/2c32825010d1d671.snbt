@@ -1,0 +1,174 @@
+{
+	icon: {
+		id: "create:electron_tube"
+	}
+	id: "2C32825010D1D671"
+	loot_size: 1
+	order_index: 61
+	rewards: [
+		{
+			id: "33848C32E80B995E"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "635A74C4CEAB374D"
+			item: {
+				count: 1
+				id: "create:nixie_tube"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "7CFDEDCA40541283"
+			item: {
+				count: 1
+				id: "create:cuckoo_clock"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "2C374B9DA6990713"
+			item: {
+				count: 1
+				id: "create:potato_cannon"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "711481ABE257EBCF"
+			item: {
+				count: 1
+				id: "create:redstone_link"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "49FC5CF759441674"
+			item: {
+				count: 1
+				id: "create:display_link"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "65C9A0C4F4626D77"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "1014512532E374DD"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "00A8A71B4F2780C9"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "5A09432DA92A79D9"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "36B67BDFD02E4BDA"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6920FED528E78B73"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2DE14727625C757E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "76ABE6632B449295"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1FD6C5A209ECD9CA"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1B9A26514275C6C7"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "211C1A15D9F70CBD"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "19A17DA17043D2E0"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "76BD6CE45765177D"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

@@ -1,0 +1,178 @@
+{
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "1DE522A703023507"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			count: 8
+			id: "63278DB8F35954F5"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "77A413B64932C829"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "48683CF3C009535A"
+			item: {
+				count: 1
+				id: "cobblemon:heal_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "7BAF93D757965772"
+			item: {
+				count: 1
+				id: "cobblemon:friend_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "7775EF6874C6247C"
+			item: {
+				count: 1
+				id: "cobblemon:moon_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2AEC5F92997DFA8D"
+			item: {
+				count: 1
+				id: "cobblemon:net_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "3B4A1AD95069AB98"
+			item: {
+				count: 1
+				id: "cobblemon:dusk_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "120FBF6B77C0E41B"
+			item: {
+				count: 1
+				id: "cobblemon:heavy_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "58B5C26728D649F5"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "04909A606E23FE89"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "48DF1EA25ED31396"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "49B9A19913C40B33"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "1B097D47B7D2FE2D"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "4F4F18C6F1B334EC"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "719414C265562F25"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5306498D7FDED440"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "77119A1DDFF1F1AC"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "0BF6975C3F58252D"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "7679BFDA8DEE75A8"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

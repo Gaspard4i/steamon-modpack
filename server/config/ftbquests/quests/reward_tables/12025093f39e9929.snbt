@@ -1,0 +1,170 @@
+{
+	icon: {
+		id: "minecraft:glowstone_dust"
+	}
+	id: "12025093F39E9929"
+	loot_size: 1
+	order_index: 114
+	rewards: [
+		{
+			count: 4
+			id: "27C98138C0EC1AF4"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "2D41FE521CD85E63"
+			item: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
+		}
+		{
+			count: 2
+			id: "2FA146B5202B532E"
+			item: {
+				count: 1
+				id: "minecraft:soul_sand"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "7A3AC62A66669CD9"
+			item: {
+				count: 1
+				id: "minecraft:ancient_debris"
+			}
+		}
+		{
+			count: 2
+			id: "253F75CDA1FE94EF"
+			item: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "14F35B77D057FAD3"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "3CCDBD582CB56187"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "121EC7CDEE24A8B0"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "105B07F38F0E5E40"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "71796E5EC4275F38"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "41E04D4AD7553062"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "70A083A075D1DB0B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1AC98CF4D41F2DB0"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1C65C2B4BE6A6F5E"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "57931DD5AA1BD8D1"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "07AD21A09C57C796"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "43E618F7AE650159"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "0CC163FA60BE7C56"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+	]
+}

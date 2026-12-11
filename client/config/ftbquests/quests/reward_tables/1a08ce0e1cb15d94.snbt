@@ -1,0 +1,164 @@
+{
+	icon: {
+		id: "cobblemon:pc"
+	}
+	id: "1A08CE0E1CB15D94"
+	loot_size: 1
+	order_index: 43
+	rewards: [
+		{
+			id: "2EB33C2714DC4CEA"
+			item: {
+				count: 1
+				id: "cobblemon:pc"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "2A5138C14A7923EB"
+			item: {
+				count: 1
+				id: "cobblemon:pasture"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "2F4736A64433D929"
+			item: {
+				count: 1
+				id: "cobblemon:red_apricorn"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "3A02FE210E5D5B33"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "60CF9283A9AE5B99"
+			item: {
+				count: 1
+				id: "cobblemon:healing_machine"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "632479D136E7ECF6"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "528C3811224DF80F"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "5101EB53919DE760"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1F39BC87D96E451A"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "328C86C434E82449"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "26E5081C99B269E1"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "38084F68CFA2999D"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "1AEEC7AD621CD003"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "31CFB8DC98B8C4A3"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "4E825873B718991F"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "77E36D44EB8AB098"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "551427E2848A00E8"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "32CA6372F97721CA"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+	]
+}

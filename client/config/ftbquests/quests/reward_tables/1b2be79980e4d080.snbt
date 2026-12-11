@@ -1,0 +1,168 @@
+{
+	icon: {
+		id: "minecraft:shulker_shell"
+	}
+	id: "1B2BE79980E4D080"
+	loot_size: 1
+	order_index: 129
+	rewards: [
+		{
+			count: 2
+			id: "2AAB1C5454D94D50"
+			item: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+		}
+		{
+			count: 2
+			id: "4918CB707A5C7914"
+			item: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "5E445B0371CE68CE"
+			item: {
+				count: 1
+				id: "minecraft:chorus_fruit"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "2DB64B33A56BB128"
+			item: {
+				count: 1
+				id: "minecraft:purpur_block"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "32912B722E10BCB8"
+			item: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+		}
+		{
+			count: 5
+			id: "1101307CF41B87B5"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "1B49A891A61DE1B2"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "746FECF567F91DC6"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "31156EF0017EA005"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "5730B9FED3276FD1"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "64BDC9383EA8E33F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6136CEB3007B44DA"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "72528D6EC94DFD44"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "292558363FCDB1D8"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "11D0FCF0B3E366F0"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "606CAEEEB6346ACC"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "1F21BA6FB2701FA5"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "65D3D643A9EBDCAE"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+	]
+}

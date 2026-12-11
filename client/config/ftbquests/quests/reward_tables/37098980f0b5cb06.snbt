@@ -1,0 +1,171 @@
+{
+	icon: {
+		id: "create_enchantment_industry:experience_cake"
+	}
+	id: "37098980F0B5CB06"
+	loot_size: 1
+	order_index: 121
+	rewards: [
+		{
+			count: 2
+			id: "57A9E0A467E206F9"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_cake"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "538839602551173D"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:super_enchanting_template"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "40E9810E8F4FFFCE"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:super_experience_nugget"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "0FAFD775D38CD680"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:super_experience_block"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "04A31C54BB0C4C32"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4DF83C9D80467053"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "174488B1F2522EA7"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "11092EB99E206D15"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "010ED14BF7320DFD"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "65A45804D9F307FA"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "01A26ACA8F7DE2AF"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1A28A6D46AB74ACC"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "59D9BD0960E33D10"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "53C7CAC01EAF2EAF"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "69F6E5870A1B30BF"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "667BE4BC3703CF63"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "549ABE71FC5E7921"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "3A3A9BBBD46E5BFB"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

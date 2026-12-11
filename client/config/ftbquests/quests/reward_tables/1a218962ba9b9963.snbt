@@ -1,0 +1,189 @@
+{
+	icon: {
+		id: "cobblemon:scroll_of_waters"
+	}
+	id: "1A218962BA9B9963"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			id: "5A5D767F73561257"
+			item: {
+				count: 1
+				id: "cobblemon:scroll_of_waters"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "09487E8B4193B9D4"
+			item: {
+				count: 1
+				id: "cobblemon:cover_fossil"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "123DF0DF1B25DC9F"
+			item: {
+				count: 1
+				id: "cobblemon:fossilized_dino"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "2A4EFA7B242B410C"
+			item: {
+				count: 1
+				id: "cobblemon:helix_fossil"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "76AAF55A1185387A"
+			item: {
+				count: 1
+				id: "cobblemon:plume_fossil"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "62D7F6EFAF9E9F18"
+			item: {
+				count: 1
+				id: "cobblemon:skull_fossil"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "0EACC9461989971E"
+			item: {
+				count: 1
+				id: "cobblemon:dome_sherd"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "44B42F44952463A4"
+			item: {
+				count: 1
+				id: "cobblemon:suspicious_sherd"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "1652D6453A30D2EB"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "592478F17E83A4C0"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "5FF095AE2BF34372"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "55A68983598C92BC"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "2D5EC4C8113E74A6"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "608DC7AF6B28B9E0"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "0DD379C121D02610"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "66C3E809A918D79B"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "153790C88E4447CE"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "7BEB6C0AEAB558F4"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "3FED877383D6A96A"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "748BCD3DC81DF7CB"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "07ADFF6FD8F2655D"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+	]
+}

@@ -1,0 +1,171 @@
+{
+	icon: {
+		id: "create:brass_casing"
+	}
+	id: "72FFE945CB420764"
+	loot_size: 1
+	order_index: 59
+	rewards: [
+		{
+			count: 3
+			id: "739970ADEE3D62EB"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5D156F9F3D01C84B"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0E9641B6596B4F8E"
+			item: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "15C20D5AFDDAA73B"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "517EDBBF5CA8D318"
+			item: {
+				count: 1
+				id: "create:deployer"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "03002982C3F628F1"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "079C1A94F4329E52"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "42ADDE632C72B448"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "6EBDE76FB3234181"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "3F60D89B319F9EC3"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "40CAF54E7A9FDA62"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2B1CEDBF7EFD190C"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "02C8EEFF921DED41"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6094AD7FA2DEDB7A"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "7B350BD6F91CAFB5"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1DCD1DE56EF67C44"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "7C5E63353CD35BD1"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "3AC2E6FA4844F6FF"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

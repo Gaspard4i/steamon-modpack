@@ -1,0 +1,53 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3f28b4810385630e"
+	group: "0829397D52D1F764"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "3F28B4810385630E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "04859A13FBA6BA90"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "70E06E30EE93C66D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04859A13FBA6BA90"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "45300C8FAB8636CD"
+			tasks: [{
+				id: "7B63F7846304CDFC"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["04859A13FBA6BA90"]
+			id: "2C986684D1F416FE"
+			tasks: [{
+				id: "0BCCB4D87CF4EA80"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,188 @@
+{
+	icon: {
+		id: "vinery:eiswein"
+	}
+	id: "12DD58DDD8D13F7B"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			id: "5A8784F80FCA2396"
+			item: {
+				count: 1
+				id: "vinery:eiswein"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6354388E1E5AA461"
+			item: {
+				count: 1
+				id: "vinery:magnetic_wine"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "49137BE90BAD4CF9"
+			item: {
+				count: 1
+				id: "vinery:lilitu_wine"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "19BB9DB799E79DD1"
+			item: {
+				count: 1
+				id: "vinery:aegis_wine"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "381E03115CC9C93E"
+			item: {
+				count: 1
+				id: "vinery:villagers_fright"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "76372C83734FAD16"
+			item: {
+				count: 1
+				id: "vinery:kelp_cider"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "717D143CBE62FDAA"
+			item: {
+				count: 1
+				id: "vinery:jo_special_mixture"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "0C0D8B4F4EE0D6D5"
+			item: {
+				count: 1
+				id: "vinery:winemaker_boots"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 8
+			id: "44B776286D43F9EC"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "4CBFE8EEA89F7A57"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "2EDF22A2692D339C"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "5F1BCBDE917044EC"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "199C1A27FC592459"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "464DBA3BAF0896CF"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4F974246388293DA"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "19941A0E7CB05705"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "561F1F47E96CBE8E"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5DFD6429B8450501"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "271685DFA2CD828B"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "0B945C296148FA5A"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "4F53F1B83FCC3E61"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

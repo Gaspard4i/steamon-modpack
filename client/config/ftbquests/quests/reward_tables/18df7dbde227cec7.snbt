@@ -1,0 +1,135 @@
+{
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "18DF7DBDE227CEC7"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			count: 4
+			id: "490DFC4028CABB8F"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "788E19894921CA23"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "2345BBD008909482"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "0BF1AB202E532BE1"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "260339FF4C7F7A77"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "4C3F674ED66F9E18"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "54315301169A616F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "356CD4F35A94B3E9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5A10C0E63A6F3709"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "6D51BBD76DCE3036"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "7C2158FA163C5021"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "1BADE20414CEF5FB"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "71F6C6E8A6E07150"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "6B75C05E9C58C755"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

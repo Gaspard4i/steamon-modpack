@@ -1,0 +1,160 @@
+{
+	icon: {
+		id: "minecraft:gold_ingot"
+	}
+	id: "061805E686892DE9"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 6
+			id: "352450705A2FD120"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "364458FA3D928BA4"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "05DCA0CC2C7D4A44"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "44DFD148FEA32227"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "5CC97B546A6ED9F6"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "4130EF5691B934E6"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "2D3DF2E389A2A596"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "11056B6EE1054E49"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "3E469550653E61CC"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "71DE40918117EDC0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4F8C3864BA1AF3BB"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2E7B615040FDB439"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "3177AED8D7880220"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1144ED31BB7C4EC0"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "10EB07E8378E4F21"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "278AED28221CECEE"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "74BD08D3580B005B"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+	]
+}

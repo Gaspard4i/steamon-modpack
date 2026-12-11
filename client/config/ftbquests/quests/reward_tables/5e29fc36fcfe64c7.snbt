@@ -1,0 +1,199 @@
+{
+	icon: {
+		id: "mynethersdelight:nether_bricks_stove"
+	}
+	id: "5E29FC36FCFE64C7"
+	loot_size: 1
+	order_index: 110
+	rewards: [
+		{
+			count: 3
+			id: "075C3559162F0E8E"
+			item: {
+				count: 1
+				id: "mynethersdelight:nether_bricks_stove"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "32EAB3A8EC3C3EDE"
+			item: {
+				count: 1
+				id: "mynethersdelight:blazier"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "5B5BF5C0D8B6BAEE"
+			item: {
+				count: 1
+				id: "mynethersdelight:letios_compost"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "5D9B1D0238EC11F0"
+			item: {
+				count: 1
+				id: "mynethersdelight:bullet_pepper"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "784C8A5DC6D1E244"
+			item: {
+				count: 1
+				id: "mynethersdelight:pepper_powder"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "4D44DAAE15D9510C"
+			item: {
+				count: 1
+				id: "mynethersdelight:warped_fungus_colony"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "60F3D6CF8168FC5D"
+			item: {
+				count: 1
+				id: "mynethersdelight:hoglin_loin"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "2D4E210E2A00243A"
+			item: {
+				count: 1
+				id: "mynethersdelight:fried_hoglin_chop"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "17BAFCD6218FF660"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "0CD669D452C0E03A"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "59EC0DF2A047C04A"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "71BD63CF9B50C46D"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "79440618F077A366"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5D26241078B30FB6"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "6AE07669513A4A68"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5835A81D04729B35"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "53AE5582BBBCD720"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "746DA73A92F4A8C7"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "09292E65C77FB096"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "0519DBD86E003F51"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "2A1E5ABAAB81CB09"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

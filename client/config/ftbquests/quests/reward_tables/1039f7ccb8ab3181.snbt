@@ -1,0 +1,172 @@
+{
+	icon: {
+		id: "create:copper_casing"
+	}
+	id: "1039F7CCB8AB3181"
+	loot_size: 1
+	order_index: 86
+	rewards: [
+		{
+			count: 3
+			id: "565D9E6BDA99DDDF"
+			item: {
+				count: 1
+				id: "create:copper_casing"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "00C08B8CBA17163B"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "76F707E507549746"
+			item: {
+				count: 1
+				id: "create:mechanical_pump"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1507696E87B8C161"
+			item: {
+				count: 1
+				id: "create:fluid_tank"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1BC1330453857BF9"
+			item: {
+				count: 1
+				id: "create:spout"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1BB37FF1B2748380"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "61A8C25A8C8727C6"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "4E3B081105329AE9"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "1C9612D0807F01E2"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "22AF479B25944364"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4478FFCA2E1819DA"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2EF1766C83AB7772"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4CED19D01353CB33"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1FEE62D4893AB69F"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "74E71735CE9824D6"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "4B59575A8D56286F"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "2E183533909B66F4"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "18BCBC6B65593C14"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+	]
+}

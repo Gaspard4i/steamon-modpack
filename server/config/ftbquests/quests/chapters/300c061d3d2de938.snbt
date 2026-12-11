@@ -1,0 +1,431 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "300c061d3d2de938"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "minecraft:wheat"
+	}
+	id: "300C061D3D2DE938"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "40E74B4B72757F37"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6B07CDABEE9DE476"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40E74B4B72757F37"]
+			icon: {
+				id: "minecraft:composter"
+			}
+			id: "78259AD332101DA2"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "6B4D0C50CE07141C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.1d
+		}
+		{
+			dependencies: ["78259AD332101DA2"]
+			id: "31DD129B29430A02"
+			rewards: [{
+				id: "73FCC251CDF7290C"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "228A8051AE8E3C31"
+				item: { count: 1, id: "minecraft:wooden_hoe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["78259AD332101DA2"]
+			id: "57D22DEACAF5E9E5"
+			rewards: [{
+				id: "5EABB845ABC53CD9"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37D389CF165F8752"
+				item: { count: 1, id: "minecraft:wheat_seeds" }
+				type: "item"
+			}]
+			x: 2.3d
+			y: -4.9d
+		}
+		{
+			dependencies: ["78259AD332101DA2"]
+			id: "4DB00BD119DA0FCE"
+			rewards: [{
+				id: "2E42106A8DC7647D"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34006D60300F02A1"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: 1.4d
+			y: -2.2d
+		}
+		{
+			dependencies: ["78259AD332101DA2"]
+			id: "3D3B5B429CD27205"
+			rewards: [{
+				id: "79172334BA94BA34"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "02AF0F16CC9A985E"
+				item: { count: 1, id: "minecraft:composter" }
+				type: "item"
+			}]
+			x: -1.4d
+			y: -2.2d
+		}
+		{
+			dependencies: ["78259AD332101DA2"]
+			id: "65B5B87EFBA404BB"
+			rewards: [{
+				id: "63956424012B6BE6"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BD7C3176393A7DE"
+				item: { count: 1, id: "minecraft:bone_meal" }
+				type: "item"
+			}]
+			x: -2.3d
+			y: -4.9d
+		}
+		{
+			dependencies: ["40E74B4B72757F37"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "536D133193E83B5B"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "100C15EB0EE22BFD"
+				type: "checkmark"
+			}]
+			x: 3.6d
+			y: 2.1d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "5DA3F860B9B0AF08"
+			rewards: [{
+				id: "2105A1F8ACAAE0BE"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1480444C1DD6D7C2"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: -0.7d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "06004380E8DE24A5"
+			rewards: [{
+				id: "3AE9A2A8EEDEE4F1"
+				table_id: 1362942341158652510L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4E715AD2D5653FBA"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					id: "4DDCB7884A92C3F9"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+			]
+			x: 5.2d
+			y: -0.2d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "3CE204B77F9E1BEF"
+			rewards: [{
+				id: "1CDEEC2396C45DC7"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D1DAB5084322971"
+				item: { count: 1, id: "minecraft:beetroot" }
+				type: "item"
+			}]
+			x: 6.2d
+			y: 1.2d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "6196101DD156D530"
+			rewards: [{
+				id: "385181142F42E59A"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [{
+				id: "04F6524EDB82386F"
+				item: { count: 1, id: "minecraft:pumpkin" }
+				type: "item"
+			}]
+			x: 6.2d
+			y: 2.9d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "3039E556272B08E7"
+			rewards: [{
+				id: "63CBC8298D501668"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [{
+				id: "359BBF6845421DC9"
+				item: { count: 1, id: "minecraft:melon_slice" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 4.3d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "0490E7A07D10C4F3"
+			rewards: [{
+				id: "16501EDB6A3858C8"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "380B77EA62C598C0"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					id: "46BD18A218A0B343"
+					item: { count: 1, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: 4.9d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "0DA00E6A60044669"
+			rewards: [{
+				id: "16CAC42E4BEE93F5"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7BD120591254D36E"
+				item: { count: 1, id: "minecraft:cocoa_beans" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 4.3d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "68B6281E7D3CDF08"
+			rewards: [{
+				id: "57AE1F2955F2F8C4"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [{
+				id: "047DF520A55C4572"
+				item: { count: 1, id: "minecraft:sugar_cane" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: 2.9d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "1D941FC174A2F6F2"
+			rewards: [{
+				id: "6F86ED186D4AA2D9"
+				table_id: 6992854391238564855L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "64078F01CF662222"
+					item: { count: 1, id: "minecraft:bamboo" }
+					type: "item"
+				}
+				{
+					id: "51D8983CB26E853A"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+			]
+			x: 2.1d
+			y: 1.5d
+		}
+		{
+			dependencies: ["536D133193E83B5B"]
+			id: "405D490B00E62D9E"
+			rewards: [{
+				id: "105B7E1886CAC209"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "023E95C9A3F5B434"
+				item: { count: 1, id: "minecraft:nether_wart" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: -0.2d
+		}
+		{
+			dependencies: ["40E74B4B72757F37"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "17B0A9A5E910C8F2"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "0805ED07E01CF38C"
+				type: "checkmark"
+			}]
+			x: -3.6d
+			y: 2.1d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "1F39B793CBA53F01"
+			rewards: [{
+				id: "70247BED6A9706B6"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2499B9275AAD0728"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: -3.6d
+			y: -0.3d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "7E3A590C48E6F7D8"
+			rewards: [{
+				id: "1B16463AC175E24C"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "512180ED26F9E195"
+				item: { count: 1, id: "minecraft:smoker" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.9d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "54212FD668F8E646"
+			rewards: [{
+				id: "628DB09DE57FED01"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65F7C6FA95121FBD"
+				item: { count: 1, id: "minecraft:milk_bucket" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.3d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "14B2EFCCC19A3C4B"
+			rewards: [{
+				id: "16EBD43199235911"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B73743D4ECFC0CB"
+				item: { count: 1, id: "minecraft:egg" }
+				type: "item"
+			}]
+			x: -3.6d
+			y: 4.5d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "2A0A951E2860C86F"
+			rewards: [{
+				id: "519FEBBE88D10AB5"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "00A5828DD7C75180"
+				item: { count: 1, id: "minecraft:honey_bottle" }
+				type: "item"
+			}]
+			x: -5.7d
+			y: 3.3d
+		}
+		{
+			dependencies: ["17B0A9A5E910C8F2"]
+			id: "11A4FE1B95C790E8"
+			rewards: [{
+				id: "7A2CE5E33B9DBEDB"
+				table_id: 4148291765471908788L
+				type: "random"
+			}]
+			tasks: [{
+				id: "22C7985BB2108808"
+				item: { count: 1, id: "minecraft:shears" }
+				type: "item"
+			}]
+			x: -5.7d
+			y: 0.9d
+		}
+	]
+}

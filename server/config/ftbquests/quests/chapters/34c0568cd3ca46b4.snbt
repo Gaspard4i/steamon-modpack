@@ -1,0 +1,601 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "34c0568cd3ca46b4"
+	group: "2ECC698678E35980"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "34C0568CD3CA46B4"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "0379A659736772C2"
+			rewards: [{
+				id: "27A6FDEAF10CA87B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "75EC1FA44ED96D00"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0379A659736772C2"]
+			icon: {
+				id: "minecraft:bricks"
+			}
+			id: "4F4A4F4252273249"
+			rewards: [{
+				id: "1A100F1FD65F07E0"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7A05472108014097"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 6.6d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "285E341FC3363FD2"
+			rewards: [
+				{
+					id: "11A56E0C5045A896"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3A1BB2270F6DE5FE"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "76997E3360722B4A"
+				structure: "minecraft:village_plains"
+				type: "structure"
+			}]
+			x: 8.5d
+			y: 4.9d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "1FF662C5AAF74A0E"
+			rewards: [
+				{
+					id: "3B768A28C7B12F3C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7333E53D2233804D"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "329785CC1A1504F3"
+				structure: "minecraft:pillager_outpost"
+				type: "structure"
+			}]
+			x: 10.5d
+			y: 4.9d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "026FEC055800D281"
+			rewards: [
+				{
+					id: "558506E2B2180675"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "739E3AFF4FB3BDFD"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2BD8C3E9571E6780"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 11.4d
+			y: 6.6d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "20C7121CC0C33D71"
+			rewards: [
+				{
+					id: "3A8856E1ABF4E181"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "17C71357B7A6DE23"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "75F7D34EED90F3A9"
+				structure: "minecraft:desert_pyramid"
+				type: "structure"
+			}]
+			x: 10.5d
+			y: 8.3d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "03DABBF37E569837"
+			rewards: [
+				{
+					id: "7037B370D84AA53B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "67FB8E3A2843C6D9"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "324FBD32E5235620"
+				structure: "minecraft:jungle_pyramid"
+				type: "structure"
+			}]
+			x: 8.5d
+			y: 8.3d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "56DE84D58DC6DD96"
+			rewards: [
+				{
+					id: "1AA8975ACE55694F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "29BEF91001A2CCB9"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "29C525503F60B4ED"
+				structure: "minecraft:shipwreck"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: 6.6d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "7D9127B519061063"
+			rewards: [
+				{
+					id: "0129A1C76E372276"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "54D58FA4084DE779"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "5EBC6652F7CD91AE"
+				structure: "minecraft:monument"
+				type: "structure"
+			}]
+			x: 6.6d
+			y: 4.9d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "48A3C6358F9B068D"
+			rewards: [
+				{
+					id: "2AD2611EF8C8FC6B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4BCA51A14F513D0B"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2DC5426F13633068"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: 9.5d
+			y: 3.3d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "45D5C42A46378BCC"
+			rewards: [
+				{
+					id: "3ACD9D02C7F97242"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "30CE74C8DA4610A9"
+					table_id: 327422553306067493L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "604FADB2F20E9B8D"
+				structure: "minecraft:trial_chambers"
+				type: "structure"
+			}]
+			x: 12.4d
+			y: 4.9d
+		}
+		{
+			dependencies: ["4F4A4F4252273249"]
+			id: "6BF40055D0B959CD"
+			rewards: [
+				{
+					id: "6D77F537A77E432A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "739C9D37591F74C4"
+					table_id: 940834592887311855L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4E86B3AA85B3D2A2"
+				structure: "minecraft:stronghold"
+				type: "structure"
+			}]
+			x: 12.4d
+			y: 8.3d
+		}
+		{
+			dependencies: ["0379A659736772C2"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "444BDCC3B7BF89E1"
+			rewards: [{
+				id: "0B6D0E81E874C4ED"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "46202585CFBAEFE6"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "1E40D2D044D35123"
+			rewards: [
+				{
+					id: "2F97D14996D04E67"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4C880ED3068B4376"
+					table_id: 940834592887311855L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2438144212FA7DEC"
+				structure: "steamon_wilds:ae2/certus_geode"
+				type: "structure"
+			}]
+			x: -10.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "6C3F065C78532FF0"
+			rewards: [
+				{
+					id: "2BBB08371C83D53C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5D2596B8CA3F2B71"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2533ADBCDD3AEB7A"
+				structure: "steamon_wilds:ae2/mysterious_weald"
+				type: "structure"
+			}]
+			x: -8.3d
+			y: 6.2d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "46626511E38594F9"
+			rewards: [
+				{
+					id: "601C1E3731C537DE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "20859C6F009B5C8E"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "0564BB5AA2A51218"
+				structure: "steamon_wilds:mega_showdown/mega_site"
+				type: "structure"
+			}]
+			x: -8.3d
+			y: 8.1d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "15457C4C7ED466DA"
+			rewards: [
+				{
+					id: "27A40ABEF59A9320"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4853A578882BC6B8"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "5C8A890797BC5335"
+				structure: "steamon_wilds:mega_showdown/megaroid"
+				type: "structure"
+			}]
+			x: -10.0d
+			y: 9.1d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "1466EBCE69A68379"
+			rewards: [
+				{
+					id: "4DF132D998F97571"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "477ED5A29C871D00"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4D6972772FE47E26"
+				structure: "steamon_wilds:mega_showdown/meteorite"
+				type: "structure"
+			}]
+			x: -11.7d
+			y: 8.1d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "4C7CD834A65EE6CD"
+			rewards: [
+				{
+					id: "216F5A7069816B21"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "547B604FC9299898"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3112B87365475B59"
+				structure: "steamon_wilds:mega_showdown/wishing_weald"
+				type: "structure"
+			}]
+			x: -11.7d
+			y: 6.2d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "4A879C6B09B94831"
+			rewards: [
+				{
+					id: "6DD32580FD8207EF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3B9B1374F6CBDA18"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "541FC74C6BBFF43D"
+				structure: "steamon_wilds:vanillabackport/dappled_den"
+				type: "structure"
+			}]
+			x: -8.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "7D41511D7AAF97F9"
+			rewards: [
+				{
+					id: "7A42E2CD822DCD0A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3B88F2C7C76034B7"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6F98930A950EC270"
+				structure: "steamon_wilds:vanillabackport/pale_camp"
+				type: "structure"
+			}]
+			x: -7.3d
+			y: 10.0d
+		}
+		{
+			dependencies: ["444BDCC3B7BF89E1"]
+			id: "3EC0862015FB06ED"
+			rewards: [
+				{
+					id: "74EA493116CDCA6B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7A88A7AB3D24AF0C"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1674F774B63EA985"
+				structure: "steamon_wilds:vanillabackport/sulfur_sink"
+				type: "structure"
+			}]
+			x: -13.8d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0379A659736772C2"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "638281FBEA3689CC"
+			rewards: [{
+				id: "36DE37662D3D26F0"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "02904D1C5E85FB44"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 13.2d
+		}
+		{
+			dependencies: ["638281FBEA3689CC"]
+			id: "71BCAADEE99864FE"
+			rewards: [
+				{
+					id: "332E8DFA38D904EC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3075CBBA0A8800F0"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "5D0870F79B1104D2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["638281FBEA3689CC"]
+			id: "29AA8BBB45FB900C"
+			rewards: [
+				{
+					id: "133837CBE0094324"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2A419E8412EA35DF"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "25BB28E44B6F7B0A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 11.5d
+		}
+	]
+}

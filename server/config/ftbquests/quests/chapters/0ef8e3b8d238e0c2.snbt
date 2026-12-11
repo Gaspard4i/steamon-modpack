@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	default_quest_size: 1.1d
+	filename: "0ef8e3b8d238e0c2"
+	group: "66A0553E082F60BE"
+	icon: {
+		id: "sliceanddice:slicer"
+	}
+	id: "0EF8E3B8D238E0C2"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6EDE243199BC6582"]
+			icon: {
+				id: "sliceanddice:slicer"
+			}
+			id: "6BBBD9BAB3F74AC1"
+			rewards: [
+				{
+					count: 2
+					id: "6F7125CB622F1602"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3CF0E7DA6C7F4DF1"
+					table_id: 1872324271314295476L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1672A46276C331D8"
+				item: { count: 1, id: "sliceanddice:slicer" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["6EDE243199BC6582"]
+			icon: {
+				id: "sliceanddice:sprinkler"
+			}
+			id: "40178D8ABB326453"
+			rewards: [
+				{
+					count: 2
+					id: "7C6AC3B5C85605CB"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "0E19E6370AAF1C2A"
+					table_id: 2202181107346178840L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "423B52A943A98DEE"
+				item: { count: 1, id: "sliceanddice:sprinkler" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["6EDE243199BC6582"]
+			icon: {
+				id: "sliceanddice:floor_sprinkler"
+			}
+			id: "258168A2304B4F96"
+			rewards: [
+				{
+					count: 2
+					id: "177C45599E11B99B"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5B2C4A04CE7C9B91"
+					table_id: 2281214814241415588L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6D67B0E3D806FAE4"
+				item: { count: 1, id: "sliceanddice:floor_sprinkler" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EDE243199BC6582"]
+			icon: {
+				id: "sliceanddice:fertilizer_bucket"
+			}
+			id: "28680EF861391BC7"
+			rewards: [
+				{
+					count: 2
+					id: "726B15A02D28A3D8"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "64204B86C5B8EC1E"
+					table_id: 2281214814241415588L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0FD43EFF74EEAD0E"
+				item: { count: 1, id: "sliceanddice:fertilizer_bucket" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 1.9d
+		}
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "sliceanddice:slicer"
+			}
+			id: "6EDE243199BC6582"
+			rewards: [{
+				id: "7C7C73CD4A348F9E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "677EA2F15332D5C1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

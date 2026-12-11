@@ -1,0 +1,152 @@
+{
+	icon: {
+		id: "cobblemon:red_apricorn"
+	}
+	id: "6E23EC8CFFD4DDDA"
+	loot_size: 1
+	order_index: 41
+	rewards: [
+		{
+			count: 3
+			id: "780356FA1A32F3EF"
+			item: {
+				count: 1
+				id: "cobblemon:red_apricorn"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "717812C5AF340E61"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6C8D56AC2C11E74C"
+			item: {
+				count: 1
+				id: "cobblemon:healing_machine"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "5AD363CB336535D6"
+			item: {
+				count: 1
+				id: "cobblemon:pc"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0B924E9C2EAA744B"
+			item: {
+				count: 1
+				id: "cobblemon:pasture"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "50191270858C5822"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "2013B8E832A2026B"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "3FED0CC8EEE318D4"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6671A2C3A5911C0B"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "71FE755631E1802A"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "1020D4E59A4BB556"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "23A725AB476ECC8C"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "07B66DD5A3F99999"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "155D04B30109604D"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "008815DF9662E535"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "33C34FFE28C071CE"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

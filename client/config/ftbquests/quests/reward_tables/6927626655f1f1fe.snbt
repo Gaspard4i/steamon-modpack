@@ -1,0 +1,166 @@
+{
+	icon: {
+		id: "aether:bronze_dungeon_key"
+	}
+	id: "6927626655F1F1FE"
+	loot_size: 1
+	order_index: 100
+	rewards: [
+		{
+			id: "276112FCC7B3D574"
+			item: {
+				count: 1
+				id: "aether:bronze_dungeon_key"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "68329896D88135A4"
+			item: {
+				count: 1
+				id: "aether:book_of_lore"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "730C5014A1A629E1"
+			item: {
+				count: 1
+				id: "aether:aether_grass_block"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "5C0ABE7BDC8EFF64"
+			item: {
+				count: 1
+				id: "aether:aether_dirt"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "1743B131A38426CE"
+			item: {
+				count: 1
+				id: "aether:blue_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "0D9A32EBBE723DC6"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "09C77D231DD14CCF"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "77F51A8665BA37FB"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "0AF0ACD9BF7C3CA2"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "0E420C9060AAFDFE"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "15EE21EEA17D8260"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "76B238653EB59214"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "076B5D7FA223BE4F"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4AAC9786BCDA307E"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "21DF1816961CEA3C"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "4B0DF32B4EB03197"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "146491A4A938CF7A"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "16FF9ABAF58EE9E5"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+	]
+}

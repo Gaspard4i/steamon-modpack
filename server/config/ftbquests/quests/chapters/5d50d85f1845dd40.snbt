@@ -1,0 +1,358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	default_quest_size: 1.1d
+	filename: "5d50d85f1845dd40"
+	group: "4BF3FE8B3DB79E96"
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "5D50D85F1845DD40"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "6179B85AEB84F45E"
+			rewards: [
+				{
+					id: "3CD0309CFB8D14D8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 3
+					id: "261F45738CC169B7"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 3.0d
+			tasks: [{
+				id: "5565CC352D67E376"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "76B7D6B02AFC0F35"
+			rewards: [{
+				id: "346ECB3CC5718A9B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "47198B9CE7E6AC31"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "5882BC575C8DF2B7"
+			rewards: [{
+				id: "1A83D34691461B59"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "3ACD56D20E944242"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "numismatics:spur"
+			}
+			id: "275AD9EA9D8A1763"
+			rewards: [{
+				id: "07F05798AA3BBB3E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "5919D139441E9704"
+				type: "checkmark"
+			}]
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "35B2B2B4E9C0B15D"
+			rewards: [{
+				id: "54ECD54DB592AC7A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "07111B0B43CB2C55"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "waystones:bound_scroll"
+			}
+			id: "71C4D8C14A6B1B52"
+			rewards: [{
+				id: "2F2FD8D3225D4819"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "0708B988B1F31DF9"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "gravestone:gravestone"
+			}
+			id: "5F94650F977FB96E"
+			rewards: [{
+				id: "56E4F6C9413806E7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "7DA40B29ABD15DC7"
+				type: "checkmark"
+			}]
+			x: -3.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "2DA669996281E8AF"
+			rewards: [{
+				id: "65977E2C5CD0C4A9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "51A66B14406F25B5"
+				type: "checkmark"
+			}]
+			x: -4.6d
+			y: -2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "25A3052497B0308F"
+			rewards: [{
+				id: "2BC87B53CA39887A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "3D28947E8013C171"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "00912A1D2DA65E3F"
+			rewards: [{
+				id: "3EA8E1B288D663A9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "4126F668FF07E343"
+				type: "checkmark"
+			}]
+			x: 4.6d
+			y: -2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "62CFE4ED9791DC5D"
+			rewards: [{
+				id: "0D15CA0B9EA40CEC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "199118D327EE7666"
+				type: "checkmark"
+			}]
+			x: 4.6d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "03E61ACDD7B605A6"
+			rewards: [{
+				id: "11795D676F3BE8F4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "05DF578494720D7D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "760D47762DE83F21"
+			tasks: [{
+				id: "50828AE2220F927A"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "52AE779612D24942"
+			tasks: [{
+				id: "697730BF81FF6610"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "4603A8E78BCE69B2"
+			tasks: [{
+				id: "536C9EFD774F7691"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "00067F80B4E253F4"
+			tasks: [{
+				id: "3702F875A760AADB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "1C17D67E4C834436"
+			tasks: [{
+				id: "6F39D2E654892EF7"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "33D81235ABB75A9E"
+			tasks: [{
+				id: "4E1E683EA253BECC"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6179B85AEB84F45E"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "3B423C300EC68555"
+			tasks: [{
+				id: "7B6AF3895970AC4E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 8.0d
+		}
+	]
+}

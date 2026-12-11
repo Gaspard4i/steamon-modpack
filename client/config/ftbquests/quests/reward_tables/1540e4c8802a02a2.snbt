@@ -1,0 +1,125 @@
+{
+	icon: {
+		id: "cobblemon:relic_coin"
+	}
+	id: "1540E4C8802A02A2"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			count: 2
+			id: "17F98AC6BEAEBE12"
+			item: {
+				count: 1
+				id: "cobblemon:relic_coin"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "22EDA50CCB1F5FA3"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 4
+			id: "7D65753FB079C0F0"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "263459574FFDBD0A"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "6D7DFABAB6DD349E"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "444A293192C4F8DD"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "1B1C9807968AACDA"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6651CE1A2DAEF525"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "187170805A8E4E86"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "108450A342503C45"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "3D21F9AB9BFFAD44"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "59C442C1DD42AFA2"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "1F5A592718112211"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

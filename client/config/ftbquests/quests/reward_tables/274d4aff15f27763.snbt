@@ -1,0 +1,147 @@
+{
+	icon: {
+		id: "cobblemon:master_ball"
+	}
+	id: "274D4AFF15F27763"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			id: "723BDB3A2985145C"
+			item: {
+				count: 1
+				id: "cobblemon:master_ball"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 5
+			id: "502560F8456F93AF"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+		}
+		{
+			count: 3
+			id: "192DC4444D4C4ABD"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xl"
+			}
+		}
+		{
+			count: 2
+			id: "506554447FD3BFD5"
+			item: {
+				count: 1
+				id: "cobblemon:ability_capsule"
+			}
+		}
+		{
+			id: "2F59320047293D0B"
+			item: {
+				count: 1
+				id: "cobblemon:ability_patch"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "12E3644E4BA78529"
+			item: {
+				count: 1
+				id: "cobblemon:pp_max"
+			}
+		}
+		{
+			count: 3
+			id: "4F8AE8ECD69DC449"
+			item: {
+				count: 1
+				id: "cobblemon:max_revive"
+			}
+		}
+		{
+			count: 4
+			id: "073E4393A12C6635"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "380A80B7F7B8B51F"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "6E48CFDD44EA2CD5"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7C8ACF9F7F69F9AB"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "16B59B196B59EBD9"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "77F142FADFA2E770"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "279ACEBA721F1ED0"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "3432A7CB49553BAE"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "5E9795DFC2E60B4C"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

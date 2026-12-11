@@ -1,0 +1,161 @@
+{
+	icon: {
+		id: "create_integrated_farming:roost"
+	}
+	id: "768236D07EEBB96B"
+	loot_size: 1
+	order_index: 131
+	rewards: [
+		{
+			count: 3
+			id: "5B8C700A0303BA78"
+			item: {
+				count: 1
+				id: "create_integrated_farming:roost"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "75AD5BAD104A506D"
+			item: {
+				count: 1
+				id: "create_integrated_farming:chicken_roost"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6A026FB8C79E64FD"
+			item: {
+				count: 1
+				id: "create_integrated_farming:fishing_net"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "7CC24E418DA6DEB7"
+			item: {
+				count: 1
+				id: "create_integrated_farming:vacuum_harvester"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "226E9DC685081E1C"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "0C3B39BF7275CD55"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "0E611CF528AC98A7"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "72AA27BBC45B935E"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "25EB1241617C924B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "14A31188DEDB2C4C"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "212ECEE0F05024B3"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "76E20546ECB6D691"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5F04C6E820C30205"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "22192BAC98E530A6"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 16
+			id: "073DC08DA55DAA2D"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "33D3B36B513F0CA9"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "6693185076C7AE41"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+	]
+}

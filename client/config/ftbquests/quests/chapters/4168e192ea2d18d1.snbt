@@ -1,0 +1,965 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	default_quest_size: 1.1d
+	filename: "4168e192ea2d18d1"
+	group: "2ECC698678E35980"
+	icon: {
+		id: "deeperdarker:ancient_compass"
+	}
+	id: "4168E192EA2D18D1"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:ancient_compass"
+			}
+			id: "41068E109EE55E91"
+			rewards: [
+				{
+					count: 2
+					id: "79715E7066635B08"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "157E4C051FC381D7"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "781D2553B7816A2A"
+				item: { count: 1, id: "deeperdarker:ancient_compass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.3d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:ancient_vase"
+			}
+			id: "7428603F7400C11D"
+			rewards: [
+				{
+					count: 2
+					id: "04F8AC5ED6E99B1C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "21AE26E72C29E669"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1E3E8D54B05FA638"
+				item: { count: 1, id: "deeperdarker:ancient_vase" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 9.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:blooming_moss_block"
+			}
+			id: "005AB81FB27A2998"
+			rewards: [
+				{
+					count: 2
+					id: "379D28E43524C613"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "113AE9A70B9C769E"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2435794ADEE6F870"
+				item: { count: 1, id: "deeperdarker:blooming_moss_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:blooming_sculk_stone"
+			}
+			id: "7B40BE7D21440965"
+			rewards: [
+				{
+					count: 2
+					id: "6C93D093941B2F3E"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "65CDFD6A437F15B3"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2EA7387081D6D99D"
+				item: { count: 1, id: "deeperdarker:blooming_sculk_stone" }
+				type: "item"
+			}]
+			x: -1.9d
+			y: 9.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:bloom_berries"
+			}
+			id: "0415157DEE3DE290"
+			rewards: [
+				{
+					count: 2
+					id: "6933644FDF520368"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "2E10733377763AB5"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "51B4E2E4C4CAC596"
+				item: { count: 1, id: "deeperdarker:bloom_berries" }
+				type: "item"
+			}]
+			x: -1.9d
+			y: 7.3d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:bloom_planks"
+			}
+			id: "665494EEBEFEC727"
+			rewards: [
+				{
+					count: 2
+					id: "157E3D83182F0AF1"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "156FBC7E132E4A92"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "25EFB70F1CC66920"
+				item: { count: 1, id: "deeperdarker:bloom_planks" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.3d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:bloom_door"
+			}
+			id: "52813EFB844A013C"
+			rewards: [
+				{
+					count: 2
+					id: "76880C61C6F261C9"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "646205F7C26D8557"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "62185346946EB491"
+				item: { count: 1, id: "deeperdarker:bloom_door" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 7.3d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:bloom_boat"
+			}
+			id: "699C8B109CA502BD"
+			rewards: [
+				{
+					count: 2
+					id: "6FFAE7C319ECB591"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "18113AABC9693B7A"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7090BF2BFF0735D2"
+				item: { count: 1, id: "deeperdarker:bloom_boat" }
+				type: "item"
+			}]
+			x: 3.9d
+			y: 9.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:cobbled_gloomslate"
+			}
+			id: "2B81E6F601354335"
+			rewards: [
+				{
+					count: 2
+					id: "09BD83059FB71D85"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "1EB1082353C31E26"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "56FE1B0C331E8D2B"
+				item: { count: 1, id: "deeperdarker:cobbled_gloomslate" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 11.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:chiseled_gloomslate"
+			}
+			id: "67D729FA5760B580"
+			rewards: [
+				{
+					count: 2
+					id: "7C993B507E4C25FB"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3C4CD25913BF8993"
+					table_id: 5030858209258434230L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2539F2830A645CCE"
+				item: { count: 1, id: "deeperdarker:chiseled_gloomslate" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.1d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:chiseled_sculk_stone"
+			}
+			id: "7CB37A3732EB5719"
+			rewards: [
+				{
+					count: 2
+					id: "13F02E5C8D7A7733"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "264A7CA14A6792E1"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3755AFCF502C6800"
+				item: { count: 1, id: "deeperdarker:chiseled_sculk_stone" }
+				type: "item"
+			}]
+			x: -1.9d
+			y: 11.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:brittle_gloomsherd"
+			}
+			id: "7C8E4B63F628A6A5"
+			rewards: [
+				{
+					count: 2
+					id: "79A1451042247E31"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "340D58216563B2BC"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "45B00E5BD6A90196"
+				item: { count: 1, id: "deeperdarker:brittle_gloomsherd" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 9.2d
+		}
+		{
+			dependencies: ["5A6CFB6956DF1954"]
+			icon: {
+				id: "deeperdarker:angler_fish"
+			}
+			id: "442D3E2333E87CA7"
+			rewards: [
+				{
+					count: 2
+					id: "7988FFC1451B25DC"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "6876C06418B60C6B"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7F8A8184822C68D9"
+				item: { count: 1, id: "deeperdarker:angler_fish" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 7.3d
+		}
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "02391AC97CEF4E77"
+			rewards: [{
+				id: "304DAB8805A149FC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2B3928EC954C47CC"
+				type: "checkmark"
+			}]
+			x: -8.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02391AC97CEF4E77"]
+			icon: {
+				id: "minecraft:sculk_catalyst"
+			}
+			id: "41D5AB5D856101A3"
+			rewards: [{
+				id: "3AA972857132FE9F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0A24D044F75D6105"
+				type: "checkmark"
+			}]
+			x: -6.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02391AC97CEF4E77"]
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "7E6364F30D7F0A82"
+			rewards: [{
+				id: "506A8BF751A7CBBF"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7DC524C1D16F2451"
+				type: "checkmark"
+			}]
+			x: -4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02391AC97CEF4E77"]
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "6E48A367A2DFA7DC"
+			rewards: [{
+				id: "3A9A7BE765BAD206"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "186C2420A44162E8"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["02391AC97CEF4E77"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "5A6CFB6956DF1954"
+			rewards: [{
+				id: "1019BDEEF64D95BE"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "08BC2A1C7A8FB3E5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["41D5AB5D856101A3"]
+			id: "0C79D37674E6A44B"
+			rewards: [
+				{
+					id: "348C3989B523EC90"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2E8A601EA0851A39"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.2d
+			tasks: [{
+				id: "5EF4058127861490"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: -2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C79D37674E6A44B"]
+			id: "1786EF5FC126776A"
+			rewards: [
+				{
+					id: "0DB8DDEC695B998D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "0DCD3E9CE7B5A8C0"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "15049E0ED437FDFE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1786EF5FC126776A"]
+			id: "6F92906F0C0B57AE"
+			rewards: [
+				{
+					id: "4334B80DAAC74DCC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "36A475513536E366"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1811B235E549C044"
+				item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1786EF5FC126776A"]
+			id: "607693087B888268"
+			rewards: [{
+				id: "5A025CE97D4B56E8"
+				table_id: 8840184801210265794L
+				type: "random"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3D8B4C172DA14169"
+				item: { count: 1, id: "deeperdarker:warden_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 4.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["607693087B888268"]
+			id: "492DEB7151889BEF"
+			rewards: [
+				{
+					id: "317AB57D69290BB4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "054C8BEA5CFA4DE1"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				advancement: "deeperdarker:main/warden_armor"
+				criterion: ""
+				id: "12A34F47CAF26058"
+				type: "advancement"
+			}]
+			x: 6.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E6364F30D7F0A82"]
+			id: "276F9E09A6E74172"
+			rewards: [
+				{
+					id: "7FEDBE9EBFEDE6DB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C8D897006259F9C"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.2d
+			tasks: [{
+				advancement: "deeperdarker:main/enter_otherside"
+				criterion: ""
+				id: "7E2D3F991B603C9E"
+				type: "advancement"
+			}]
+			x: 8.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["276F9E09A6E74172"]
+			id: "47C1F9035BCB478F"
+			rewards: [
+				{
+					id: "41233A9786CC7108"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "03A8B6AF41395A9F"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/explore_otherside"
+				criterion: ""
+				id: "799A7E2F91EBB432"
+				type: "advancement"
+			}]
+			x: -1.1d
+			y: 1.6d
+		}
+		{
+			dependencies: ["276F9E09A6E74172"]
+			id: "636875EF6F71E63B"
+			rewards: [
+				{
+					id: "67D2C36087566927"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "18F996AAE23DB2A5"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.2d
+			tasks: [{
+				id: "192D8D713E616A94"
+				structure: "deeperdarker:ancient_temple"
+				type: "structure"
+			}]
+			x: 1.1d
+			y: 1.6d
+		}
+		{
+			dependencies: ["6E48A367A2DFA7DC"]
+			id: "23BA5DA7F1E5792F"
+			rewards: [
+				{
+					id: "44A4BD36F704EA1A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "19E9FBB99AC9531C"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:sculk_snapper"
+				id: "11BA50FE2192D084"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.5d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6E48A367A2DFA7DC"]
+			id: "0A45A8A51CDE4752"
+			rewards: [
+				{
+					id: "58FE5A48F5E70127"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0D55DE50F828F7EA"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:sculk_centipede"
+				id: "1ADC01DC3BA4EE10"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: 5.1d
+		}
+		{
+			dependencies: ["6E48A367A2DFA7DC"]
+			id: "4DC4182911D66DB3"
+			rewards: [
+				{
+					id: "314F693411881016"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "10088A268C6F53DD"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:shattered"
+				id: "0036A058E3A83C33"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["6E48A367A2DFA7DC"]
+			id: "7F18C088F80A46C4"
+			rewards: [
+				{
+					id: "01AAFEF43303F363"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5032B93025F8AA03"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:stalker"
+				id: "51B4B95420A4BD0A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6E48A367A2DFA7DC"]
+			id: "0F667CAA8F510FB5"
+			rewards: [
+				{
+					id: "6D8B8102F0B5FF21"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "332F5E5C88619439"
+					table_id: 1541203692040677925L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:shriek_worm"
+				id: "3AD8126F54773DE9"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["02391AC97CEF4E77"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "065598D2E6402BB0"
+			rewards: [{
+				id: "53417B984F36B05F"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2A2BCCE094167DEA"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["065598D2E6402BB0"]
+			id: "5C4155E4A72C3853"
+			rewards: [
+				{
+					id: "6F5FFE5DF6033F6A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7782F60989EF0E29"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "77B605282C3D80C3"
+				structure: "steamon_wilds:deeperdarker/bloom_pool"
+				type: "structure"
+			}]
+			x: 8.5d
+			y: 4.8d
+		}
+		{
+			dependencies: ["065598D2E6402BB0"]
+			id: "3660ED2874D6B810"
+			rewards: [
+				{
+					id: "70CDED05FAC0BE35"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "602C0E09492D3ADC"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "753B695D1DAD87DC"
+				structure: "steamon_wilds:deeperdarker/echo_pool"
+				type: "structure"
+			}]
+			x: 10.4d
+			y: 6.2d
+		}
+		{
+			dependencies: ["065598D2E6402BB0"]
+			id: "6BE3F5526EF26541"
+			rewards: [
+				{
+					id: "1F71BC208FC8EE72"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "25908902A956B68C"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "0FD99C03C4AB3CB6"
+				structure: "steamon_wilds:deeperdarker/gloom_ruins"
+				type: "structure"
+			}]
+			x: 9.6d
+			y: 8.4d
+		}
+		{
+			dependencies: ["065598D2E6402BB0"]
+			id: "01ACEE354DF72EB8"
+			rewards: [
+				{
+					id: "6361086A0995E280"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "600794DC37BDDFDC"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "44C245ADFF9F004A"
+				structure: "steamon_wilds:deeperdarker/lost_echo_camp"
+				type: "structure"
+			}]
+			x: 7.4d
+			y: 8.4d
+		}
+		{
+			dependencies: ["065598D2E6402BB0"]
+			id: "6959DB8FD44A36C6"
+			rewards: [
+				{
+					id: "32C5A2E4ED38D5AE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "019016C871B2D585"
+					table_id: 8840184801210265794L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6A36159D68A617C3"
+				structure: "steamon_wilds:deeperdarker/amber_spike"
+				type: "structure"
+			}]
+			x: 6.6d
+			y: 6.2d
+		}
+	]
+}

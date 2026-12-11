@@ -1,0 +1,172 @@
+{
+	icon: {
+		id: "create_enchantment_industry:experience_bucket"
+	}
+	id: "45B15B99EA9017C6"
+	loot_size: 1
+	order_index: 119
+	rewards: [
+		{
+			count: 8
+			id: "6048DA227425FE8D"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "0CEAEB763948BBAA"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "006D85356BB8BE05"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "594846CA58BD42F2"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "56CD1FE1C738BC8D"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6771F7E38D456144"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "3473725DA5BA5E46"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "0D976E941C77FB6C"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "20671EBC1A184399"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "692D37C14B525F75"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "475420752A395F4E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4C1D248FCABFDEBB"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "4854DFD5DD3D061D"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5B3723B892B83E2A"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "4E862370A0CD1C7A"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "2D7863B3FB090E85"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "5A81464C8F4822D1"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "5B05EF83287C4FFA"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

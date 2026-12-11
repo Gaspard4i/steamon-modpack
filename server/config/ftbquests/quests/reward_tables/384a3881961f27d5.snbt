@@ -1,0 +1,188 @@
+{
+	icon: {
+		id: "cobblemon:everstone"
+	}
+	id: "384A3881961F27D5"
+	loot_size: 1
+	order_index: 73
+	rewards: [
+		{
+			id: "3DACFE22BBF4F678"
+			item: {
+				count: 1
+				id: "cobblemon:everstone"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "6E033400DCBA65F5"
+			item: {
+				count: 1
+				id: "cobblemon:grip_claw"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "30CEBCA06AB0F9EE"
+			item: {
+				count: 1
+				id: "cobblemon:ring_target"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "462DC7C5EA3916D1"
+			item: {
+				count: 1
+				id: "cobblemon:cleanse_tag"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 2
+			id: "51F9814E311D25E3"
+			item: {
+				count: 1
+				id: "cobblemon:light_ball"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "0CEB94696D5CEBB9"
+			item: {
+				count: 1
+				id: "cobblemon:electric_gem"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "3A33BF4B83E721D8"
+			item: {
+				count: 1
+				id: "cobblemon:ghost_gem"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "4608FBBE278899B7"
+			item: {
+				count: 1
+				id: "cobblemon:poison_gem"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "02132DCD678F7C1E"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "147071FA3C656AE6"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "4F637366B8C60EF0"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "4878C3259E7156CD"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "1E3CFC04FB777BD2"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7D89734CAD5B414E"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "128E79F01BF2DAAF"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "76433C722DBD2A42"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "278918F65309141A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "09CB0A709E739EA5"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 16
+			id: "1315348A860FDCAE"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "6F032FCFE5BD0382"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "3CD7E801EDB3F5F8"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+	]
+}

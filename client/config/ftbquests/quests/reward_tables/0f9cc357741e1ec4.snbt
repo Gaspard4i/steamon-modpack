@@ -1,0 +1,198 @@
+{
+	icon: {
+		id: "sophisticatedbackpacks:advanced_filter_upgrade"
+	}
+	id: "0F9CC357741E1EC4"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{
+			count: 2
+			id: "3759903041D26E67"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_filter_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "632807C2F6F6907D"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_deposit_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "2593F0360F6DC24B"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_restock_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "63F317D7B4F38C50"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_refill_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "00272C7A85B087B4"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "0F4E3D66A7FB18B5"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_void_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "3596950F85A916CE"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "05E870B4115ABFE3"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_pump_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "0EB667EBF1654416"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "37D4B40D55547DA0"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 12
+			id: "43DAED7A7DE69E84"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "55E3E9F7E4AB4F78"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "75C9A91FA002C98E"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2A5A438C7DD82F86"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "424AF2028293922E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "115564C2807B786F"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "6B64AD1000C59299"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4C5E101DDC883530"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "656C922F202D2633"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "39113BBF51484240"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "43C01E5A987426B7"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+	]
+}

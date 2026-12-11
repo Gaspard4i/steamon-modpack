@@ -1,0 +1,3029 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	default_quest_size: 1.1d
+	filename: "1b31ca481c4aef52"
+	group: "70E3E637F6D83707"
+	icon: {
+		id: "cobblemon:rare_candy"
+	}
+	id: "1B31CA481C4AEF52"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "7A0EE8AF3036F93E"
+			rewards: [{
+				id: "3B150B38F221D2AA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "362D27154ABFA587"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "2AF07779B2A47F7E"
+			rewards: [
+				{
+					count: 2
+					id: "4BD5E7C2CD449EAC"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "547BBE87786B7EE5"
+					table_id: 4161593894908926444L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "22F327BB42C2A2F9"
+				item: { count: 1, id: "cobblemon:potion" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "43659B1B5A525B93"
+			rewards: [{
+				id: "23E1D50D4A0C8834"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E65D1A094EFB079"
+				item: { count: 1, id: "cobblemon:super_potion" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "5D2B741A3154D105"
+			rewards: [{
+				id: "147EC7C5F683F54F"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1986D96239080E79"
+				item: { count: 1, id: "cobblemon:hyper_potion" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "3D67A66B18F24845"
+			rewards: [{
+				id: "3F459CD6D59F019B"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5519482EAE76C2A2"
+				item: { count: 1, id: "cobblemon:max_potion" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 31.4d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "5945799C77993ADB"
+			rewards: [{
+				id: "681246A136F71DD6"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1095E808833EDB6F"
+				item: { count: 1, id: "cobblemon:full_restore" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 31.4d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "2A421D369583B2C4"
+			rewards: [{
+				id: "5864635130BA6047"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5081B3A1ACC72DE7"
+				item: { count: 1, id: "cobblemon:revive" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "691548017585A887"
+			rewards: [{
+				id: "37BECB1E556B4A1B"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D003BD7F6D1F680"
+				item: { count: 1, id: "cobblemon:max_revive" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "20EDD517DB9CB5B5"
+			rewards: [{
+				id: "4506687BF4253CA1"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1A1B19F5EAB41E51"
+				item: { count: 1, id: "cobblemon:revival_herb" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 26.2d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "669657AFE56BDF4F"
+			rewards: [{
+				id: "1E52322BDBE163A4"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BBC28704B11719A"
+				item: { count: 1, id: "cobblemon:heal_powder" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["4EC2151A2CC17D6B"]
+			id: "6E8DFF76E2339285"
+			rewards: [{
+				id: "3938076AF33801C5"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F6490B189F0F927"
+				item: { count: 1, id: "cobblemon:energy_root" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 31.4d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "434ECB0DCDD9AD6D"
+			rewards: [
+				{
+					count: 2
+					id: "4654A76501421ECF"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5DC4715866744E7C"
+					table_id: 4161593894908926444L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "11A2E5CB510B5108"
+				item: { count: 1, id: "cobblemon:antidote" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 18.2d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "2EB27F350A341405"
+			rewards: [{
+				id: "4BA68C39D48D3E64"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "139F8EE6BD955801"
+				item: { count: 1, id: "cobblemon:awakening" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "2F0DC7DEE0ACF102"
+			rewards: [{
+				id: "2CCC5AD8FB98D266"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CD55574007B74F2"
+				item: { count: 1, id: "cobblemon:burn_heal" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 22.2d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "2417BDBB19ED1D31"
+			rewards: [{
+				id: "1AE00AC279146015"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6626CA28F47569A2"
+				item: { count: 1, id: "cobblemon:ice_heal" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "41AFDDB566C0F02F"
+			rewards: [{
+				id: "368AA50D6094B2A8"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2450D9CF04033E4D"
+				item: { count: 1, id: "cobblemon:paralyze_heal" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 18.2d
+		}
+		{
+			dependencies: ["108E3AB08314CCBB"]
+			id: "165478EA0A7B0D93"
+			rewards: [{
+				id: "0E4EEC8340CE041C"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73AE86A8855C83C1"
+				item: { count: 1, id: "cobblemon:full_heal" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["131FE02C5F18165A"]
+			id: "2F5B36189371B7E7"
+			rewards: [
+				{
+					count: 2
+					id: "771264326B9D0B1D"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "2AB7FFE18BF941A6"
+					table_id: 4161593894908926444L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "6F38FE80A2E5DB34"
+				item: { count: 1, id: "cobblemon:ether" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["131FE02C5F18165A"]
+			id: "04FD36771F82F4AE"
+			rewards: [{
+				id: "2E5F419FFA4FF463"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "27E40EA09C1523A9"
+				item: { count: 1, id: "cobblemon:max_ether" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["131FE02C5F18165A"]
+			id: "27607CDF65402B49"
+			rewards: [{
+				id: "294858ABDB453079"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3BBC9B675FFC7FE6"
+				item: { count: 1, id: "cobblemon:elixir" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["131FE02C5F18165A"]
+			id: "3455F94D44DD6BC6"
+			rewards: [{
+				id: "213E0EA702DCBE06"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "09DAA0EBCFFA42BB"
+				item: { count: 1, id: "cobblemon:max_elixir" }
+				type: "item"
+			}]
+			x: -28.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "0D2DCCBAE13D2EC8"
+			rewards: [
+				{
+					count: 2
+					id: "5FF9AABBFBA223B7"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "2DCDC0F21433E4B5"
+					table_id: 4161593894908926444L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "661322BDB807D533"
+				item: { count: 1, id: "cobblemon:remedy" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "5A22EBDE7B6BEB96"
+			rewards: [{
+				id: "1362D49C4F0543DF"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "702C7EC4655A3391"
+				item: { count: 1, id: "cobblemon:fine_remedy" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "1625D675677DE3E9"
+			rewards: [{
+				id: "4B38D4287DC0211E"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58DC3053E3A6A159"
+				item: { count: 1, id: "cobblemon:superb_remedy" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "1F0A6F4AD6EF118D"
+			rewards: [{
+				id: "5AEABD8B049E3A12"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61052DECC78E29B7"
+				item: { count: 1, id: "cobblemon:medicinal_brew" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "5E6708D77F3D3F15"
+			rewards: [{
+				id: "31FE6418B169CC81"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3530CD7F4BAA4A83"
+				item: { count: 1, id: "cobblemon:berry_juice" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "518FDE459472915B"
+			rewards: [{
+				id: "3E72DC715B92965D"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6001808E2FF9EA13"
+				item: { count: 1, id: "cobblemon:moomoo_milk" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "02E82AB7773699FE"
+			rewards: [{
+				id: "3FAE633642E89F3E"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B60FBB6B98F7F70"
+				item: { count: 1, id: "cobblemon:aprijuice_black" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "190DF1AC058852FC"
+			rewards: [{
+				id: "26BC89F22B823A33"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "301F310A73C7E86A"
+				item: { count: 1, id: "cobblemon:aprijuice_blue" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "00DE91AFF04A8261"
+			rewards: [{
+				id: "620FDCE3238FE4EA"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B41B2C506327BF1"
+				item: { count: 1, id: "cobblemon:aprijuice_green" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "1BB914FFF4A14F78"
+			rewards: [{
+				id: "51B6306FFA63B01C"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7527CB001C2F7BCD"
+				item: { count: 1, id: "cobblemon:aprijuice_pink" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "4D898C77D9632B36"
+			rewards: [{
+				id: "73325EACC210E2F2"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "415CAD905FA25B9B"
+				item: { count: 1, id: "cobblemon:aprijuice_red" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 23.7d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "7873B4B8160CBF89"
+			rewards: [{
+				id: "4F78D219B2DFD5FB"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A1B392507FB8429"
+				item: { count: 1, id: "cobblemon:aprijuice_white" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["684C9C08F86F89BF"]
+			id: "6D5A6040360E13E4"
+			rewards: [{
+				id: "4981031A7F771BD2"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0884FBBC79F01606"
+				item: { count: 1, id: "cobblemon:aprijuice_yellow" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "396A1C81DBC7473F"
+			rewards: [
+				{
+					count: 2
+					id: "2186DC13DA901804"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "58C6EF60FB4EFCE6"
+					table_id: 4161593894908926444L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "3A2096B243B0507D"
+				item: { count: 1, id: "cobblemon:x_accuracy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 23.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "6A1E712A766F9C27"
+			rewards: [{
+				id: "0D8546D7A83A7580"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F48A0A8251CCB82"
+				item: { count: 1, id: "cobblemon:x_attack" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 25.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "6069FB1C2793469B"
+			rewards: [{
+				id: "2BC47CCEBBB7C524"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4322FA7D6F7D8D16"
+				item: { count: 1, id: "cobblemon:x_defence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 27.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "722936B4362371F9"
+			rewards: [{
+				id: "1125334384DCFC95"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CC3433AC568B389"
+				item: { count: 1, id: "cobblemon:x_special_attack" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 25.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "272B076DA8C1A4D1"
+			rewards: [{
+				id: "357A788175FDC605"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B7A5D9EBF4A9064"
+				item: { count: 1, id: "cobblemon:x_special_defence" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 23.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "12FE3835E3F17F52"
+			rewards: [{
+				id: "5E6C61F7DB6D2F40"
+				table_id: 4161593894908926444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5EA1125E058D00F6"
+				item: { count: 1, id: "cobblemon:x_speed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 21.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "7788634F955697FE"
+			rewards: [{
+				id: "6B5683DD985604B0"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29CD5EB590D49078"
+				item: { count: 1, id: "cobblemon:dire_hit" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 23.8d
+		}
+		{
+			dependencies: ["4C5CCFE077D48754"]
+			id: "090D67EBA84C6FA0"
+			rewards: [{
+				id: "2DB2BB5F15AE1A45"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0E37C247489ACFF9"
+				item: { count: 1, id: "cobblemon:guard_spec" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 25.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "41B327F5C45C42B3"
+			rewards: [
+				{
+					count: 2
+					id: "261DBBCA7A2CECF5"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "71C77FC90C2AEBA6"
+					table_id: 405238067700528440L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "05BECFA9290D945C"
+				item: { count: 1, id: "cobblemon:hp_up" }
+				type: "item"
+			}]
+			x: -21.5d
+			y: 18.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "3B90B16E0A7D0C29"
+			rewards: [{
+				id: "53A7F5757ACA3DB7"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4109B984FBA30E37"
+				item: { count: 1, id: "cobblemon:protein" }
+				type: "item"
+			}]
+			x: -19.8d
+			y: 19.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "6DA4D2477C1B3A7D"
+			rewards: [{
+				id: "08C3EEB943DF2631"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3021A5BC7C0D4B81"
+				item: { count: 1, id: "cobblemon:iron" }
+				type: "item"
+			}]
+			x: -19.8d
+			y: 21.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "3B65EEFDD10D35FB"
+			rewards: [{
+				id: "407B85BB19CDA2B4"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4635536F8D0DD5E9"
+				item: { count: 1, id: "cobblemon:calcium" }
+				type: "item"
+			}]
+			x: -21.5d
+			y: 22.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "32127058590FE4A1"
+			rewards: [{
+				id: "0BF5C10E0B45FA64"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "249937FFABA63636"
+				item: { count: 1, id: "cobblemon:zinc" }
+				type: "item"
+			}]
+			x: -23.2d
+			y: 21.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "764E50C21051A410"
+			rewards: [{
+				id: "2CCB4F657D8B2075"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58403BB4B4A13245"
+				item: { count: 1, id: "cobblemon:carbos" }
+				type: "item"
+			}]
+			x: -23.2d
+			y: 19.8d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "1EE9AE3E877FF5B8"
+			rewards: [{
+				id: "19B51CCE454B6181"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B1EB5D5FAD553EE"
+				item: { count: 1, id: "cobblemon:pp_up" }
+				type: "item"
+			}]
+			x: -20.3d
+			y: 16.9d
+		}
+		{
+			dependencies: ["3708089C369F2CAE"]
+			id: "3EC3D6B2524655D3"
+			rewards: [{
+				id: "3D718B9C40E659EB"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73BEBCF19F67965A"
+				item: { count: 1, id: "cobblemon:pp_max" }
+				type: "item"
+			}]
+			x: -22.7d
+			y: 24.6d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "47AA28FE5FDC12B8"
+			rewards: [
+				{
+					count: 2
+					id: "76F1F812ACA5877A"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "1F649CC81D57C3E6"
+					table_id: 405238067700528440L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "487C0FA02DC5179F"
+				item: { count: 1, id: "cobblemon:clever_feather" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "7C4E13C798390373"
+			rewards: [{
+				id: "3F2955D0F6FAD01B"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "35C16FD0BDC7C04E"
+				item: { count: 1, id: "cobblemon:clever_mochi" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "0BFD741C4787927F"
+			rewards: [{
+				id: "0E08801EDC1150A4"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "654E03AA3771BCDB"
+				item: { count: 1, id: "cobblemon:fairy_feather" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 20.8d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "2359F105F9A2E912"
+			rewards: [{
+				id: "05C28DC30DE6B66E"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0EB3F1F58C064178"
+				item: { count: 1, id: "cobblemon:fresh_start_mochi" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "3CBA17108F1B6922"
+			rewards: [{
+				id: "37474BDE8866E45E"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61C1D5CDF79DD09F"
+				item: { count: 1, id: "cobblemon:genius_feather" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "779BD4C8E3D6B654"
+			rewards: [{
+				id: "58C305E2EE858F7B"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "592695F724543AD4"
+				item: { count: 1, id: "cobblemon:genius_mochi" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 20.8d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "02B4B17F3180A985"
+			rewards: [{
+				id: "57B04E1EB29BFE02"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5DFAB5D4942CA1EE"
+				item: { count: 1, id: "cobblemon:health_feather" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "6B0B2157550F3BB8"
+			rewards: [{
+				id: "5AC4111A4EF36247"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "75A17A4F39D062E4"
+				item: { count: 1, id: "cobblemon:health_mochi" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 17.3d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "6552374535D2710C"
+			rewards: [{
+				id: "7DA507E864D66DC6"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E8B989F0F4A0E1C"
+				item: { count: 1, id: "cobblemon:muscle_feather" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "00D0859A60EFB8E0"
+			rewards: [{
+				id: "76A71551FA846B5F"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D5E68792AB6ED95"
+				item: { count: 1, id: "cobblemon:muscle_mochi" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "66147971DAEBCA92"
+			rewards: [{
+				id: "3F53FA37691B0CE6"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "581708016D6CDCE9"
+				item: { count: 1, id: "cobblemon:potato_mochi" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 24.2d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "4E69668252B8B828"
+			rewards: [{
+				id: "0D89A976B11569FE"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3428D15CE9BD5F4A"
+				item: { count: 1, id: "cobblemon:resist_feather" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "14621F44F0EF19BB"
+			rewards: [{
+				id: "4EAE5BDECF18CA74"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BAF2D716AFAA054"
+				item: { count: 1, id: "cobblemon:resist_mochi" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 17.3d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "5BA3FCCFF5E70583"
+			rewards: [{
+				id: "3B1F0662258C9E85"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08DD4C4547391DB2"
+				item: { count: 1, id: "cobblemon:swift_feather" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 17.3d
+		}
+		{
+			dependencies: ["49A4407C64895E91"]
+			id: "5BD361470486836F"
+			rewards: [{
+				id: "33497FBBE2008DFF"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "51BD1B62BCE1CC2C"
+				item: { count: 1, id: "cobblemon:swift_mochi" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 20.8d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "0958E2D7CC531CF6"
+			rewards: [
+				{
+					count: 2
+					id: "0A35C2D05188ED91"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "41F894E34A226FEB"
+					table_id: 405238067700528440L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "3F640BAD7B4B5B15"
+				item: { count: 1, id: "cobblemon:brittle_candy" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "303981E27B5A51B2"
+			rewards: [{
+				id: "2C7636F30C2CB2C1"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59C7197029A07966"
+				item: { count: 1, id: "cobblemon:courage_candy" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "7DF0B4C42B7F24C3"
+			rewards: [{
+				id: "6551C73FA9178A01"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C307D0350FA26E0"
+				item: { count: 1, id: "cobblemon:coward_candy" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 11.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "5341362C3422EEFF"
+			rewards: [{
+				id: "775480E958D94419"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4522773AECA40931"
+				item: { count: 1, id: "cobblemon:health_candy" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "2DDD5C68DFC31269"
+			rewards: [{
+				id: "357EF3C5A0316F74"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50115376A8DE3CEA"
+				item: { count: 1, id: "cobblemon:mighty_candy" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "26507569E6077624"
+			rewards: [{
+				id: "2F90395405051A24"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2FC9D5ED83886436"
+				item: { count: 1, id: "cobblemon:numb_candy" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 5.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "4E3DFC0C28DB1243"
+			rewards: [{
+				id: "69A3FBFCA87CE823"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "316A278005B31A56"
+				item: { count: 1, id: "cobblemon:quick_candy" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "7A524FA06F89B1F6"
+			rewards: [{
+				id: "0DA522F3CCF6EB90"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1430395598950F0F"
+				item: { count: 1, id: "cobblemon:rare_candy" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "679F753B3BEECB9B"
+			rewards: [{
+				id: "75D449975283ABA4"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5A426AE08219DFD5"
+				item: { count: 1, id: "cobblemon:sickly_candy" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 11.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "282A5FAF67D6FD19"
+			rewards: [{
+				id: "478E3CAAEF3738A6"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "48B0BD9ACD9DF8D4"
+				item: { count: 1, id: "cobblemon:slow_candy" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 13.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "58158204388E43FF"
+			rewards: [{
+				id: "29C9CE86C7BD354E"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26FEF7E56240E9BF"
+				item: { count: 1, id: "cobblemon:smart_candy" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 11.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "54F8A009552F6AB7"
+			rewards: [{
+				id: "3324E013FEECDCD9"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74B1F68F3207D0F8"
+				item: { count: 1, id: "cobblemon:tough_candy" }
+				type: "item"
+			}]
+			x: -20.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "4BC24D0DA33E26C0"
+			rewards: [{
+				id: "24A8882FCB0E14FE"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26AFA44B1578C88B"
+				item: { count: 1, id: "cobblemon:weak_candy" }
+				type: "item"
+			}]
+			x: -20.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "510B0B20BC4461FB"
+			rewards: [{
+				id: "414599D3F5E0F0E5"
+				table_id: 405238067700528440L
+				type: "random"
+			}]
+			tasks: [{
+				id: "79624466065FC0CA"
+				item: { count: 1, id: "cobblemon:exp_candy_l" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 5.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "693337F5E229C719"
+			rewards: [{
+				id: "133833BF681A604B"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D419347F65EF54A"
+				item: { count: 1, id: "cobblemon:exp_candy_m" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 3.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "0BCE8825A70AFC4D"
+			rewards: [{
+				id: "1F98FD22A75F3F01"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2032B4B76883BF45"
+				item: { count: 1, id: "cobblemon:exp_candy_s" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 5.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "3DAA6B58ECB6C4E3"
+			rewards: [{
+				id: "5942397F166E901C"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C1ADD73883D1F21"
+				item: { count: 1, id: "cobblemon:exp_candy_xl" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["62C6E48E09757200"]
+			id: "296A9ED8F2B77D3B"
+			rewards: [{
+				id: "0C737BF92B9DA7A3"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E613D6B23A6997B"
+				item: { count: 1, id: "cobblemon:exp_candy_xs" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "564FD619BAFC49C0"
+			rewards: [
+				{
+					count: 2
+					id: "28E1A13EE1919740"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "419E2DF2D3670314"
+					table_id: 5376126925405180998L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "6220E62CD4F3C774"
+				item: { count: 1, id: "cobblemon:adamant_mint" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "6E86D9C3D5BF1733"
+			rewards: [{
+				id: "4C8F123D8587E2D4"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C341BF6B7F7C542"
+				item: { count: 1, id: "cobblemon:bold_mint" }
+				type: "item"
+			}]
+			x: 18.2d
+			y: 8.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "2A40F26B0D506FA8"
+			rewards: [{
+				id: "5B74BE39EB4C69FD"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60B3C7B8854C6039"
+				item: { count: 1, id: "cobblemon:brave_mint" }
+				type: "item"
+			}]
+			x: 18.2d
+			y: 10.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "5D75021986460CF5"
+			rewards: [{
+				id: "6CB0A0BA0BFC464E"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "369D194D3A54A374"
+				item: { count: 1, id: "cobblemon:calm_mint" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 11.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "5F97B6C6897D0049"
+			rewards: [{
+				id: "6F0163417C065B53"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "064ABC007F6AA921"
+				item: { count: 1, id: "cobblemon:careful_mint" }
+				type: "item"
+			}]
+			x: 14.8d
+			y: 10.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "7A59627B84CCC976"
+			rewards: [{
+				id: "708D82FA2559091D"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78BC7A6AB8BB5EEC"
+				item: { count: 1, id: "cobblemon:gentle_mint" }
+				type: "item"
+			}]
+			x: 14.8d
+			y: 8.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "79D6C20773F5A4B1"
+			rewards: [{
+				id: "107DAA5974039CCD"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "066CDE3ED7CEE0B6"
+				item: { count: 1, id: "cobblemon:hasty_mint" }
+				type: "item"
+			}]
+			x: 17.7d
+			y: 5.4d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "0F109D3B8AE86641"
+			rewards: [{
+				id: "0F6D9BA6E503AF05"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7461EDE61FE5A62E"
+				item: { count: 1, id: "cobblemon:impish_mint" }
+				type: "item"
+			}]
+			x: 19.4d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "787AB51BCB7616A3"
+			rewards: [{
+				id: "20781B9271283D5C"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2933DC9C7EBC7C2C"
+				item: { count: 1, id: "cobblemon:jolly_mint" }
+				type: "item"
+			}]
+			x: 20.4d
+			y: 8.4d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "05E923C0451842BF"
+			rewards: [{
+				id: "6F99C7F6B30D6892"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69FE81D3A1DDB72B"
+				item: { count: 1, id: "cobblemon:lax_mint" }
+				type: "item"
+			}]
+			x: 20.3d
+			y: 10.4d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "643B3CF87C8B7265"
+			rewards: [{
+				id: "7BA04DFD5BAFF9EE"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49BCCDE1D662F583"
+				item: { count: 1, id: "cobblemon:lonely_mint" }
+				type: "item"
+			}]
+			x: 19.2d
+			y: 12.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "06B2D77E3FF796A4"
+			rewards: [{
+				id: "5246DA1D431F3B62"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E68D4C41451EB82"
+				item: { count: 1, id: "cobblemon:mild_mint" }
+				type: "item"
+			}]
+			x: 17.4d
+			y: 13.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "5114D08917DAA428"
+			rewards: [{
+				id: "3EF6D7D00E9C64D3"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BD8B0C7170D0C76"
+				item: { count: 1, id: "cobblemon:modest_mint" }
+				type: "item"
+			}]
+			x: 15.3d
+			y: 13.1d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "211B596E4D58549D"
+			rewards: [{
+				id: "4CF1F7EE09579BF7"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C54DAAF60CF563F"
+				item: { count: 1, id: "cobblemon:naive_mint" }
+				type: "item"
+			}]
+			x: 13.6d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "2948ACFCF021A8B5"
+			rewards: [{
+				id: "413D34DECAA9DE90"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37BCAC2F9354A69A"
+				item: { count: 1, id: "cobblemon:naughty_mint" }
+				type: "item"
+			}]
+			x: 12.6d
+			y: 10.1d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "0E8A14C4C250A888"
+			rewards: [{
+				id: "146954B1427BD682"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F72D0D7CD027784"
+				item: { count: 1, id: "cobblemon:quiet_mint" }
+				type: "item"
+			}]
+			x: 12.7d
+			y: 8.1d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "333FD4F5A6610A10"
+			rewards: [{
+				id: "21429930E9AAD66E"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D74B6B32CA663D5"
+				item: { count: 1, id: "cobblemon:rash_mint" }
+				type: "item"
+			}]
+			x: 13.8d
+			y: 6.3d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "3582CB5B2C420A32"
+			rewards: [{
+				id: "4F0AD237B6C80704"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2845C4A71F206035"
+				item: { count: 1, id: "cobblemon:relaxed_mint" }
+				type: "item"
+			}]
+			x: 15.6d
+			y: 5.3d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "5276CD43085E2936"
+			rewards: [{
+				id: "5456FA255B856908"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1693E3139B07600A"
+				item: { count: 1, id: "cobblemon:sassy_mint" }
+				type: "item"
+			}]
+			x: 18.3d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "5C0B3F6B4472B9FC"
+			rewards: [{
+				id: "46D75218479CDC2C"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7694E3F845A1D98C"
+				item: { count: 1, id: "cobblemon:serious_mint" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "6D99E63F42B5F674"
+			rewards: [{
+				id: "189D9B8108B729CD"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BE22E7F16965FDC"
+				item: { count: 1, id: "cobblemon:timid_mint" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "73C889A75FF06450"
+			rewards: [{
+				id: "16CFB502CAD8527D"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E648058DC71DE26"
+				item: { count: 1, id: "cobblemon:blue_mint_leaf" }
+				type: "item"
+			}]
+			x: 20.6d
+			y: 13.7d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "477B7DFC2094785E"
+			rewards: [{
+				id: "06A47BEBB03F3202"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DCCB2C7BC80C692"
+				item: { count: 1, id: "cobblemon:cyan_mint_leaf" }
+				type: "item"
+			}]
+			x: 16.8d
+			y: 15.2d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "66FC280B72995814"
+			rewards: [{
+				id: "5EB5A9FB63AA5117"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "503CA4C7F25143D1"
+				item: { count: 1, id: "cobblemon:green_mint_leaf" }
+				type: "item"
+			}]
+			x: 12.9d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "2275078D2C21B72B"
+			rewards: [{
+				id: "1F6F4A23D2F21B2D"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2B6126B47048CA1B"
+				item: { count: 1, id: "cobblemon:pink_mint_leaf" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: 10.6d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "765724BAB1A0CBF3"
+			rewards: [{
+				id: "374ACD88B7F9669B"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BEB485EF7327E59"
+				item: { count: 1, id: "cobblemon:red_mint_leaf" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7868C533F03C1CAF"]
+			id: "6894468441E6126E"
+			rewards: [{
+				id: "51F912F6BBB2EB04"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13E2E7225E106C4C"
+				item: { count: 1, id: "cobblemon:white_mint_leaf" }
+				type: "item"
+			}]
+			x: 14.2d
+			y: 3.7d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "0F56FA2AD790EE00"
+			rewards: [
+				{
+					count: 2
+					id: "25C6A12AC6789F46"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3F6F1A264C8219AF"
+					table_id: 5376126925405180998L
+					type: "random"
+				}
+			]
+			size: 1.1d
+			tasks: [{
+				id: "4DD6B73747CCD9E1"
+				item: { count: 1, id: "cobblemon:coarse_mulch" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "5E8D41E4442B6517"
+			rewards: [{
+				id: "36C6AAA5CE88AB97"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2361CF37E972CD63"
+				item: { count: 1, id: "cobblemon:growth_mulch" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "3885C17D3DF21844"
+			rewards: [{
+				id: "12D97646230B1F5E"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1FA31542C3BE9B67"
+				item: { count: 1, id: "cobblemon:humid_mulch" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "380F81CC2B59DFD7"
+			rewards: [{
+				id: "578046AFE17E42AF"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E89BC472AFB3CCB"
+				item: { count: 1, id: "cobblemon:loamy_mulch" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 31.4d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "6680FEB44BF64994"
+			rewards: [{
+				id: "2201F5F1A4D9CF59"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47110B00258010D6"
+				item: { count: 1, id: "cobblemon:mulch_base" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 31.4d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "60815C452F7BF1A5"
+			rewards: [{
+				id: "0844A21EF888CCAC"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DE5459EE98D3A6B"
+				item: { count: 1, id: "cobblemon:peat_mulch" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "383A4B6AC0740B14"
+			rewards: [{
+				id: "222E94CF941DB7DF"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A54AFEDD3A49ACF"
+				item: { count: 1, id: "cobblemon:rich_mulch" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "5066982A1934C75A"
+			rewards: [{
+				id: "2843CECB3CF61849"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E9ED610364750A1"
+				item: { count: 1, id: "cobblemon:sandy_mulch" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 26.2d
+		}
+		{
+			dependencies: ["41D2FD445E03152F"]
+			id: "232E63017419735E"
+			rewards: [{
+				id: "29F358B63EE149AE"
+				table_id: 5376126925405180998L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B63B9D5DC0CCA8C"
+				item: { count: 1, id: "cobblemon:surprise_mulch" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "7206A10EB63DA131"
+			rewards: [{
+				count: 2
+				id: "2DF7CB689C4B3692"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_catch"
+				criterion: ""
+				id: "10D3C20445D6099E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "73EF1B459E17D4AA"
+			rewards: [{
+				count: 2
+				id: "08619FC9FC673D0D"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "steamoncore:story/catch_any_5"
+				criterion: ""
+				id: "64D54E94275D28CC"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "50D9E3ADD475CE88"
+			rewards: [{
+				count: 3
+				id: "686036E9BFC61736"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "steamoncore:story/catch_any_15"
+				criterion: ""
+				id: "22C6D10B055C2270"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "3B8E84CF84340F0D"
+			rewards: [{
+				count: 3
+				id: "5C102F07AC37B36E"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/full_party"
+				criterion: ""
+				id: "5A6A0C73E0D37B91"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "142DA3B526CFBB14"
+			rewards: [{
+				count: 5
+				id: "305E8EAED094C7CD"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_shiny_catch"
+				criterion: ""
+				id: "635EB3763CDAF279"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "3B7BCE18D04C9A58"
+			rewards: [{
+				count: 5
+				id: "2CFF2957F2F95A37"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_alpha_catch"
+				criterion: ""
+				id: "28B02E996E1E442F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "466710B207451BE9"
+			rewards: [{
+				count: 8
+				id: "692495711159C3B4"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/catch_alpha_wailord"
+				criterion: ""
+				id: "27CF962CB72969AA"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "1E29186B48CB6D37"
+			rewards: [{
+				count: 2
+				id: "61E98B073E276F95"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/use_pasture"
+				criterion: ""
+				id: "4A050217285C6D02"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "0F7E1D55A2E3D72C"
+			rewards: [{
+				count: 3
+				id: "37617399FF314499"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/trade_pokemon"
+				criterion: ""
+				id: "5E79586D7AC9735F"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "003AAF361920F2B7"
+			rewards: [{
+				count: 3
+				id: "3888D7E257CFBE89"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/ride_pokemon"
+				criterion: ""
+				id: "098D316AE6D2B5CD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 15.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "65990A6700762DA7"
+			rewards: [{
+				count: 2
+				id: "380BA974CAAE8130"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/use_poke_bait"
+				criterion: ""
+				id: "47AD1AC781C7BF6C"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "686E344A9E1F8F63"
+			rewards: [{
+				count: 3
+				id: "6405471B60881CA7"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/first_evolution"
+				criterion: ""
+				id: "77F6BBBFBF742338"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "52400C0BDAC23469"
+			rewards: [{
+				count: 3
+				id: "3BC1A45B825B3599"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_fossil"
+				criterion: ""
+				id: "7F0E8A07461A3249"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "59BBFE8FAD81C45A"
+			rewards: [{
+				count: 5
+				id: "4EEDAB95CF2B1637"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:geological/resurrect_pokemon"
+				criterion: ""
+				id: "3E27572DC0B18BE0"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			id: "5A190EABE4CC27BD"
+			rewards: [{
+				count: 8
+				id: "43EEB18F057CF545"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "cobblemon:catching/craft_all_balls"
+				criterion: ""
+				id: "1A3DE18A50C62F9C"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:normal_gem"
+			}
+			id: "191D0B5AA53C4128"
+			rewards: [{
+				count: 5
+				id: "6F1ED6DD9029B521"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_normal"
+				criterion: ""
+				id: "43B40573D4704949"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:fire_gem"
+			}
+			id: "0A72BCF5D6719160"
+			rewards: [{
+				count: 5
+				id: "0FDF03241A0B4BF4"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_fire"
+				criterion: ""
+				id: "186462A98A7305AA"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:water_gem"
+			}
+			id: "27D0448617ADF7A2"
+			rewards: [{
+				count: 5
+				id: "4F870F17F1D6EA14"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_water"
+				criterion: ""
+				id: "046B4280E718AF1A"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:grass_gem"
+			}
+			id: "2972BE48080F17D9"
+			rewards: [{
+				count: 5
+				id: "293A12D8714EE0CD"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_grass"
+				criterion: ""
+				id: "55288A1095639412"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:electric_gem"
+			}
+			id: "17859A420F8A7242"
+			rewards: [{
+				count: 5
+				id: "00C82A178917C318"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_electric"
+				criterion: ""
+				id: "063A9AFDC29AAC00"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 15.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:ice_gem"
+			}
+			id: "4D205096F66EF81D"
+			rewards: [{
+				count: 5
+				id: "7CA6B19C963CEC8C"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_ice"
+				criterion: ""
+				id: "59B9D4B48108AAD4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 17.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:fighting_gem"
+			}
+			id: "3353C37B5878B516"
+			rewards: [{
+				count: 5
+				id: "484527D2D4C8E6A6"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_fighting"
+				criterion: ""
+				id: "3A742577B853002C"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 15.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:poison_gem"
+			}
+			id: "321570AC1176387D"
+			rewards: [{
+				count: 5
+				id: "3DDEA277A8DD42E0"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_poison"
+				criterion: ""
+				id: "4584BB063E68BCA3"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:ground_gem"
+			}
+			id: "4416F824934B1A13"
+			rewards: [{
+				count: 5
+				id: "3F9F4D42375DD329"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_ground"
+				criterion: ""
+				id: "30091204BF75ED50"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:flying_gem"
+			}
+			id: "4D5F5383CC0297B5"
+			rewards: [{
+				count: 5
+				id: "69C8B6D30020DBB2"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_flying"
+				criterion: ""
+				id: "031A8E791D4828BA"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:psychic_gem"
+			}
+			id: "1390EFCC8F9C3C57"
+			rewards: [{
+				count: 5
+				id: "54ECF941B1BF2BD4"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_psychic"
+				criterion: ""
+				id: "7D0CB375062A84EC"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:bug_gem"
+			}
+			id: "0CD3F93CF0D38D16"
+			rewards: [{
+				count: 5
+				id: "75CB97EE80D1B047"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_bug"
+				criterion: ""
+				id: "1F0A537A16750845"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:rock_gem"
+			}
+			id: "48FA0B829CEB0E5E"
+			rewards: [{
+				count: 5
+				id: "4360DD085C7D429B"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_rock"
+				criterion: ""
+				id: "508A35ABD6BC40DF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:ghost_gem"
+			}
+			id: "232D0363124832B0"
+			rewards: [{
+				count: 5
+				id: "528C98F9F8271742"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_ghost"
+				criterion: ""
+				id: "1234ED1C9ED6331A"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:dragon_gem"
+			}
+			id: "31F0D02A992DCF22"
+			rewards: [{
+				count: 5
+				id: "4335E62E8F0C847B"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_dragon"
+				criterion: ""
+				id: "5B656331980A8229"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:dark_gem"
+			}
+			id: "77F17EA350597B2B"
+			rewards: [{
+				count: 5
+				id: "79ACF5EBB33A0D09"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_dark"
+				criterion: ""
+				id: "6654177B5C1A7DD0"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 9.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:steel_gem"
+			}
+			id: "2115F3806F8BF927"
+			rewards: [{
+				count: 5
+				id: "248660ED959D63CB"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_steel"
+				criterion: ""
+				id: "309FF011064688E5"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["666D56FBBE5A8D13"]
+			icon: {
+				id: "cobblemon:fairy_gem"
+			}
+			id: "07C08A0DD179D129"
+			rewards: [{
+				count: 5
+				id: "563EDBD372EB7291"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			size: 1.1d
+			tasks: [{
+				advancement: "steamoncore:story/catch_fairy"
+				criterion: ""
+				id: "550CC3E2E974D4EA"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:potion"
+			}
+			id: "4EC2151A2CC17D6B"
+			rewards: [{
+				id: "5CA0A38C6A4ED5DA"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3BF577C03CDB50BE"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:antidote"
+			}
+			id: "108E3AB08314CCBB"
+			rewards: [{
+				id: "5BFA3278CBD71088"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "39CB89E865CC8696"
+				type: "checkmark"
+			}]
+			x: -11.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:ether"
+			}
+			id: "131FE02C5F18165A"
+			rewards: [{
+				id: "1D9695B17DAACD0E"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6DDC664D15328350"
+				type: "checkmark"
+			}]
+			x: -26.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:remedy"
+			}
+			id: "684C9C08F86F89BF"
+			rewards: [{
+				id: "41CC23DB58D5C63D"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "71F452EB8A094C60"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 20.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:x_accuracy"
+			}
+			id: "4C5CCFE077D48754"
+			rewards: [{
+				id: "1704A33B0756B1A6"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4C53CD4F21F25F19"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 25.8d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:hp_up"
+			}
+			id: "3708089C369F2CAE"
+			rewards: [{
+				id: "516B56A17B2E73FE"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4F3B21FBF83AF9FA"
+				type: "checkmark"
+			}]
+			x: -21.5d
+			y: 20.8d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:clever_feather"
+			}
+			id: "49A4407C64895E91"
+			rewards: [{
+				id: "76BB8E5C9999DBED"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1421F99AFD32BD9C"
+				type: "checkmark"
+			}]
+			x: 21.5d
+			y: 20.8d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:brittle_candy"
+			}
+			id: "62C6E48E09757200"
+			rewards: [{
+				id: "73594162235E58E4"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1519EFDB97A3B555"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:adamant_mint"
+			}
+			id: "7868C533F03C1CAF"
+			rewards: [{
+				id: "220A35683DFE04D5"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "233C36552C5FF59E"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 9.2d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "cobblemon:coarse_mulch"
+			}
+			id: "41D2FD445E03152F"
+			rewards: [{
+				id: "3B9A103F260DA898"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2693BA9B035232E6"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 29.7d
+		}
+		{
+			dependencies: ["7A0EE8AF3036F93E"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "666D56FBBE5A8D13"
+			rewards: [{
+				id: "5B56B42B7E72D187"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "333D3CF9D195CA3E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 11.2d
+		}
+	]
+}

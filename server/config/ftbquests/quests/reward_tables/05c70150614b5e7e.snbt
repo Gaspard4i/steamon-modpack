@@ -1,0 +1,134 @@
+{
+	icon: {
+		id: "ae2:certus_quartz_crystal"
+	}
+	id: "05C70150614B5E7E"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 6
+			id: "6949F5E11EE7AE4B"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+		}
+		{
+			count: 12
+			id: "5401F5F6C3D9D8CD"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "556F286DD275EA6B"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 6
+			id: "5954DC0D16FF850B"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "724A82E6A99FE800"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "7470C050A6720E8C"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4BD267006601E26E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "77EEC3263C741CB2"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5E24ACD0EB878830"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "02742293025D7A35"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6DB90CDD0261989A"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "1FC349BF8746CB8A"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "7A1110C48CBCB828"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "77CD90F5CBE0540D"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+	]
+}

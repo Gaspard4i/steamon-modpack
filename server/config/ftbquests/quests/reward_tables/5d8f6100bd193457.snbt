@@ -1,0 +1,170 @@
+{
+	icon: {
+		id: "minecraft:ancient_debris"
+	}
+	id: "5D8F6100BD193457"
+	loot_size: 1
+	order_index: 113
+	rewards: [
+		{
+			count: 3
+			id: "70286BE99B9D3271"
+			item: {
+				count: 1
+				id: "minecraft:ancient_debris"
+			}
+		}
+		{
+			count: 3
+			id: "021DCE9B5D931BDE"
+			item: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "0F83AB99E28BE28D"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "5927DE83CEED060D"
+			item: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
+		}
+		{
+			count: 3
+			id: "411E4D07261C29E7"
+			item: {
+				count: 1
+				id: "minecraft:soul_sand"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "617B15E9A992C2DF"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "142FB599CBD94D0D"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "4ED585683DED5396"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "6661AE8292FC33BF"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "0736021D0A413814"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "1861C1A68F3B2038"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "654256A71C0B15B1"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "07C2B3D7AFF294B6"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "5627E515ACA1A596"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "57420BE33904C18F"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "763AC61C94FA8829"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "1B0FA885FEDC93A1"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "0DB06F36C0841DBB"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

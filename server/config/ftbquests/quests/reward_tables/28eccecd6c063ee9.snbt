@@ -1,0 +1,189 @@
+{
+	icon: {
+		id: "cobblemon:dawn_stone"
+	}
+	id: "28ECCECD6C063EE9"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{
+			count: 3
+			id: "67A33167332787CA"
+			item: {
+				count: 1
+				id: "cobblemon:dawn_stone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "12FA24E5298AA7D4"
+			item: {
+				count: 1
+				id: "cobblemon:ice_stone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "53F0250D0B1CDF25"
+			item: {
+				count: 1
+				id: "cobblemon:shiny_stone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "4068732080892AD5"
+			item: {
+				count: 1
+				id: "cobblemon:water_stone"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0044A651B2C47D49"
+			item: {
+				count: 1
+				id: "cobblemon:deep_sea_tooth"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1EE7E8ACB7307E86"
+			item: {
+				count: 1
+				id: "cobblemon:magmarizer"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "41B419D5508F0070"
+			item: {
+				count: 1
+				id: "cobblemon:razor_fang"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "1A49A7ECFC19C34D"
+			item: {
+				count: 1
+				id: "cobblemon:upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 5
+			id: "29CDBECA6305CE09"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "2A10D3FB51CBA68A"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "0B0EAC8FE831EAB8"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "08A214B9BECBCF48"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "038B07B246E743D3"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "41AE1FA6D885E4F3"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "5611122263E728C7"
+			item: {
+				count: 1
+				id: "cobblemon:full_heal"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "5A3ECEF71EFB88D3"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "4C0E079F71DC4AFF"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "299C38088878F77C"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "49D3816298207BF1"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "6ABC12F5ABD91B02"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

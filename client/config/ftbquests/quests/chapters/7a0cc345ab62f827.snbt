@@ -1,0 +1,396 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	default_quest_size: 1.1d
+	filename: "7a0cc345ab62f827"
+	group: "66A0553E082F60BE"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "7A0CC345AB62F827"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			id: "0B7BB928256CF34F"
+			rewards: [
+				{
+					count: 2
+					id: "2A6F70F6B5B421EF"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "04238449657C5B90"
+					table_id: 5021895776118249414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1653081048F7EFBE"
+				item: { count: 1, id: "create_enchantment_industry:experience_bucket" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "0E751EF13AAA53EA"
+			rewards: [
+				{
+					count: 2
+					id: "755D1E91FD523BD1"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5F3CF6A742733821"
+					table_id: 5021895776118249414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "005F597753043B96"
+				item: { count: 1, id: "create_enchantment_industry:experience_hatch" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "2C184FB58736A159"
+			rewards: [
+				{
+					count: 2
+					id: "1D80D76ADE23DFCF"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "778BDB26FA4E693E"
+					table_id: 5021895776118249414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "539AD84918E4FA09"
+				item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			id: "7CBFEE38A4E23E96"
+			rewards: [
+				{
+					count: 2
+					id: "164C36604D7AD6DE"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "4C616863AEE2280D"
+					table_id: 5021895776118249414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0902FAAEC002A82E"
+				item: { count: 1, id: "create_enchantment_industry:enchanting_template" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "7571986C9421C6EF"
+			rewards: [
+				{
+					count: 2
+					id: "2AD34FBD32595F81"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7F80205B12422446"
+					table_id: 8274245289838797046L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7430F85AD4CFCBF3"
+				item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+				type: "item"
+			}]
+			x: -1.1d
+			y: 1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "66F4904CC29B522B"
+			rewards: [
+				{
+					count: 2
+					id: "699722957CFB24BF"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "5C99E4C610E257B9"
+					table_id: 8274245289838797046L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5347FC503810732D"
+				item: { count: 1, id: "create_enchantment_industry:blaze_forger" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "051B705F5E566676"
+			rewards: [
+				{
+					count: 2
+					id: "3A1197B6E712F559"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "1ACF6CAC9DAA0E4B"
+					table_id: 8274245289838797046L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "76095F0BAF89AA37"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: -3.4d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:experience_lantern"
+			}
+			id: "38ED344D97CADE43"
+			rewards: [
+				{
+					count: 2
+					id: "1E4D62CB08346BEC"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "4288C94C746FD023"
+					table_id: 8274245289838797046L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4064A6AEC09479BC"
+				item: { count: 1, id: "create_enchantment_industry:experience_lantern" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:experience_cake"
+			}
+			id: "43BA8DCA3F540DA8"
+			rewards: [
+				{
+					count: 2
+					id: "528BAE55B14DC3DD"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3A62C9DC591E00BC"
+					table_id: 3965852133763697414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "351AEEF0B84B0BBD"
+				item: { count: 1, id: "create_enchantment_industry:experience_cake" }
+				type: "item"
+			}]
+			x: 3.4d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:super_enchanting_template"
+			}
+			id: "03F9CDB15B9FFF5D"
+			rewards: [
+				{
+					count: 2
+					id: "0CF02ED1AEC034A1"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "28D6B390E8697730"
+					table_id: 3965852133763697414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3DB9010BA53F2ABE"
+				item: { count: 1, id: "create_enchantment_industry:super_enchanting_template" }
+				type: "item"
+			}]
+			x: 3.4d
+			y: 1.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:super_experience_nugget"
+			}
+			id: "4512581D2B818F58"
+			rewards: [
+				{
+					count: 2
+					id: "3ED58DACDC152810"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "6FD0700403E37982"
+					table_id: 3965852133763697414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2530596B05349EF9"
+				item: { count: 1, id: "create_enchantment_industry:super_experience_nugget" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.9d
+		}
+		{
+			dependencies: ["2CEA0CE398299565"]
+			icon: {
+				id: "create_enchantment_industry:super_experience_block"
+			}
+			id: "68B42B673C60DA84"
+			rewards: [
+				{
+					count: 2
+					id: "62D32F0B1892AB8C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "1659BBC0FCD69ACC"
+					table_id: 3965852133763697414L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0FCAE3A064DAA90E"
+				item: { count: 1, id: "create_enchantment_industry:super_experience_block" }
+				type: "item"
+			}]
+			x: -3.4d
+			y: 1.9d
+		}
+		{
+			hide_dependent_lines: true
+			icon: {
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			id: "2CEA0CE398299565"
+			rewards: [{
+				id: "7F1D560640F164CF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "39BBCC8A6D2F62BC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,170 @@
+{
+	icon: {
+		id: "sophisticatedstorage:chest"
+	}
+	id: "0C18A5CD3ECA4975"
+	loot_size: 1
+	order_index: 104
+	rewards: [
+		{
+			count: 3
+			id: "5BC8E30B7E720CAB"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:chest"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "01990229CBCB2020"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:barrel"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "2E7A57CA48166F40"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:shulker_box"
+			}
+		}
+		{
+			count: 3
+			id: "1351E3D115B5AD99"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:packing_tape"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "376F431537C9CBC0"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:paintbrush"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "54CFC27F0B3BE135"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "5235E8AEB46FCC83"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "2A9784159E9D303C"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "082E75AB8F263256"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "6144D35438FAC344"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2FAF47E726929F8D"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "28934BF9AB8F5828"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "10CEAC7914D608E3"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "490D9E2985358186"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "78D9983CC7B4595D"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "0E66168BC2D99C1A"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "6F2789391A50C684"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "204739795199623C"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+	]
+}

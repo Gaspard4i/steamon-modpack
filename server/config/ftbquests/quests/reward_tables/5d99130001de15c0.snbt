@@ -1,0 +1,146 @@
+{
+	icon: {
+		id: "minecraft:netherite_ingot"
+	}
+	id: "5D99130001DE15C0"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			id: "0D63CCE0E483955E"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "09B1D44A46E2E8A5"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "427CB7DBE839B51A"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "0DDDA7B4D4048FC7"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "049490EC508EF75B"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 32
+			id: "48886749C742E525"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "75299BD849703E7B"
+			item: {
+				count: 1
+				id: "minecraft:emerald_block"
+			}
+		}
+		{
+			count: 8
+			id: "1901D6F63E49F0EB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "71F7CE4111785493"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "406DC6C9D570BDB0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "057631695D5833FA"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "08923DAC2C17559A"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6468BB2E0948ADA9"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "2709040FC1E72440"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "4E9D9C579F86C498"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "7B3A7518DE02F895"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+	]
+}

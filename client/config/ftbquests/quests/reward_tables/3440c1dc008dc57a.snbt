@@ -1,0 +1,117 @@
+{
+	icon: {
+		id: "cobblemon:relic_coin"
+	}
+	id: "3440C1DC008DC57A"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			count: 5
+			id: "0B5169B3BDD22BA3"
+			item: {
+				count: 1
+				id: "cobblemon:relic_coin"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 2
+			id: "06B29CDA4B40CD0B"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "04B5E45765957160"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "10CA6AB4AC094CD1"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6507927F3767CD39"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "208AC3570B6E7DB9"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "58EAC97A1803FB8B"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "20388A03FB84B225"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "6F2C25ABBD24A738"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "79D1D6D5FD08DF61"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "15125397D470FFA0"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "282BD32E62ADEE74"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

@@ -1,0 +1,198 @@
+{
+	icon: {
+		id: "cobblemon:mirror_herb"
+	}
+	id: "759D0AEA1B6A2747"
+	loot_size: 1
+	order_index: 72
+	rewards: [
+		{
+			count: 2
+			id: "66A61DCFFFE71298"
+			item: {
+				count: 1
+				id: "cobblemon:mirror_herb"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "0249F2005304904B"
+			item: {
+				count: 1
+				id: "cobblemon:black_glasses"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "171A34DF18F5DB79"
+			item: {
+				count: 1
+				id: "cobblemon:metal_coat"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "00001C69300EBB2C"
+			item: {
+				count: 1
+				id: "cobblemon:sharp_beak"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "7A31C9DDDA3B9F2F"
+			item: {
+				count: 1
+				id: "cobblemon:twisted_spoon"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "068807AA8E1CE146"
+			item: {
+				count: 1
+				id: "cobblemon:smooth_rock"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "25B13823DF877638"
+			item: {
+				count: 1
+				id: "cobblemon:psychic_seed"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "71E4540A121D7D8D"
+			item: {
+				count: 1
+				id: "cobblemon:power_band"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "7F1A95CBD20C1A17"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "28ACCAC5999CE4D0"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "667115581B6710A4"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "10751316E005C064"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "69E5F9EC0C043501"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "4085FBE4AC16CEF2"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "537B612239698536"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "754EE8C355FCEF1A"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "11582B33EA6E0DB2"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "7DCF9D1803BF3AB8"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "521CD58CC867438C"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "67F59F6B7A74979C"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "2F18E154C40E70A6"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+	]
+}

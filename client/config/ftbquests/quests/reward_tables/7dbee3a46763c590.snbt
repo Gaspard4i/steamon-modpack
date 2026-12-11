@@ -1,0 +1,198 @@
+{
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "7DBEE3A46763C590"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{
+			count: 3
+			id: "49BAE11523EE52DB"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:backpack"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0DDD01311836865C"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:copper_backpack"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "18BA8B268D003748"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "5C49243101624213"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:gold_backpack"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "4F3933D2FFBD3771"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:diamond_backpack"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "1E584FDCA32FC40E"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+		}
+		{
+			count: 3
+			id: "483F4A7FFD4C6C42"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "0A6604518EDCA4B4"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_pickup_upgrade"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "50BE542B7F485616"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "3B53119DBA180595"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "20BFBD0A39506560"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "5B425965F8F89955"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "24CD4D38063A232F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "6359E4D52EAB2F3F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "532401FD316CCD36"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 8
+			id: "2582BB4399147F0D"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 6
+			id: "2B71FEC4B5DD4BEB"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 4
+			id: "0608C9A439296577"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "15CF69BA856FC4B9"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "1D8576CCFE14B189"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "1651E947D1FC47F6"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+	]
+}

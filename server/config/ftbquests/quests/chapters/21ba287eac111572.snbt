@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "21ba287eac111572"
+	group: "7CD66CCB1EF2743B"
+	icon: {
+		id: "herbalbrews:tea_kettle"
+	}
+	id: "21BA287EAC111572"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "herbalbrews:tea_kettle"
+			}
+			id: "6878BE7379AFB087"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2D6A46660FC30239"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6878BE7379AFB087"]
+			icon: {
+				id: "herbalbrews:tea_blossom"
+			}
+			id: "7AC45A3FB215CA5E"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "644AE4C597F5882B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "468DA522F2F3BF21"
+			rewards: [{
+				id: "586D9BA12972D0E7"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41189B8C5B955200"
+				item: { count: 1, id: "herbalbrews:tea_blossom" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.1d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "36117A96734C3BB0"
+			rewards: [{
+				id: "2C50755AD1368F78"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1458B50D57DED164"
+				item: { count: 1, id: "herbalbrews:green_tea_leaf" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "5D131E1EE2ABDC17"
+			rewards: [{
+				id: "565E8EE72367BE9B"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "316192593836CB79"
+				item: { count: 1, id: "herbalbrews:dried_green_tea" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -6.1d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "052E94432DF037F8"
+			rewards: [{
+				id: "2E0CA5656887448C"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "002087A5B9E2085B"
+					item: { count: 1, id: "herbalbrews:rooibos_leaf" }
+					type: "item"
+				}
+				{
+					id: "2FA499C4B16AE372"
+					item: { count: 1, id: "herbalbrews:wild_rooibos_plant" }
+					type: "item"
+				}
+			]
+			x: 2.2d
+			y: -4.4d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "79FD8A3F6B3352B0"
+			rewards: [{
+				id: "62D67F14D9A06B46"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "05B0A6BAFF99FCF4"
+					item: { count: 1, id: "herbalbrews:yerba_mate_leaf" }
+					type: "item"
+				}
+				{
+					id: "122BC397FBDA5851"
+					item: { count: 1, id: "herbalbrews:wild_yerba_mate_plant" }
+					type: "item"
+				}
+			]
+			x: 0.9d
+			y: -3.3d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "05148935E4FC0010"
+			rewards: [{
+				id: "2BF57567B7C2FCA7"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "3FB4BEA78635E60A"
+					item: { count: 1, id: "herbalbrews:coffee_beans" }
+					type: "item"
+				}
+				{
+					id: "11B2F8017319F17F"
+					item: { count: 1, id: "herbalbrews:wild_coffee_plant" }
+					type: "item"
+				}
+			]
+			x: -0.9d
+			y: -3.3d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "64B0192BD40206F0"
+			rewards: [{
+				id: "3EE3439AD8CEA306"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B8584616B142ADB"
+				item: { count: 1, id: "herbalbrews:hibiscus" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: -4.4d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "61378D249784B25A"
+			rewards: [{
+				id: "0EE20F19201DA621"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7950CA9F1D93DB48"
+				item: { count: 1, id: "herbalbrews:lavender" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -6.1d
+		}
+		{
+			dependencies: ["7AC45A3FB215CA5E"]
+			id: "2B938BBE253E3231"
+			rewards: [{
+				id: "37B6B9B7A6EBB208"
+				table_id: 8491024761812723431L
+				type: "random"
+			}]
+			tasks: [{
+				id: "576161033CD90F62"
+				item: { count: 1, id: "herbalbrews:tea_leaf_crate" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6878BE7379AFB087"]
+			icon: {
+				id: "herbalbrews:tea_kettle"
+			}
+			id: "4835CA5A308A348B"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "4BB83699760FE5AF"
+				type: "checkmark"
+			}]
+			x: 5.4d
+			y: -1.7d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "4F9F04126828CF90"
+			rewards: [{
+				id: "5556B8876ADD29CE"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E8CEBFB669E111E"
+				item: { count: 1, id: "herbalbrews:stove" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: -4.1d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "218B1C862566A498"
+			rewards: [{
+				id: "7BFF88F632FBBBCB"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B0409BD3233FD7E"
+				item: { count: 1, id: "herbalbrews:tea_kettle" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: -2.9d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "4A9DD01D14E12058"
+			rewards: [{
+				id: "374917E54C04A120"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "474A3680C64D409F"
+				item: { count: 1, id: "herbalbrews:copper_tea_kettle" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "5BD9BBD93D4CEE52"
+			rewards: [{
+				id: "63DF6B50D816931D"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A9CAD2991B4C73B"
+				item: { count: 1, id: "herbalbrews:cauldron" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 0.7d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "3AC846CAA9CB612E"
+			rewards: [{
+				id: "0F540BE737080124"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74A60423ADB51958"
+				item: { count: 1, id: "herbalbrews:jug" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4835CA5A308A348B"]
+			id: "26228ADDF7902F43"
+			rewards: [{
+				id: "76674FF57D03B583"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3156C6BCE91DEC84"
+				item: { count: 1, id: "herbalbrews:flask" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: -2.9d
+		}
+		{
+			dependencies: ["6878BE7379AFB087"]
+			icon: {
+				id: "herbalbrews:green_tea"
+			}
+			id: "44A20683F859BB5B"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "7E11E23196DDE27C"
+				type: "checkmark"
+			}]
+			x: 3.3d
+			y: 4.6d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "5130760B7645A157"
+			rewards: [{
+				id: "119B03528F17BFE9"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B605320992588EE"
+				item: { count: 1, id: "herbalbrews:green_tea" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: 2.2d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "580CADB41ECFF5CD"
+			rewards: [{
+				id: "5852A2CA70878F0F"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3007794CD4FE7B0B"
+				item: { count: 1, id: "herbalbrews:black_tea" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.9d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "45324F06ECDD4B27"
+			rewards: [{
+				id: "15E5761EDAD3FB5E"
+				table_id: 7431134691288851968L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BEF70B7AEA9C72B"
+				item: { count: 1, id: "herbalbrews:oolong_tea" }
+				type: "item"
+			}]
+			x: 5.7d
+			y: 4.6d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "3E4512DC7D8DC838"
+			rewards: [{
+				id: "30EF4288E14555F2"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "165DD053C88BCF20"
+				item: { count: 1, id: "herbalbrews:hibiscus_tea" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.2d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "14FEC8039DB8BB14"
+			rewards: [{
+				id: "0BD36C19BBE818AC"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4CA8439189447916"
+				item: { count: 1, id: "herbalbrews:lavender_tea" }
+				type: "item"
+			}]
+			x: 3.3d
+			y: 7.0d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "4A04258146B308CA"
+			rewards: [{
+				id: "5090A10FF7D625CC"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E611469BC1DD46B"
+				item: { count: 1, id: "herbalbrews:rooibos_tea" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 6.2d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "74B5EDA8EDF701CF"
+			rewards: [{
+				id: "4ADDE3D545E4E962"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4380A023DB9C87E8"
+				item: { count: 1, id: "herbalbrews:yerba_mate_tea" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: 4.6d
+		}
+		{
+			dependencies: ["44A20683F859BB5B"]
+			id: "7E8CF9B7CE51C889"
+			rewards: [{
+				id: "4CA6037ED68A1F92"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "65966AEA933463A6"
+				item: { count: 1, id: "herbalbrews:herbal_infusion" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 2.9d
+		}
+		{
+			dependencies: ["6878BE7379AFB087"]
+			icon: {
+				id: "herbalbrews:coffee"
+			}
+			id: "03073D0EED1A2965"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "5FCB90485737805F"
+				type: "checkmark"
+			}]
+			x: -3.3d
+			y: 4.6d
+		}
+		{
+			dependencies: ["03073D0EED1A2965"]
+			id: "3DE7E1F61765373B"
+			rewards: [{
+				id: "430BA346C972A071"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D2211D81FB4B23A"
+				item: { count: 1, id: "herbalbrews:coffee" }
+				type: "item"
+			}]
+			x: -3.3d
+			y: 2.2d
+		}
+		{
+			dependencies: ["03073D0EED1A2965"]
+			id: "15294C584642BC30"
+			rewards: [{
+				id: "68D351470938F6F4"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D720AB9AFBD7D8F"
+				item: { count: 1, id: "herbalbrews:milk_coffee" }
+				type: "item"
+			}]
+			x: -3.3d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6878BE7379AFB087"]
+			icon: {
+				id: "herbalbrews:top_hat"
+			}
+			id: "6314D50EDADB010E"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "151BB5B0A909D902"
+				type: "checkmark"
+			}]
+			x: -5.4d
+			y: -1.7d
+		}
+		{
+			dependencies: ["6314D50EDADB010E"]
+			id: "29A2CD578BB6E6C6"
+			rewards: [{
+				id: "74680E67055D54ED"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DE0885F837A1EF9"
+				item: { count: 1, id: "herbalbrews:top_hat" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: -4.1d
+		}
+		{
+			dependencies: ["6314D50EDADB010E"]
+			id: "1DC946D2E378427F"
+			rewards: [{
+				id: "34D2DB5290B0C761"
+				table_id: 150230025031059974L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D379612A896D272"
+				item: { count: 1, id: "herbalbrews:witch_hat" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 0.7d
+		}
+	]
+}

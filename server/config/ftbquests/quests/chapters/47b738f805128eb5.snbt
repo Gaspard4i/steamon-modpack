@@ -1,0 +1,286 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "47b738f805128eb5"
+	group: "0829397D52D1F764"
+	icon: {
+		id: "create:copper_casing"
+	}
+	id: "47B738F805128EB5"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:copper_casing"
+			}
+			id: "2C88AD014F7C1471"
+			rewards: [{
+				id: "4B17E36928A713AA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "137AA0AA46224EB5"
+				type: "checkmark"
+			}]
+			x: -1.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C88AD014F7C1471"]
+			hide_dependent_lines: true
+			id: "7D2EE37838487798"
+			rewards: [{
+				id: "1D2C5A28B8635710"
+				table_id: 1169238036922970497L
+				type: "random"
+			}]
+			tasks: [{
+				id: "300EDB77D3C75FDF"
+				item: { count: 1, id: "create:copper_casing" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D2EE37838487798"]
+			icon: {
+				id: "create:fluid_pipe"
+			}
+			id: "04518C0692C8220A"
+			rewards: [{
+				id: "24956792DB7BABED"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1FDDFA18083DD270"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "494C55FD1E474467"
+			rewards: [{
+				id: "7F59879ECBEA30FB"
+				table_id: 1169238036922970497L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "4324CC1DFFBF46E1"
+				item: { count: 1, id: "create:fluid_pipe" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "2D82ED192CAECA39"
+			rewards: [{
+				id: "10129E928443F832"
+				table_id: 1169238036922970497L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "7E7E50A56C07F4E7"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "343D52EF20E71A93"
+			rewards: [{
+				id: "6738F424092EC45E"
+				table_id: 720068084341342596L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "52B6147147243427"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "0247782A8DBFC728"
+			rewards: [{
+				id: "59445819785AC9F3"
+				table_id: 720068084341342596L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "3DD51EB81B062510"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "2F9A865D3D7F7682"
+			rewards: [{
+				id: "497F405ECFDD55B0"
+				table_id: 720068084341342596L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "125050461BD6ACE1"
+				item: { count: 1, id: "create:item_drain" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["04518C0692C8220A"]
+			id: "7F990287FCBEA289"
+			tasks: [{
+				id: "59118A8A12636198"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7D2EE37838487798"]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "2115A67AD579DC01"
+			rewards: [{
+				id: "70F70CBBCA14A644"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0D84C9A098BD7672"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2115A67AD579DC01"]
+			id: "52580DDCB1BE1923"
+			rewards: [{
+				id: "25F24497323C1C8A"
+				table_id: 3343389593568081809L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "6133DC7B6F7108BA"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2115A67AD579DC01"]
+			id: "6CBE83DDA21A01B3"
+			tasks: [{
+				id: "36428071FBF43187"
+				item: { count: 1, id: "create:copper_backtank" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7D2EE37838487798"]
+			icon: {
+				id: "create:rose_quartz"
+			}
+			id: "46B0735B006C7952"
+			rewards: [{
+				id: "32FA0BB59C4EAACF"
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4E600926DD69DDED"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["46B0735B006C7952"]
+			id: "6B7ABD1DD3CD750B"
+			rewards: [{
+				id: "3B0168E0B449CD59"
+				table_id: 3343389593568081809L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "136CF508270B59A7"
+				item: { count: 1, id: "create:rose_quartz" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["46B0735B006C7952"]
+			id: "22F418014C2E7C24"
+			rewards: [{
+				id: "415316222FA2B36E"
+				table_id: 3343389593568081809L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "74199ADD3FFC5C26"
+				item: { count: 1, id: "create:polished_rose_quartz" }
+				type: "item"
+			}]
+			x: 7.7d
+			y: 8.2d
+		}
+		{
+			dependencies: ["46B0735B006C7952"]
+			id: "2774579B8E98EE2D"
+			rewards: [{
+				id: "1A567657320352F7"
+				table_id: 3343389593568081809L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "0DFABF6FBB65B085"
+				item: { count: 1, id: "create:empty_blaze_burner" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 8.2d
+		}
+	]
+}
