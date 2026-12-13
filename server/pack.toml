@@ -1,4 +1,4 @@
-name = "Steamon Server"
+name = "Steamon Plus: Create Aeronautics Server"
 author = "Gaspard4i"
 version = "2.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1e2fa5fa6b2fc4922f31d8cd3f0e8182207b830f95530d49bd9b9f6355b9190d"
+hash = "376dd0c53795e52e3db96993c105d4d8a089546f3d8b3eab0326e4da2ab4960f"
 
 [versions]
 minecraft = "1.21.1"

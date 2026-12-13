@@ -1,12 +1,12 @@
-name = "Steamon Client"
+name = "Steamon Plus: Create Aeronautics Client"
 author = "Gaspard4i"
-version = "2.0.60-beta"
+version = "2.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "93ddea88c9565f836fa548252605de178fe15d713a5d7501f102afe007df5528"
+hash = "442888e8cf7ebcf752418d3711c302b286aef33919707fac3cf8ebee51d11ed9"
 
 [versions]
 minecraft = "1.21.1"
