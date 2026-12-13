@@ -148,6 +148,11 @@ jobs:
           # 1579830) whose file id 8273779 is invalid, poisoning the manifest.
           # Keep it out of detect; it ships as an allowlisted override jar.
           rm -f mods/cc-tweaked-*.jar || true
+          # No Chat Reports fingerprints to CF project 634062, file 5885735,
+          # which CurseForge itself rejects as invalid ("Invalid manifest.json
+          # file: References invalid fileIDs"). Keep it out of detect; ships
+          # as an allowlisted override jar instead.
+          rm -f mods/NoChatReports-*.jar || true
 
           # Pass 2: fingerprint detect. Matches jars to CF project/file IDs by
           # hash (no API key required). Resolves most mods that have CF pages.
