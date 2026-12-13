@@ -125,6 +125,11 @@ jobs:
           # FTBChecker only exists to nag Modrinth users to install FTB
           # Teams; the CF build ships it directly, so drop it here.
           packwiz remove ftbchecker || true
+          # No Chat Reports' jar was pulled entirely from CurseForge (file no
+          # longer exists there at all), so embedding it as an override is
+          # rejected outright ("following file versions have been removed
+          # from CurseForge"). Drop it from the CF build; Modrinth keeps it.
+          packwiz remove no-chat-reports || true
           packwiz refresh
 
           # Pass 1: initial export so packwiz can fingerprint local jars.
@@ -148,11 +153,6 @@ jobs:
           # 1579830) whose file id 8273779 is invalid, poisoning the manifest.
           # Keep it out of detect; it ships as an allowlisted override jar.
           rm -f mods/cc-tweaked-*.jar || true
-          # No Chat Reports fingerprints to CF project 634062, file 5885735,
-          # which CurseForge itself rejects as invalid ("Invalid manifest.json
-          # file: References invalid fileIDs"). Keep it out of detect; ships
-          # as an allowlisted override jar instead.
-          rm -f mods/NoChatReports-*.jar || true
 
           # Pass 2: fingerprint detect. Matches jars to CF project/file IDs by
           # hash (no API key required). Resolves most mods that have CF pages.
@@ -602,6 +602,8 @@ jobs:
         run: |
           set -euo pipefail
           MRPACK_FILE="$(basename "$MRPACK_PATH")"
+          MR_PROJECT_ID="${{ vars.MODRINTH_PROJECT_ID }}"
+          MR_PROJECT_ID="${MR_PROJECT_ID:-CR2XFGJ4}"
           NAME="Steamon ${VERSION} (${CHANNEL})"
           # Modrinth shows only the client pack: keep version_number clean (no
           # -client/-server suffix), per the Modrinth moderator's request.
@@ -624,13 +626,14 @@ jobs:
           # on a 4 KB JSON). Use @/tmp/data.json instead.
           NAME="$NAME" VERSION_NUMBER="$VERSION_NUMBER" \
               VERSION_TYPE="$CHANNEL" FEATURED="$FEATURED" \
-              MRPACK_FILE="$MRPACK_FILE" python3 - <<'PYEOF' > /tmp/mr_data.json
+              MRPACK_FILE="$MRPACK_FILE" MODRINTH_PROJECT_ID="$MR_PROJECT_ID" \
+              python3 - <<'PYEOF' > /tmp/mr_data.json
           import json, os
           print(json.dumps({
               'name': os.environ['NAME'],
               'version_number': os.environ['VERSION_NUMBER'],
               'changelog': os.environ.get('CHANGELOG_BODY', ''),
-              'project_id': 'CR2XFGJ4',
+              'project_id': os.environ.get('MODRINTH_PROJECT_ID', 'CR2XFGJ4'),
               'dependencies': [],
               'game_versions': ['1.21.1'],
               'version_type': os.environ['VERSION_TYPE'],
@@ -650,7 +653,7 @@ jobs:
           EXISTING_ID=$(curl -s \
               -H "Authorization: $MODRINTH_TOKEN" \
               -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
-              "https://api.modrinth.com/v2/project/CR2XFGJ4/version" \
+              "https://api.modrinth.com/v2/project/${MR_PROJECT_ID}/version" \
               | VERSION_NUMBER="$VERSION_NUMBER" python3 -c "
           import json, sys, os
           vn = os.environ['VERSION_NUMBER']
