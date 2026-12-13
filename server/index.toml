@@ -118,7 +118,7 @@ hash = "e779dbff763ce8d07ef7d5e897e990335b199b3ff31e24859d429d7069196b9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/10800a17147cadde.snbt"
-hash = "496d5279e776df9aa066f3779c09f6eb4fd74fe2d2dbf91c37ec5e51ec66cd99"
+hash = "f7aafb51d975b399ebe080961e1e031b44a0bc645a3451779704e50d7898ee24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/10979aa3ff946d27.snbt"
@@ -150,7 +150,7 @@ hash = "7ade9d74a4671d70bd8ba7a955f07e2a6cac5fd86eba805154979035efd3fbf9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1b31ca481c4aef52.snbt"
-hash = "0b1251bae2434844b2a78d50a158be891532dcb7f7d6503df4355b0544107633"
+hash = "5bd0d003995c00fe43d3b4dbf39af435e07f70c1fa79f87b7036c5df8daf7690"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1bc1f3ec45c70a58.snbt"
@@ -254,7 +254,7 @@ hash = "140d69d10e13a3e92ed9176175f62319d225c06347c0fb3636fe3f1aa3055436"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/736500da8517612f.snbt"
-hash = "7955b090928920f493c7ffd11b103b7ebd7c393a88e0cb326e906bc63c0c0bc0"
+hash = "d79fe89ebb8bd41be37d80fee9724ea83683107828e9e0f4103bc16b134c164a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/79003c15f46aee9c.snbt"
@@ -270,7 +270,7 @@ hash = "ceaaf72fae2fe713b1eaa0640f89765fd1d22ba13d16813fbc2fbaa27f50ddd1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/7eb560123b25b6eb.snbt"
-hash = "a1cb904e23de666ab07e6a1157eeff80168107f01cb8842e60432b5ec1556c34"
+hash = "a63c3d2fb339e3d6896b9737505fca01916200eaaccf5cde4b7a15d7e1e451d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/7f4097b46650d17a.snbt"
@@ -1278,6 +1278,11 @@ hash = "31411fced67d5b743f6cd1ce2be55e4bce428de8df2fe38c6a39097099da5e4f"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
 file = "mods/create-applied-kinetics.pw.toml"
 hash = "b3b2c990023501cc95e4061ef73e541bcd6e54db6e392a8694147b6da75eee71"
 metafile = true
@@ -1290,11 +1295,6 @@ metafile = true
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
 hash = "d5aad6415413aa777ed89ae55912f33c86757321c7c16c8392ce2e1429b920d5"
-metafile = true
-
-[[files]]
-file = "mods/create-cobblestone.pw.toml"
-hash = "354e9ed4f81cfb505909d3f8336dd4e593e01fb2d21bf1cc3a3d5bb6f45e879f"
 metafile = true
 
 [[files]]
@@ -1909,12 +1909,12 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "8a47834ca40e9a3cb6f07a7b66fafe7d98679c55d70640dc117321f85a52f519"
+hash = "2dd2585fc44f0622cd01983f63a0d470ce7cfadc3f30eb769d2e32f4ed7625fe"
 metafile = true
 
 [[files]]
 file = "mods/steamon-origin.pw.toml"
-hash = "1cea8c0d2ab075bdaf347c89942ac8d30303f766f3d2991ea26a895f043ded77"
+hash = "cbd7b875fa6a034a59a3bbfc9d4c1d43c6c7ab069b5247ce11569f7d2494c294"
 metafile = true
 
 [[files]]
@@ -1930,6 +1930,11 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "33eab1ec1f2b6a02756c74817832b56960b689f112690ecf37f8ce7f8077589f"
+metafile = true
+
+[[files]]
+file = "mods/technonw.pw.toml"
+hash = "96eeb71c1e342e3badc49577a9f72cc686e99da5b8142f2fabd7dba36edc7e3c"
 metafile = true
 
 [[files]]
