@@ -30,7 +30,12 @@
 					}
 					type: "item"
 				}
-			]
+			
+				{
+					id: "0A99CF144799B26D"
+					table_id: 5D8F6100BD193457L
+					type: "random"
+				}]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
@@ -52,7 +57,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "9D5583A618A6D368"
+					table_id: 5D8F6100BD193457L
+					type: "random"
+				}]
 			tasks: [{
 				id: "5B8B5025E6715416"
 				structure: "minecraft:fortress"
@@ -121,7 +131,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "65DE3EBAD4B2AA57"
+					table_id: 5D8F6100BD193457L
+					type: "random"
+				}]
 			tasks: [{
 				id: "6E3E2AA1D4E72EEE"
 				structure: "minecraft:bastion_remnant"

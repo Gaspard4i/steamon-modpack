@@ -119,7 +119,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "ED1BC78B8D03262C"
+					table_id: 6FA4BC09E92172BDL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:agriculture/harvest_apricorn"
 				criterion: ""
@@ -140,7 +145,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "799144C58EB7DDF7"
+					table_id: 6FA4BC09E92172BDL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:geological/obtain_tumblestone"
 				criterion: ""
@@ -1225,7 +1235,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "DF5E2B3A58A079CB"
+					table_id: 6FA4BC09E92172BDL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/craft_basic_balls"
 				criterion: ""
@@ -1246,7 +1261,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "80B440FAA1EADEA7"
+					table_id: 6FA4BC09E92172BDL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/craft_apricorn_balls"
 				criterion: ""
@@ -1267,7 +1287,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "CA15C76E8C04871F"
+					table_id: 6FA4BC09E92172BDL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/craft_ancient_balls"
 				criterion: ""

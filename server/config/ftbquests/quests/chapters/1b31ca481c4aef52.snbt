@@ -2051,7 +2051,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "B4DC6214FE46B08D"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/first_catch"
 				criterion: ""
@@ -2072,7 +2077,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "6194E6A3046C78A2"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "steamoncore:story/catch_any_5"
 				criterion: ""
@@ -2093,7 +2103,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "DB7E086284635EBC"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "steamoncore:story/catch_any_15"
 				criterion: ""
@@ -2114,7 +2129,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "B103E3F9447DAD96"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/full_party"
 				criterion: ""
@@ -2135,7 +2155,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "BFBD8EDE27FC32A9"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/first_shiny_catch"
 				criterion: ""
@@ -2156,7 +2181,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "3BC5490A45F1DEE7"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/first_alpha_catch"
 				criterion: ""
@@ -2177,7 +2207,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "721294FFDA950FF3"
+					table_id: 39C0F3992D7B19ECL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/catch_alpha_wailord"
 				criterion: ""
@@ -2198,7 +2233,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "0C9ECF9EAA22F9BB"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/use_pasture"
 				criterion: ""
@@ -2219,7 +2259,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "C0E03232F6AA2517"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/trade_pokemon"
 				criterion: ""
@@ -2240,7 +2285,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "2EFD2390A9361FFE"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/ride_pokemon"
 				criterion: ""
@@ -2261,7 +2311,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "CB052C0F6F6AC9D0"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/use_poke_bait"
 				criterion: ""
@@ -2282,7 +2337,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "44CD5FF9DC6F9779"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/first_evolution"
 				criterion: ""
@@ -2303,7 +2363,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "82854A75C4C3F4FD"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:geological/obtain_fossil"
 				criterion: ""
@@ -2324,7 +2389,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "AB9A851B856FF2DD"
+					table_id: 059FB1E022C17538L
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:geological/resurrect_pokemon"
 				criterion: ""
@@ -2345,7 +2415,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "571120C66CC97A05"
+					table_id: 39C0F3992D7B19ECL
+					type: "random"
+				}]
 			tasks: [{
 				advancement: "cobblemon:catching/craft_all_balls"
 				criterion: ""

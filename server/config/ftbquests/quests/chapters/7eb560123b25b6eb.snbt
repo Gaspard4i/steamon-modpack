@@ -31,7 +31,12 @@
 					}
 					type: "item"
 				}
-			]
+			
+				{
+					id: "2358A50328A5BBBB"
+					table_id: 6BFBB365AF565ACCL
+					type: "random"
+				}]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
@@ -53,7 +58,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "50ABF49C8783B40F"
+					table_id: 6BFBB365AF565ACCL
+					type: "random"
+				}]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -76,7 +86,12 @@
 					id: "numismatics:spur"
 				}
 				type: "item"
-			}]
+			}
+				{
+					id: "08DFF64829BED62F"
+					table_id: 6BFBB365AF565ACCL
+					type: "random"
+				}]
 			tasks: [{
 				id: "4AA99F147C43E441"
 				structure: "minecraft:end_city"
