@@ -886,7 +886,7 @@ hash = "ebdc35e452fb34d4fa30c2a2a48ab044abd29411bc1228db75c3c5d5b0af507e"
 
 [[files]]
 file = "config/mindfuldarkness-client.toml"
-hash = "c7e2d6c81a4dddada46463a5f2f94fb94f6fff847d5d56bde0d472b8a453f6ec"
+hash = "083c52bac647670f37927eaaec9586c003b795279f02721949c3c6a2e521d816"
 
 [[files]]
 file = "config/mythsandlegends/config.toml"
@@ -1338,11 +1338,6 @@ metafile = true
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
 hash = "d5aad6415413aa777ed89ae55912f33c86757321c7c16c8392ce2e1429b920d5"
-metafile = true
-
-[[files]]
-file = "mods/create-cobblestone.pw.toml"
-hash = "354e9ed4f81cfb505909d3f8336dd4e593e01fb2d21bf1cc3a3d5bb6f45e879f"
 metafile = true
 
 [[files]]
@@ -1982,12 +1977,12 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "8a47834ca40e9a3cb6f07a7b66fafe7d98679c55d70640dc117321f85a52f519"
+hash = "2994ea0bfd9d38f6a9952ae0347aa8bd735619b711f10d092d7eb9d889e0f72f"
 metafile = true
 
 [[files]]
 file = "mods/steamon-origin.pw.toml"
-hash = "1cea8c0d2ab075bdaf347c89942ac8d30303f766f3d2991ea26a895f043ded77"
+hash = "cbd7b875fa6a034a59a3bbfc9d4c1d43c6c7ab069b5247ce11569f7d2494c294"
 metafile = true
 
 [[files]]
@@ -2008,6 +2003,11 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
 hash = "33eab1ec1f2b6a02756c74817832b56960b689f112690ecf37f8ce7f8077589f"
+metafile = true
+
+[[files]]
+file = "mods/technonw.pw.toml"
+hash = "96eeb71c1e342e3badc49577a9f72cc686e99da5b8142f2fabd7dba36edc7e3c"
 metafile = true
 
 [[files]]
