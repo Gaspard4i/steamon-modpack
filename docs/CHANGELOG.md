@@ -30,6 +30,58 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   Cobblemon Utility Items (No recipes), same kind of IV/EV/level/shiny
   tools without a pack-provided recipe set.
 
+## [2.0.0] - 2026-12-13 (release)
+
+First stable release.
+
+### Added
+
+- CC: Tweaked, with turtle crafting disabled (computers, monitors,
+  modems, speakers and printers remain available).
+- New resource packs enabled by default and removable: Waystones
+  texture, grass flowers, RCT Trainers+, LowOnFire, Low Shield,
+  Dinar's Crafts & Additions, Create Sophisticated Storage/Backpacks,
+  Comforts Modernized, CCC (ComputerCraft x Create, self-ported to
+  1.21.1), Cobblemon 3D Pokenavs, E19 Cobblemon Minimap Icons, Aether:
+  Regenerated.
+  Technophobia's Create Numismatified Waystones Compat.
+- Simple Discord Link (server-only), for Discord/Minecraft chat
+  bridging.
+- Paxi, to load bundled datapacks (Steamon Trainers) automatically.
+- Shop chapter quests are now infinitely repeatable; new trade quests
+  let players sell rare items for Numismatics currency at
+  intentionally generous rates to kickstart the economy.
+- Quests rewarding Numismatics currency across Dimensions, Cobblemon,
+  Create, Create Addons, Storage and Tech, Food and Drink and
+  Treasure and Loot now also grant a random reward from that
+  chapter's pool.
+
+### Changed
+
+- Steamon Core, Steamon Origin and Steamon Trainers bumped to their
+  latest versions: natural structure/biome integration restored
+  (structures adapt to terrain and surrounding biome instead of the
+  other way around), resource packs/options/keybinds are now
+  initialized on first launch directly by Steamon Core (no longer via
+  Default Options or Global Packs, both removed), recipe book tabs
+  recolored green, Mindful Darkness enabled by default and wired into
+  more GUIs.
+- Create: Ender Transmission, Waystones' Warp Stone and every jetpack
+  (Create Stuff & Additions) recipe reworked around rarer ingredients;
+  its chunk loader can no longer be crafted.
+- RCT Trainer Association NPC spawning disabled (Steamon Trainer's own
+  NPCs are unaffected).
+- ParCool's skill tree disabled and its stamina bar kept always
+  visible.
+
+### Removed
+
+- Applied Create, Simple Hats and Create Cobblestone.
+- Everlasting Beef (Artifacts) and Eternal Steak made fully
+  unobtainable.
+- Default Options and Global Packs (superseded by Steamon Core's own
+  first-launch handling).
+
 ## [2.0.42] - 2026-11-13 (beta)
 
 ### Removed
