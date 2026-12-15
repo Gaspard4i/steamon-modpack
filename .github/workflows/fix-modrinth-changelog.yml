@@ -1,0 +1,58 @@
+name: Modrinth - Fix published changelog
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_number:
+        description: "Modrinth version_number to fix (e.g. 2.0.1)"
+        required: true
+
+jobs:
+  fix-changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Patch version changelog on Modrinth
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          VERSION_NUMBER: ${{ inputs.version_number }}
+        run: |
+          set -euo pipefail
+
+          VERSION_ID=$(curl -s \
+            -H "Authorization: $MODRINTH_TOKEN" \
+            "https://api.modrinth.com/v2/project/CR2XFGJ4/version" \
+            | VERSION_NUMBER="$VERSION_NUMBER" python3 -c "
+          import json, sys, os
+          vn = os.environ['VERSION_NUMBER']
+          for v in json.load(sys.stdin):
+              if v.get('version_number') == vn:
+                  print(v['id']); break
+          ")
+          if [ -z "$VERSION_ID" ]; then
+            echo "No Modrinth version found with version_number=$VERSION_NUMBER"; exit 1
+          fi
+          echo "Fixing version id: $VERSION_ID"
+
+          BODY_JSON=$(python3 -c "
+          import os, re, json, pathlib
+          version = os.environ['VERSION_NUMBER']
+          src = pathlib.Path('docs/CHANGELOG.md').read_text(encoding='utf-8')
+          pat = re.compile(rf'^## \[{re.escape(version)}\][^\n]*\n(.*?)(?=^## \[|\Z)', re.S | re.M)
+          m = pat.search(src)
+          if not m:
+              raise SystemExit(f\"No '## [{version}]' section found\")
+          body = m.group(1).strip()
+          print(json.dumps({'changelog': body}))
+          ")
+
+          HTTP_CODE=$(curl -s -o /tmp/resp.json -w "%{http_code}" -X PATCH "https://api.modrinth.com/v2/version/${VERSION_ID}" \
+            -H "Authorization: $MODRINTH_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "$BODY_JSON")
+          echo "HTTP status: $HTTP_CODE"
+          cat /tmp/resp.json
+          if [ "$HTTP_CODE" -ge 300 ]; then
+            exit 1
+          fi
