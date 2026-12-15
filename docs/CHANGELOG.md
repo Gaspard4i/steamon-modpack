@@ -6,6 +6,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-15 (release)
+
 ### Changed
 
 - Steamon Core bumped to 1.5.2 (release): `enable_badge_it_items`
@@ -672,7 +674,12 @@ PC handles it.
   Delight) and ships as an allowlisted override jar, so the CurseForge zip no
   longer references the bad file id. No change to the Modrinth build.
 
-## [2.0.1] - 2026-07-26 (alpha)
+## [2.0.1-alpha-2026-07-26] - 2026-07-26 (alpha)
+
+<!-- Renamed from "2.0.1" on 2026-12-15: that version number was later
+reused for the 2.0.1 (release) published in December, and the publish
+workflow matched this older alpha section by mistake when extracting
+the changelog body for the Discord/Modrinth announcement. -->
 
 ### Fix Modrinth boot crash: Cobblemon Quests Reloaded moved to manual install
 
