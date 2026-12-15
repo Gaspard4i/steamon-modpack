@@ -36,6 +36,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   Cobblemon Utility Items (No recipes), same kind of IV/EV/level/shiny
   tools without a pack-provided recipe set.
 
+### Fixed
+
+- CraterLib bumped to 1.21-3.1.3 (from 3.1.2). Simple Discord Link
+  3.4.5 requires CraterLib 3.1.3 or newer, so the Discord chat relay
+  was silently failing on every in-game chat message
+  (`NoSuchMethodError` on `CraterServerChatEvent.getSource()`).
+
 ## [2.0.0] - 2026-12-13 (release)
 
 First stable release.
