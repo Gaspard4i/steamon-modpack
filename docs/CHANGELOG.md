@@ -6,6 +6,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Changed
+
+- Steamon Core bumped to 1.5.2 (release): `enable_badge_it_items`
+  config option (false by default) re-enables the Design Table and
+  Badge Forge recipes; command blocks removed from the Might ship
+  structure; Cobblemon Smartphone recipes moved into the
+  `steamon_worldgen_fixes` datapack so they take priority over
+  Apricogs' own smartphone recipes (fixes the wrong recipe showing up
+  in JEI/crafting).
+
 ### Added
 
 - Badge It! (mod, credit badgeit author) + Badge It! Cobblemon Gym
