@@ -8,6 +8,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ### Added
 
+- 4 resource packs ported to pack_format 34 (MC 1.21.1), re-hosted in
+  patches/ since the upstream Modrinth versions kept an older
+  pack_format and showed as outdated in the pack list: Comforts
+  Modernized (credit pedro9006), Dinar's Crafts & Additions (credit
+  Din37r), Create Style Sophisticated Storages (credit LopyLuna) and
+  Aether: Regenerated (credit IcyCaeli).
 - Steamon : Origin, with its Neo Origins dependency.
 - FTBChecker back in the pack (Modrinth client side), pointing players
   to install FTB Library, FTB Quests and FTB Teams manually from

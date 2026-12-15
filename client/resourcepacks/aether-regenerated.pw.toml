@@ -1,13 +1,13 @@
+# Self-hosted port of Aether Regenerated to pack_format 34 (MC 1.21.1),
+# plus 6 glove textures renamed to textures/models/accessory/gloves/
+# to match Aether mod 1.5.10's current path.
+# Licence ARR (All Rights Reserved), original author IcyCaeli:
+# https://modrinth.com/user/IcyCaeli
 name = "Aether: Regenerated"
 filename = "Aether Regenerated v1.3.1.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/uudmIrRl/versions/recdanwG/Aether%20Regenerated%20v1.3.1.zip"
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/aether-regenerated/Aether%20Regenerated%20v1.3.1.zip"
 hash-format = "sha512"
-hash = "a9e82855fd7c75caaa3bbdb1267a350f0c2df062f325f015ef8db4c39c863b1f7c93497cb40d43b9382c1382568283b8e49e05f66513bb2e7b50d6bc26a7278c"
-
-[update]
-[update.modrinth]
-mod-id = "uudmIrRl"
-version = "recdanwG"
+hash = "6f33af17ee9cba99f1c4f74c756846ac7d36d53b5354a2873e1a7d0cefef72270d2d3a5ad35d088bd3731c2d35d8167b27e2fb77b5b172e6cbfa70a142078563"

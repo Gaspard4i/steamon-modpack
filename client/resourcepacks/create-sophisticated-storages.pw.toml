@@ -1,13 +1,13 @@
+# Self-hosted port of CreateSophStorage to pack_format 34 (MC 1.21.1).
+# Upstream Modrinth version targets an older pack_format and showed as
+# outdated (red) in the pack list.
+# Licence ARR (All Rights Reserved), original author LopyLuna:
+# https://modrinth.com/user/LopyLuna, Discord https://discord.gg/w5VCHxu6Uv
 name = "Create Style Sophisticated Storages"
 filename = "CreateSophStorage.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/9MkP9t9t/versions/gmkQsXXv/CreateSophStorage.zip"
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/create-sophisticated-storages/CreateSophStorage.zip"
 hash-format = "sha512"
-hash = "74b24c280893b93cab80de62159c68dbd93fdc4cbb5c7c34de5c9557fcc82d4ebf8d6b29dca161fd808459c36483a8eec35b7d0a401d161aa15ba2eecb46cc82"
-
-[update]
-[update.modrinth]
-mod-id = "9MkP9t9t"
-version = "gmkQsXXv"
+hash = "2c3837bcb76d940fe9b7693c9157f8d8af865a9ab30a9573b28a3e3242d7236f175deef3dbef5d01d73f628b3bc6bf173062cad1c338471c7fc670b72febd301"

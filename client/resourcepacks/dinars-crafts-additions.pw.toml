@@ -1,13 +1,11 @@
+# Self-hosted port of Dinar's Crafts & Additions to pack_format 34 (MC 1.21.1).
+# Upstream Modrinth version targets an older pack_format and showed as
+# outdated (red) in the pack list.
 name = "Dinar's Crafts & Additions"
 filename = "dinars-crafts-additions-v2.1.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/5WPQVT4g/versions/qKOd7XyO/dinars-crafts-additions-v2.1.zip"
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/dinars-crafts-additions/dinars-crafts-additions-v2.1.zip"
 hash-format = "sha512"
-hash = "115995141d6312a24398ca06419ba79013d453db2e764cf33a77d71181694f342c7fff4cd31f199cd15b110359b232d8e13358dbc5fd0158ce471b61168edc3b"
-
-[update]
-[update.modrinth]
-mod-id = "5WPQVT4g"
-version = "qKOd7XyO"
+hash = "798f8fc13a79635708503726de859bc5c736ec48f83a68a203ef6e3622a620cab6d1039624bb34a51c1b51745ee2739356ad074c3d5ebb4cf4f24e8368d27665"

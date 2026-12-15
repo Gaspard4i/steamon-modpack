@@ -1,13 +1,12 @@
+# Self-hosted port of Comforts Modernized to pack_format 34 (MC 1.21.1).
+# Upstream Modrinth version targets an older pack_format and showed as
+# outdated (red) in the pack list. Licence LGPL-3.0-only, credit to
+# pedro9006. No texture path changes needed for this pack.
 name = "Comforts Modernized"
 filename = "Comforts Modernized - V1.1.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/BJoffwm5/versions/uFrHNRj0/Comforts%20Modernized%20-%20V1.1.zip"
+url = "https://raw.githubusercontent.com/Gaspard4i/steamon-modpack/2.0/patches/comforts-modernized/Comforts%20Modernized%20-%20V1.1.zip"
 hash-format = "sha512"
-hash = "8c6fd801241a778356d5af6acf17de8c5b33bb20bfdb39c7439a3305793cf260c23a12dcc48cb6f72b1f57c68a0c5245efe5875f2f239fa5b5a97a972516ec04"
-
-[update]
-[update.modrinth]
-mod-id = "BJoffwm5"
-version = "uFrHNRj0"
+hash = "96637f63d0d7f11aa55f0f7f8ea9efde04ece626b99a3ee7ab2ce8b78f4095daa6fa1ae9cca8bba44e79f8c9655ab8df2580a6699fe6245c517446ff1b2d76be"
