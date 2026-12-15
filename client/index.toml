@@ -1391,6 +1391,11 @@ hash = "198dc94a41237e61ad862bb803a6b5892781209a0f9890881f3f98cd6fce2792"
 metafile = true
 
 [[files]]
+file = "mods/create-numismatics-waystones-compat-patch.pw.toml"
+hash = "0977d9103fedaa6b5a9f3c5b7ec7320f6cc36decc86fc4c0a35245cf6a750346"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "84cff9a09538552608e32a14b4f7f37d5ac0f4cface3953e68c3af5104217554"
 metafile = true

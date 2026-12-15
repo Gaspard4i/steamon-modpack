@@ -1,0 +1,13 @@
+name = "Create Numismatics - Waystones Compat Patch"
+filename = "waystonescardpatch-combined-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d9d7535b4e6e7971385ca87ac8553f6b90f9d32"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10010118
+project-id = 1839727

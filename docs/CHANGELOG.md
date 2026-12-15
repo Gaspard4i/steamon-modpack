@@ -8,6 +8,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ### Added
 
+- Create Numismatics - Waystones Compat Patch (therealtnt99), fixes
+  Waystones teleport cost not actually being deducted from the
+  Numismatics card balance (patches Technophobia's Create Numismatified
+  Waystones Compat). CurseForge-only, project 1839727.
 - 4 resource packs ported to pack_format 34 (MC 1.21.1), re-hosted in
   patches/ since the upstream Modrinth versions kept an older
   pack_format and showed as outdated in the pack list: Comforts
