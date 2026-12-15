@@ -1003,6 +1003,11 @@ hash = "fac6c9eb2960e9655cad07351e3a3f3798097d68355580c98c827cdb642c6fd5"
 metafile = true
 
 [[files]]
+file = "datapacks/badge-it-cobblemon-gym-badges.pw.toml"
+hash = "04fcdbe85acd7817fe2532c56280868f49e9f71d4b031d81527d437c39346faa"
+metafile = true
+
+[[files]]
 file = "datapacks/no-creeper-grief.pw.toml"
 hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
@@ -1080,6 +1085,11 @@ metafile = true
 [[files]]
 file = "mods/atm-x-mega-showdown.pw.toml"
 hash = "c834325680b88c9035546a2bc3a4e2cf976df2aa7e4d4341be293ffcca850d4a"
+metafile = true
+
+[[files]]
+file = "mods/badgeit.pw.toml"
+hash = "eb5f0ae4959273fdbdbc87969bb17d195aeabb22917193b5f1b0f974d4f1c963"
 metafile = true
 
 [[files]]

@@ -8,6 +8,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ### Added
 
+- Badge It! (mod, credit badgeit author) + Badge It! Cobblemon Gym
+  Badges (datapack, credit same project). Crafting for the Design Table
+  (`badgeit:badge_station`) and the Badge Forge
+  (`badgeit:manufacturing_station`) disabled by default, pending a
+  Steamon Core config option (`enable_badge_it_items`) to re-enable
+  them. Licences: mod CC-BY-NC-SA-4.0, datapack All Rights Reserved
+  (not yet cleared for public redistribution, same situation as Aether:
+  Regenerated).
 - Create Numismatics - Waystones Compat Patch (therealtnt99), fixes
   Waystones teleport cost not actually being deducted from the
   Numismatics card balance (patches Technophobia's Create Numismatified
