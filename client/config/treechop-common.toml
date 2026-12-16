@@ -1,0 +1,4 @@
+[treeDetection]
+	# What to do with leaves blocks when a tree is felled
+	# Allowed Values: IGNORE, BREAK, DECAY
+	breakOrDecayLeaves = "BREAK"

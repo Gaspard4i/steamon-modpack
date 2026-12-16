@@ -950,6 +950,10 @@ file = "config/towns_and_towers/structure_rarity_new.json5"
 hash = "fe4ca0974aca38b27c94e3f1dc092f1688b54f27d9eaa728d61c6ccae4ca1313"
 
 [[files]]
+file = "config/treechop-common.toml"
+hash = "331299432ab7baeba649ea0061ddbb30849eb3af023a9f893d0fc369b6af4e44"
+
+[[files]]
 file = "config/treeharvester.json5"
 hash = "acd6cd9cf43da93737a5b7a8945743b0c0a0c039c71377b003dc310969457db3"
 
@@ -1292,11 +1296,6 @@ metafile = true
 [[files]]
 file = "mods/cobweb.pw.toml"
 hash = "23f681379a3e647a59f0749d25f2ce0725d4afafeed41871c5c87f2658d13a72"
-metafile = true
-
-[[files]]
-file = "mods/collective.pw.toml"
-hash = "102eb2e76dba1707953037c4285f796500b374dc550cdedd64d5125c7db146f6"
 metafile = true
 
 [[files]]
@@ -2090,8 +2089,8 @@ hash = "27dadd4dde0fb4a173c20bec47353083030cce226af17b4f189a0edd252a6d7b"
 metafile = true
 
 [[files]]
-file = "mods/tree-harvester.pw.toml"
-hash = "35819a03d231634638cee3d3a8425fa67e075a94cf4d375375cfebda200087c9"
+file = "mods/treechop.pw.toml"
+hash = "da1c1cf28e8d5ffe377998d29d59eae29a2020f2de7a0aea7f7253acdc695cfd"
 metafile = true
 
 [[files]]

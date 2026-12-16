@@ -13,6 +13,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ### Changed
 
+- Replaced Tree Harvester (and its dependency Collective, no longer
+  needed) with [TreeChop](https://modrinth.com/mod/treechop): chopping
+  the base of a tree fells the whole thing in one go, same as before.
+  Configured `breakOrDecayLeaves = "BREAK"` (was defaulting to `DECAY`)
+  so the tree's leaves break and drop immediately instead of slowly
+  decaying after the trunk is felled.
+
+### Changed
+
 - Waystones teleport cost via Numismatics (Technophobia's compat, `technonw`
   config): creative-mode players now pay the normal cost
   (`creativeBypassesCost` set to `false`, was bypassing cost entirely);
