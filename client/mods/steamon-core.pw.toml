@@ -1,13 +1,13 @@
 name = "Steamon Core"
-filename = "steamoncore-1.5.4.jar"
+filename = "steamoncore-1.5.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Etv6R9lm/versions/YMqIwcxI/steamoncore-1.5.4.jar"
+url = "https://cdn.modrinth.com/data/Etv6R9lm/versions/RC69UQjz/steamoncore-1.5.5.jar"
 hash-format = "sha512"
-hash = "3c8aa1a1aba661f260139f476a313392a5091a86cad5fdf03cac8d58da438e85b032622dd5e9000316dbf7ea5ec7712b1925ed1a3f8b2b5e01b7339c60b5b9d7"
+hash = "23cc8365c0e705a3f912a80aa730540a7504bd1d89a500fac541e9475b4a09e0edd57921e2506c417502ff7d0e0295c54e19589cf04d7ca2e49d08dc8646ec2e"
 
 [update]
 [update.modrinth]
 mod-id = "Etv6R9lm"
-version = "YMqIwcxI"
+version = "RC69UQjz"
