@@ -35,6 +35,32 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 - Steamon Trainers datapack bumped to 2.0.9 (fixes the same checkerboard
   issue for the RCT trainer advancements) and its companion resource
   pack to 0.2.5.
+- Full FTB Quests book rework: compact landscape layouts (no more tall
+  vertical columns) on 12 chapters; titles added to all 1719 random
+  rewards (shown instead of "Random Reward") and to the reward tables
+  themselves; Molten Reach quest moved from the Nether chapter to The
+  End (it actually generates in End biomes); Steamon Wilds quest
+  rewards corrected to point at End/Aether reward tables instead of
+  Nether/Overworld ones; Shop chests got 120 new entries (jackpots and
+  balanced dud rolls across all 15 crates); new "Steamon Structures"
+  hub chapter with 11 advancement-based quests for the custom places
+  added by Steamon Core (Spark Laboratory, Relic Museum, Might Ship,
+  Marketplace, Nether/Aether/Otherside Rift, Alliance Site, Flare
+  Camp, Lanugo Territory); new "Create Ender Transmission" chapter;
+  Create Integrated Farming moved into Create Addons; Steamon Start
+  now sits above Team Quests; 29 new advancement quests for Cobblemon
+  catch/hatch/pokedex milestones; Lucky Color reward reworked to be
+  repeatable (tied to the shiny-catch counter instead of the one-shot
+  vanilla advancement), giving a Cog instead of Spurs; full reward
+  table audit across all 134 original tables plus 78 new ones added
+  (5 tiers per chapter: Scraps, Supplies, Haul, Cache, Treasure, with
+  tiers matched to how hard a quest actually is rather than its
+  position in the chapter); generic filler items (bread, gravel,
+  sticks...) cut from ~59% to ~30% of average table weight; all
+  equippable rewards (artifacts, armor, backpacks, elytra, rings...)
+  capped at 1 per roll and deduplicated across tables in the same
+  chapter; Eternal Steak and Everlasting Beef removed (disabled item);
+  17 unused reward tables removed.
 
 ## [2.0.1] - 2026-12-15 (release)
 
