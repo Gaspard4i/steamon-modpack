@@ -19,15 +19,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   Configured `breakOrDecayLeaves = "BREAK"` (was defaulting to `DECAY`)
   so the tree's leaves break and drop immediately instead of slowly
   decaying after the trunk is felled.
-
-### Changed
-
 - Waystones teleport cost via Numismatics (Technophobia's compat, `technonw`
   config): creative-mode players now pay the normal cost
   (`creativeBypassesCost` set to `false`, was bypassing cost entirely);
   raised the maximum teleport cost cap from 1024 to 4096 coins
   (`maxCost`), allowing longer-distance warps to scale further before
   hitting the ceiling.
+- Steamon Core bumped to 1.5.5: renamed the three rift structures
+  (Rift Site 1/2/3) to Nether Rift, Aether Rift and Otherside Rift;
+  fixed the purple/black checkerboard background on the "Places" and
+  "Steamon Story" advancement tabs (missing `parent`, now rooted under
+  `steamoncore:places/root` and `steamoncore:story/root`); drastically
+  reduced Dense Ores generation across the pack (count and rarity cut
+  on all 18 ore features), with ancient debris made even rarer on top.
+- Steamon Trainers datapack bumped to 2.0.9 (fixes the same checkerboard
+  issue for the RCT trainer advancements) and its companion resource
+  pack to 0.2.5.
 
 ## [2.0.1] - 2026-12-15 (release)
 
