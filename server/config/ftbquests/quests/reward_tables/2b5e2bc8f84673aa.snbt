@@ -4,7 +4,7 @@
 	}
 	id: "2B5E2BC8F84673AA"
 	loot_size: 1
-	order_index: 132
+	order_index: 115
 	rewards: [
 		{
 			count: 2
@@ -13,7 +13,7 @@
 				count: 1
 				id: "create_integrated_farming:chicken_roost"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 2
@@ -22,7 +22,7 @@
 				count: 1
 				id: "create_integrated_farming:roost"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 2
@@ -31,7 +31,7 @@
 				count: 1
 				id: "create_integrated_farming:fishing_net"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 2
@@ -40,7 +40,7 @@
 				count: 1
 				id: "create_integrated_farming:vacuum_harvester"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 5
@@ -49,7 +49,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 11.0f
 		}
 		{
 			count: 4
@@ -58,7 +58,7 @@
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 4.0f
+			weight: 2.0f
 		}
 		{
 			count: 12
@@ -67,7 +67,7 @@
 				count: 1
 				id: "minecraft:redstone"
 			}
-			weight: 10.0f
+			weight: 4.5f
 		}
 		{
 			count: 6
@@ -76,7 +76,7 @@
 				count: 1
 				id: "minecraft:golden_carrot"
 			}
-			weight: 10.0f
+			weight: 4.5f
 		}
 		{
 			count: 8
@@ -85,7 +85,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -94,7 +94,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -103,7 +103,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 8
@@ -112,7 +112,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 8
@@ -121,7 +121,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -130,7 +130,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 8
@@ -139,7 +139,7 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			count: 2
@@ -148,7 +148,7 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			count: 2
@@ -157,7 +157,70 @@
 				count: 1
 				id: "minecraft:flint"
 			}
-			weight: 9.0f
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "46D86E4ED11352DF"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 4
+			id: "5173533C685D2BE2"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 4
+			id: "721F3A66B46405ED"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 8
+			id: "6B65489045C4737B"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 8
+			id: "0F81F6212F9AA8C2"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "5CE50CB86732476F"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "4EA4DF4F3E8E972A"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 3.0f
 		}
 	]
 }

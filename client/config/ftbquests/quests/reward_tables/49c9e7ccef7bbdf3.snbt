@@ -4,7 +4,7 @@
 	}
 	id: "49C9E7CCEF7BBDF3"
 	loot_size: 1
-	order_index: 21
+	order_index: 10
 	rewards: [
 		{
 			id: "1A37716A153277E4"
@@ -133,6 +133,133 @@
 				id: "minecraft:spider_eye"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "63E30FC6E73E7764"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xs"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "72D04DA343AB9BF7"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "7FCC29C1BEB6C187"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "2AED8B7B92FF0619"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "2F7797830C70843F"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "513354A3B65D1AE6"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "1AC1EEF6A1E49A81"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "101657EDAAC6BC1D"
+			item: {
+				count: 1
+				id: "cobblemon:assault_vest"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "4CEA2687AFFBFE89"
+			item: {
+				count: 1
+				id: "cobblemon:life_orb"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "40101F9ABB92B8D4"
+			item: {
+				count: 1
+				id: "cobblemon:leftovers"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "5F61F9D9C286C57D"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "4F949F3730994664"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "43113B05262789FD"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 8.5f
+		}
+		{
+			count: 2
+			id: "56113C7B857E41F8"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "7958141CD7AF7350"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 8.5f
 		}
 	]
 }

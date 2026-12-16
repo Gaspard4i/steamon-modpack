@@ -1,0 +1,115 @@
+{
+	id: "51E3CD2B220544B5"
+	loot_size: 1
+	order_index: 157
+	rewards: [
+		{
+			count: 8
+			id: "4289155794D6ABC8"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "622D2D60CDE0A1AB"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "1D115881E5F88E6B"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "6B2D3EC3976F44A7"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "21363F9C16890E83"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "18E79D11DEA7FCEF"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "5D2D4BB410D600DC"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "06B81D32D01DA404"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "5D9E23EC6F54E2AC"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "6FB034F4D5682980"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "6BC84CD5E8BA3DF4"
+			item: {
+				count: 1
+				id: "create:wrench"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "7A18A1C17402CCE9"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 8.0f
+		}
+	]
+}

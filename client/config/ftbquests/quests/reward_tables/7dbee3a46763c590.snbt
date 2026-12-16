@@ -4,7 +4,7 @@
 	}
 	id: "7DBEE3A46763C590"
 	loot_size: 1
-	order_index: 35
+	order_index: 23
 	rewards: [
 		{
 			count: 3
@@ -13,69 +13,7 @@
 				count: 1
 				id: "sophisticatedbackpacks:backpack"
 			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "0DDD01311836865C"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:copper_backpack"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "18BA8B268D003748"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:iron_backpack"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "5C49243101624213"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:gold_backpack"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "4F3933D2FFBD3771"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:diamond_backpack"
-			}
-			weight: 4.0f
-		}
-		{
-			count: 3
-			id: "1E584FDCA32FC40E"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:netherite_backpack"
-			}
-		}
-		{
-			count: 3
-			id: "483F4A7FFD4C6C42"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:upgrade_base"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "0A6604518EDCA4B4"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:advanced_pickup_upgrade"
-			}
-			weight: 16.0f
+			weight: 34.0f
 		}
 		{
 			count: 3
@@ -84,7 +22,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -93,7 +31,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 16
@@ -102,7 +40,7 @@
 				count: 1
 				id: "minecraft:torch"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 12
@@ -111,7 +49,7 @@
 				count: 1
 				id: "minecraft:coal"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 6
@@ -120,7 +58,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 6
@@ -129,7 +67,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 8
@@ -138,7 +76,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 8
@@ -147,7 +85,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 6
@@ -156,7 +94,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 4
@@ -165,7 +103,7 @@
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 2
@@ -174,7 +112,7 @@
 				count: 1
 				id: "minecraft:flint"
 			}
-			weight: 9.0f
+			weight: 4.5f
 		}
 		{
 			count: 2
@@ -183,7 +121,7 @@
 				count: 1
 				id: "minecraft:bone"
 			}
-			weight: 9.0f
+			weight: 4.5f
 		}
 		{
 			count: 4
@@ -192,7 +130,110 @@
 				count: 1
 				id: "minecraft:stick"
 			}
-			weight: 9.0f
+			weight: 4.5f
+		}
+		{
+			count: 4
+			id: "40F2711B234413C4"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "619EC8F22899C776"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 16
+			id: "7408EA70CC694E7E"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "37CB6020D9E1D06B"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "2D0B7FCA989E406B"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 3
+			id: "62E031E5DB33ACE5"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 2
+			id: "3B580E4596F2701C"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 3.5f
+		}
+		{
+			id: "0937B089A4384AC0"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:copper_backpack"
+			}
+			weight: 34.0f
+		}
+		{
+			id: "7C5C97DEB0734EF7"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			weight: 34.0f
+		}
+		{
+			id: "467E94E096696A23"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:gold_backpack"
+			}
+			weight: 34.0f
+		}
+		{
+			id: "586377FC4B613EAF"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			weight: 34.0f
+		}
+		{
+			id: "39F7ACD24AD1C224"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:advanced_pickup_upgrade"
+			}
+			weight: 34.0f
 		}
 	]
 }

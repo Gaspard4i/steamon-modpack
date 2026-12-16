@@ -1,0 +1,106 @@
+{
+	id: "12830701F6AE2015"
+	loot_size: 1
+	order_index: 158
+	rewards: [
+		{
+			count: 8
+			id: "4D260373346547B7"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "56038EB8C82C053B"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "2A4801CBFD84B434"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "7512470CF62BFB74"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "0CABE84BA8A4D52B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "1D461FABCCD9D7DA"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "10F8AB5B880139D3"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "4212591983910DFC"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "6B5ED94F98FFC87D"
+			item: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "4E93639B58FCC2AF"
+			item: {
+				count: 1
+				id: "minecraft:chorus_fruit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "788C80639DE86DA3"
+			item: {
+				count: 1
+				id: "minecraft:purpur_block"
+			}
+			weight: 8.0f
+		}
+	]
+}

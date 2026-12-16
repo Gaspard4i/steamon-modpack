@@ -1,0 +1,106 @@
+{
+	id: "0AA0FE018E27A7ED"
+	loot_size: 1
+	order_index: 152
+	rewards: [
+		{
+			count: 8
+			id: "7834276989767CBD"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "414FC6CEA05A9B79"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "479F612499071372"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "0B856781C43B35C4"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "631F9BD7414C9517"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "609684C9C04D18D6"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "1F8E18218A91045E"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "5593CFF847C18731"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "4B00B4CC57E253C6"
+			item: {
+				count: 1
+				id: "mega_showdown:darkinium_z"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "557CF90F75F2D0C3"
+			item: {
+				count: 1
+				id: "mega_showdown:firium_z"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "00C9A78298CF69E2"
+			item: {
+				count: 1
+				id: "mega_showdown:groundium_z"
+			}
+			weight: 8.0f
+		}
+	]
+}

@@ -4,7 +4,7 @@
 	}
 	id: "4CF1A70D33094F6C"
 	loot_size: 1
-	order_index: 117
+	order_index: 101
 	rewards: [
 		{
 			count: 4
@@ -193,6 +193,69 @@
 				id: "minecraft:stick"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "3193AD0AA00FD6A4"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "2DEA0830F43E4C50"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7291F852DE6EC1ED"
+			item: {
+				count: 1
+				id: "cobblemon:ice_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "567301894DDFA355"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "78336D8ABB11BD1D"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "20203D8B950A5A75"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "2FE9BD58E38274E2"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
 		}
 	]
 }

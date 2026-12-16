@@ -1,0 +1,115 @@
+{
+	id: "0394B6B6E835BE85"
+	loot_size: 1
+	order_index: 130
+	rewards: [
+		{
+			count: 8
+			id: "14CC65C29DAEC447"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "171EE2175E3F5FBF"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "72D9DACC29305426"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "4B7FEAED1176B6B9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "5EF2FEF342BA97D0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "78178B68BF50F121"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "25133274E895A660"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "7F20660640071773"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "286904E2B5AB3886"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "43A2AB2375DA902E"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "401B1309D1387E61"
+			item: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "72538672B9441B76"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 8.0f
+		}
+	]
+}

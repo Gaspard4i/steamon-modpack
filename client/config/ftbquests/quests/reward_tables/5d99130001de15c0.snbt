@@ -4,7 +4,7 @@
 	}
 	id: "5D99130001DE15C0"
 	loot_size: 1
-	order_index: 13
+	order_index: 2
 	rewards: [
 		{
 			id: "0D63CCE0E483955E"
@@ -12,7 +12,7 @@
 				count: 1
 				id: "minecraft:netherite_ingot"
 			}
-			weight: 15.0f
+			weight: 46.5f
 		}
 		{
 			id: "09B1D44A46E2E8A5"
@@ -20,7 +20,7 @@
 				count: 1
 				id: "minecraft:diamond_block"
 			}
-			weight: 15.0f
+			weight: 46.5f
 		}
 		{
 			id: "427CB7DBE839B51A"
@@ -28,7 +28,7 @@
 				count: 1
 				id: "minecraft:enchanted_golden_apple"
 			}
-			weight: 8.0f
+			weight: 25.0f
 		}
 		{
 			id: "0DDDA7B4D4048FC7"
@@ -36,7 +36,7 @@
 				count: 1
 				id: "minecraft:nether_star"
 			}
-			weight: 5.0f
+			weight: 15.5f
 		}
 		{
 			id: "049490EC508EF75B"
@@ -44,7 +44,7 @@
 				count: 1
 				id: "minecraft:totem_of_undying"
 			}
-			weight: 6.0f
+			weight: 18.5f
 		}
 		{
 			count: 32
@@ -53,7 +53,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 12.5f
 		}
 		{
 			count: 2
@@ -70,7 +70,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			count: 6
@@ -79,7 +79,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			count: 6
@@ -88,7 +88,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			count: 8
@@ -97,7 +97,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			count: 8
@@ -106,7 +106,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			count: 6
@@ -115,7 +115,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 7.0f
 		}
 		{
 			id: "2709040FC1E72440"
@@ -123,7 +123,7 @@
 				count: 1
 				id: "minecraft:dead_bush"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			id: "4E9D9C579F86C498"
@@ -131,7 +131,7 @@
 				count: 1
 				id: "minecraft:spider_eye"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			count: 8
@@ -140,7 +140,152 @@
 				count: 1
 				id: "minecraft:dirt"
 			}
-			weight: 9.0f
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "5359455C992BBC6E"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "2BCA43CDE2513C23"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 16
+			id: "1C16B47FAA7709CE"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "2C5DADCFA599FDF0"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 3
+			id: "119DCA5152DEDC0F"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "113D2156E63B3BA8"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 6
+			id: "5F98E95E56B85731"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "6D39B624BC9C70D8"
+			item: {
+				count: 1
+				id: "minecraft:beacon"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "3DF6954588B98964"
+			item: {
+				count: 1
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "6373B68FFAE2E4ED"
+			item: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "57758C57B0088FDE"
+			item: {
+				count: 1
+				id: "minecraft:trident"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "758DB9F3D6C6AFEC"
+			item: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "01B5A4413E43348D"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 10.5f
+		}
+		{
+			id: "08D7408244FB0BC5"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 10.5f
+		}
+		{
+			id: "509CBDFEC823CB96"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 10.5f
+		}
+		{
+			id: "06F52E291074B84E"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 10.5f
+		}
+		{
+			id: "49B3C6F9D0A693D4"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 10.5f
 		}
 	]
 }

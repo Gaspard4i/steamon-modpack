@@ -1,0 +1,115 @@
+{
+	id: "4D49D85F263EA4A6"
+	loot_size: 1
+	order_index: 128
+	rewards: [
+		{
+			count: 8
+			id: "54F7ADC8CABD9405"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "65B8AC5249F11EC1"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "7FCB74ACBF0BF1D2"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "0A405537DA95AE17"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "0A4127B8CFE75A22"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "168E616C14752DAC"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "5F2E6D1F3B26C632"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "524228F44A575646"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "4ADADF138FF976AC"
+			item: {
+				count: 1
+				id: "createaddition:copper_wire"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "7DE2032784E5DF21"
+			item: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "227E1490F57110C0"
+			item: {
+				count: 1
+				id: "createaddition:copper_rod"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "42A849742CAF757E"
+			item: {
+				count: 1
+				id: "createaddition:brass_rod"
+			}
+			weight: 8.0f
+		}
+	]
+}

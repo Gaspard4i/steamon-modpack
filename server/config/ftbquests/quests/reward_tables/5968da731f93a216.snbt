@@ -1,0 +1,88 @@
+{
+	id: "5968DA731F93A216"
+	loot_size: 1
+	order_index: 118
+	rewards: [
+		{
+			count: 2
+			id: "7186F9CF36EF0A0B"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_poke_ball"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "5B3D19A466074AB5"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "12BDD681C1129B73"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "2843B94A52344D46"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "15C431EEA50EE798"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_citrine_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "282E9A990486C6ED"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_slate_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "0459C79CA487620D"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_ivory_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "79608A8D15601BEE"
+			item: {
+				count: 1
+				id: "cobblemon:ancient_leaden_ball"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "7B2A7BDAB1C64700"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

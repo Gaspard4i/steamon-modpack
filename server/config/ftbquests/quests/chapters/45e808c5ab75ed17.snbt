@@ -1,0 +1,176 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "45e808c5ab75ed17"
+	group: "66A0553E082F60BE"
+	icon: {
+		id: "createendertransmission:item_transmitter"
+	}
+	id: "45E808C5AB75ED17"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createendertransmission:item_transmitter"
+			}
+			id: "051AC785F7CAD4E9"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "78E3FD407EE3D3BD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["051AC785F7CAD4E9"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "12581E98C41E9C87"
+			rewards: [{
+				id: "15A7C49E9D4BAB65"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 4L
+				id: "60D27BADC4E7E78A"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 3.2d
+		}
+		{
+			dependencies: ["051AC785F7CAD4E9"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "4AF90E464D41434C"
+			rewards: [{
+				id: "23E18D7F585F45FB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 16L
+				id: "37F1609E62BA2418"
+				item: { count: 1, id: "minecraft:crying_obsidian" }
+				type: "item"
+			}]
+			x: -1.8d
+			y: 3.2d
+		}
+		{
+			dependencies: ["051AC785F7CAD4E9"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "2900DA5D790ED464"
+			rewards: [{
+				id: "47863C92D21CCA0D"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3E4645C1839046DE"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 3.2d
+		}
+		{
+			dependencies: ["051AC785F7CAD4E9"]
+			icon: {
+				id: "computercraft:wireless_modem_advanced"
+			}
+			id: "4719DDFFBCE2BFA0"
+			rewards: [{
+				id: "68486B746ED90F10"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				count: 2L
+				id: "4621603E19A2D340"
+				item: { count: 1, id: "computercraft:wireless_modem_advanced" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 3.2d
+		}
+		{
+			dependencies: [
+				"12581E98C41E9C87"
+				"4AF90E464D41434C"
+				"2900DA5D790ED464"
+				"4719DDFFBCE2BFA0"
+			]
+			icon: {
+				id: "createendertransmission:item_transmitter"
+			}
+			id: "19176717209A6BB3"
+			rewards: [{
+				id: "6A2F943180CD2026"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "09E73B8A511E3BE3"
+				item: { count: 1, id: "createendertransmission:item_transmitter" }
+				type: "item"
+			}]
+			x: -3.6d
+			y: 6.4d
+		}
+		{
+			dependencies: ["19176717209A6BB3"]
+			icon: {
+				id: "createendertransmission:fluid_transmitter"
+			}
+			id: "33EB0F5FE360D379"
+			rewards: [{
+				id: "2BF169A3CDFAB7E2"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "19ECF45F0CF7DF2D"
+				item: { count: 1, id: "createendertransmission:fluid_transmitter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["33EB0F5FE360D379"]
+			icon: {
+				id: "createendertransmission:energy_transmitter"
+			}
+			id: "4B363E671D1F9F57"
+			rewards: [{
+				id: "5D8BA83E44F7070F"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "7B424D5D14C0100B"
+				item: { count: 1, id: "createendertransmission:energy_transmitter" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 6.4d
+		}
+	]
+}

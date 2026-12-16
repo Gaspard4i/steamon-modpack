@@ -4,17 +4,8 @@
 	}
 	id: "593F20EDC1A07ECF"
 	loot_size: 1
-	order_index: 39
+	order_index: 27
 	rewards: [
-		{
-			count: 2
-			id: "5059EFB25D037F7E"
-			item: {
-				count: 1
-				id: "cobblemon:malicious_armor"
-			}
-			weight: 16.0f
-		}
 		{
 			count: 2
 			id: "28F799C7F79B0057"
@@ -193,6 +184,77 @@
 				id: "minecraft:cobblestone"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "75698C7413933DF2"
+			item: {
+				count: 1
+				id: "cobblemon:pecha_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "1F022052B2C71675"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xs"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "26689C64C2482F0B"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "3AB205E5093BC716"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "7279F2E055E70537"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "00F74B15F08B1B25"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "5D979AFB7682FD18"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "43528739C9B5B7B2"
+			item: {
+				count: 1
+				id: "cobblemon:malicious_armor"
+			}
+			weight: 16.0f
 		}
 	]
 }

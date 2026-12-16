@@ -1,0 +1,79 @@
+{
+	id: "687E9F5CCB2426AF"
+	loot_size: 1
+	order_index: 155
+	rewards: [
+		{
+			count: 4
+			id: "4BCDA63B96DA9C56"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "198CA213D26A46FB"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "6502DEBB96086D05"
+			item: {
+				count: 1
+				id: "cobblemon:lum_berry"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "2C8ED46AA334C8CC"
+			item: {
+				count: 1
+				id: "cobblemon:casteliacone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "2A706BC3718DC55E"
+			item: {
+				count: 1
+				id: "cobblemon:pewter_crunchies"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "34D34FC58A176958"
+			item: {
+				count: 1
+				id: "cobblemon:leek_and_potato_stew"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "3F42DE86FCAAF866"
+			item: {
+				count: 1
+				id: "cobblemon:ponigiri"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "167339A0C9C913A4"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

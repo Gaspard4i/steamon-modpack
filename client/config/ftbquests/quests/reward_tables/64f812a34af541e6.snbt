@@ -4,80 +4,8 @@
 	}
 	id: "64F812A34AF541E6"
 	loot_size: 1
-	order_index: 93
+	order_index: 80
 	rewards: [
-		{
-			count: 2
-			id: "3FC19E457B4F44EE"
-			item: {
-				count: 1
-				id: "artifacts:helium_flamingo"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "0B560B7B66BA1965"
-			item: {
-				count: 1
-				id: "artifacts:digging_claws"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "3F76F49E25C6C69B"
-			item: {
-				count: 1
-				id: "artifacts:feral_claws"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "46D2B0FFE75B4245"
-			item: {
-				count: 1
-				id: "artifacts:power_glove"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "326E031A1A64CC3D"
-			item: {
-				count: 1
-				id: "artifacts:pickaxe_heater"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "0DCD0DF9A21F309C"
-			item: {
-				count: 1
-				id: "artifacts:flame_pendant"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "5B650A249ED969D8"
-			item: {
-				count: 1
-				id: "artifacts:cross_necklace"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 4
-			id: "2CF661F24D4C1A1F"
-			item: {
-				count: 1
-				id: "artifacts:crystal_heart"
-			}
-			weight: 16.0f
-		}
 		{
 			count: 5
 			id: "06E19BAB93B45991"
@@ -85,7 +13,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 7.0f
 		}
 		{
 			count: 4
@@ -94,7 +22,7 @@
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 4.0f
+			weight: 2.0f
 		}
 		{
 			count: 12
@@ -103,7 +31,7 @@
 				count: 1
 				id: "minecraft:redstone"
 			}
-			weight: 10.0f
+			weight: 5.5f
 		}
 		{
 			count: 6
@@ -112,7 +40,7 @@
 				count: 1
 				id: "minecraft:golden_carrot"
 			}
-			weight: 10.0f
+			weight: 5.5f
 		}
 		{
 			count: 8
@@ -121,7 +49,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 6
@@ -130,7 +58,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 6
@@ -139,7 +67,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -148,7 +76,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -157,7 +85,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 6
@@ -166,7 +94,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -175,7 +103,7 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			count: 2
@@ -184,7 +112,7 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			count: 2
@@ -193,7 +121,134 @@
 				count: 1
 				id: "minecraft:flint"
 			}
-			weight: 9.0f
+			weight: 5.0f
+		}
+		{
+			count: 6
+			id: "52C751F0365F9F22"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "49D5A540CC7DFA2E"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "3A99D44DFE437EEB"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "17D45A1BB1E89F8E"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "127E64E825A4C046"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "7A66DA609865EC0E"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "4E47763685A520D6"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "38B3D341469F7576"
+			item: {
+				count: 1
+				id: "artifacts:helium_flamingo"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0214292F4BBADF3A"
+			item: {
+				count: 1
+				id: "artifacts:digging_claws"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "01FA6807A09CF757"
+			item: {
+				count: 1
+				id: "artifacts:feral_claws"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "615F6126C2B0BCBE"
+			item: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0CFC0D79F23D3D8E"
+			item: {
+				count: 1
+				id: "artifacts:pickaxe_heater"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "3EA678C81E786F86"
+			item: {
+				count: 1
+				id: "artifacts:flame_pendant"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "37DD11E5448F09B7"
+			item: {
+				count: 1
+				id: "artifacts:cross_necklace"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0D87107AFA93C152"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+			weight: 28.0f
 		}
 	]
 }

@@ -1,0 +1,66 @@
+{
+	id: "2D72FA9A37A1AAFE"
+	loot_size: 1
+	order_index: 150
+	rewards: [
+		{
+			count: 4
+			id: "3FCCDA7276884C31"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "203C3520919FDA74"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "64C686EE5BC0FC5F"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "7681AB22E749AF8D"
+			item: {
+				count: 1
+				id: "cobblemonarmory:nates_hat"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "1C0823C7A44365BE"
+			item: {
+				count: 1
+				id: "cobblemonarmory:elios_hat"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "590916D4B2502AAF"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_blaziken_armor_boots"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "44AAD3C5354E752F"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_eevee_armor_chestplate"
+			}
+			weight: 10.0f
+		}
+	]
+}

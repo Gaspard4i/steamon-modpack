@@ -1,0 +1,70 @@
+{
+	id: "0F4E5F780275BB45"
+	loot_size: 1
+	order_index: 146
+	rewards: [
+		{
+			count: 2
+			id: "6CECB85A79D74FF0"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "1776D0BB6C120AFE"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "7A48CC77FB3C7DB1"
+			item: {
+				count: 1
+				id: "ae2:me_p2p_tunnel"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "6AF87F7BEB66251A"
+			item: {
+				count: 1
+				id: "ae2:pattern_provider"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "2CFF730F30E6C225"
+			item: {
+				count: 1
+				id: "ae2:blank_pattern"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "4B1084E1DF906876"
+			item: {
+				count: 1
+				id: "ae2:1k_crafting_storage"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "78A51B5C211C6091"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

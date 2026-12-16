@@ -4,80 +4,8 @@
 	}
 	id: "69E8A22061023950"
 	loot_size: 1
-	order_index: 92
+	order_index: 79
 	rewards: [
-		{
-			count: 3
-			id: "53AA199FC981F8B8"
-			item: {
-				count: 1
-				id: "artifacts:cowboy_hat"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "21E49B5BAD89887D"
-			item: {
-				count: 1
-				id: "artifacts:anglers_hat"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "2E5F2C8F0F9DDAB6"
-			item: {
-				count: 1
-				id: "artifacts:night_vision_goggles"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "27641CF5FC92FCB1"
-			item: {
-				count: 1
-				id: "artifacts:running_shoes"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "62FF2657CCAA6536"
-			item: {
-				count: 1
-				id: "artifacts:flippers"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "4FE52A599342EC5B"
-			item: {
-				count: 1
-				id: "artifacts:aqua_dashers"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "6958CACACD1D4CF0"
-			item: {
-				count: 1
-				id: "artifacts:rooted_boots"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "7CA53014E3EF876F"
-			item: {
-				count: 1
-				id: "artifacts:kitty_slippers"
-			}
-			weight: 16.0f
-		}
 		{
 			count: 3
 			id: "709FB08396D1352C"
@@ -85,7 +13,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 7.0f
 		}
 		{
 			count: 8
@@ -94,7 +22,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 10.0f
+			weight: 5.5f
 		}
 		{
 			count: 16
@@ -103,7 +31,7 @@
 				count: 1
 				id: "minecraft:torch"
 			}
-			weight: 10.0f
+			weight: 5.5f
 		}
 		{
 			count: 12
@@ -112,7 +40,7 @@
 				count: 1
 				id: "minecraft:coal"
 			}
-			weight: 10.0f
+			weight: 5.5f
 		}
 		{
 			count: 6
@@ -121,7 +49,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 6
@@ -130,7 +58,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -139,7 +67,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -148,7 +76,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 6
@@ -157,7 +85,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 4
@@ -166,7 +94,7 @@
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 16.0f
+			weight: 9.0f
 		}
 		{
 			count: 8
@@ -175,7 +103,7 @@
 				count: 1
 				id: "minecraft:dirt"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			id: "0E06652202168BB5"
@@ -183,7 +111,7 @@
 				count: 1
 				id: "minecraft:poisonous_potato"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			count: 8
@@ -192,7 +120,134 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "14992BA69182C595"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 2
+			id: "70EFB563083F1245"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 16
+			id: "50D5E9DBD663CEFB"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 4
+			id: "78ACAB27C1456C53"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 2
+			id: "642FABAB0C57FA5E"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "64FC3F7DD84B4A6C"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "1877A4804490B27C"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "3267979F5155059F"
+			item: {
+				count: 1
+				id: "artifacts:cowboy_hat"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "583A4C8FB1883AE2"
+			item: {
+				count: 1
+				id: "artifacts:anglers_hat"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "550698E8F81E9A90"
+			item: {
+				count: 1
+				id: "artifacts:night_vision_goggles"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "28E68F52AA75357A"
+			item: {
+				count: 1
+				id: "artifacts:running_shoes"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "6E75A36C06978185"
+			item: {
+				count: 1
+				id: "artifacts:flippers"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "6FCAEB97A50F301B"
+			item: {
+				count: 1
+				id: "artifacts:aqua_dashers"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "4A92093A40EFD6EE"
+			item: {
+				count: 1
+				id: "artifacts:rooted_boots"
+			}
+			weight: 28.5f
+		}
+		{
+			id: "030CAE49F21892F2"
+			item: {
+				count: 1
+				id: "artifacts:kitty_slippers"
+			}
+			weight: 28.5f
 		}
 	]
 }

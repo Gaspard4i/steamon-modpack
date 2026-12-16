@@ -1,0 +1,79 @@
+{
+	id: "18E35096581192BE"
+	loot_size: 1
+	order_index: 153
+	rewards: [
+		{
+			count: 4
+			id: "2E0236DB5D2BC6B3"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "5BC6666ECCB33B0A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "0390E07B81EBAEA8"
+			item: {
+				count: 1
+				id: "mega_showdown:dragoninite"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "131228F73C64FD53"
+			item: {
+				count: 1
+				id: "mega_showdown:glalitite"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "4C98D720185DC425"
+			item: {
+				count: 1
+				id: "mega_showdown:hawluchanite"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "72E40ADB3F0F22FC"
+			item: {
+				count: 1
+				id: "mega_showdown:manectite"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "391F78D7E1887137"
+			item: {
+				count: 1
+				id: "mega_showdown:pidgeotite"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "07621FB8976B2B79"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

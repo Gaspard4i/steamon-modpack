@@ -48,8 +48,8 @@
 				id: "7A05472108014097"
 				type: "checkmark"
 			}]
-			x: 9.5d
-			y: 6.6d
+			x: -0.3d
+			y: 4.9d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -62,7 +62,7 @@
 				}
 				{
 					id: "3A1BB2270F6DE5FE"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -72,8 +72,8 @@
 				structure: "minecraft:village_plains"
 				type: "structure"
 			}]
-			x: 8.5d
-			y: 4.9d
+			x: -0.3d
+			y: 6.9d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -86,7 +86,7 @@
 				}
 				{
 					id: "7333E53D2233804D"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -96,8 +96,8 @@
 				structure: "minecraft:pillager_outpost"
 				type: "structure"
 			}]
-			x: 10.5d
-			y: 4.9d
+			x: -1.2d
+			y: 8.8d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -110,7 +110,7 @@
 				}
 				{
 					id: "739E3AFF4FB3BDFD"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -120,8 +120,8 @@
 				structure: "minecraft:mineshaft"
 				type: "structure"
 			}]
-			x: 11.4d
-			y: 6.6d
+			x: 0.6d
+			y: 8.8d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -134,7 +134,7 @@
 				}
 				{
 					id: "17C71357B7A6DE23"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -144,8 +144,8 @@
 				structure: "minecraft:desert_pyramid"
 				type: "structure"
 			}]
-			x: 10.5d
-			y: 8.3d
+			x: -2.2d
+			y: 10.8d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -158,7 +158,7 @@
 				}
 				{
 					id: "67FB8E3A2843C6D9"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -168,8 +168,8 @@
 				structure: "minecraft:jungle_pyramid"
 				type: "structure"
 			}]
-			x: 8.5d
-			y: 8.3d
+			x: -0.3d
+			y: 10.8d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -182,7 +182,7 @@
 				}
 				{
 					id: "29BEF91001A2CCB9"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -192,8 +192,8 @@
 				structure: "minecraft:shipwreck"
 				type: "structure"
 			}]
-			x: 7.5d
-			y: 6.6d
+			x: 1.5d
+			y: 10.8d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -206,7 +206,7 @@
 				}
 				{
 					id: "54D58FA4084DE779"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -216,8 +216,8 @@
 				structure: "minecraft:monument"
 				type: "structure"
 			}]
-			x: 6.6d
-			y: 4.9d
+			x: -3.1d
+			y: 12.7d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -230,7 +230,7 @@
 				}
 				{
 					id: "4BCA51A14F513D0B"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -240,8 +240,8 @@
 				structure: "minecraft:mansion"
 				type: "structure"
 			}]
-			x: 9.5d
-			y: 3.3d
+			x: -1.2d
+			y: 12.7d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -254,7 +254,7 @@
 				}
 				{
 					id: "30CE74C8DA4610A9"
-					table_id: 327422553306067493L
+					table_id: 940834592887311855L
 					type: "random"
 				}
 			]
@@ -264,8 +264,8 @@
 				structure: "minecraft:trial_chambers"
 				type: "structure"
 			}]
-			x: 12.4d
-			y: 4.9d
+			x: 0.6d
+			y: 12.7d
 		}
 		{
 			dependencies: ["4F4A4F4252273249"]
@@ -288,8 +288,8 @@
 				structure: "minecraft:stronghold"
 				type: "structure"
 			}]
-			x: 12.4d
-			y: 8.3d
+			x: 2.4d
+			y: 12.7d
 		}
 		{
 			dependencies: ["0379A659736772C2"]
@@ -308,152 +308,8 @@
 				id: "46202585CFBAEFE6"
 				type: "checkmark"
 			}]
-			x: -10.0d
-			y: 7.2d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "1E40D2D044D35123"
-			rewards: [
-				{
-					id: "2F97D14996D04E67"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "4C880ED3068B4376"
-					table_id: 940834592887311855L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "2438144212FA7DEC"
-				structure: "steamon_wilds:ae2/certus_geode"
-				type: "structure"
-			}]
-			x: -10.0d
-			y: 5.2d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "6C3F065C78532FF0"
-			rewards: [
-				{
-					id: "2BBB08371C83D53C"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "5D2596B8CA3F2B71"
-					table_id: 8617026716815135631L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "2533ADBCDD3AEB7A"
-				structure: "steamon_wilds:ae2/mysterious_weald"
-				type: "structure"
-			}]
-			x: -8.3d
-			y: 6.2d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "46626511E38594F9"
-			rewards: [
-				{
-					id: "601C1E3731C537DE"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "20859C6F009B5C8E"
-					table_id: 8617026716815135631L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "0564BB5AA2A51218"
-				structure: "steamon_wilds:mega_showdown/mega_site"
-				type: "structure"
-			}]
-			x: -8.3d
-			y: 8.1d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "15457C4C7ED466DA"
-			rewards: [
-				{
-					id: "27A40ABEF59A9320"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "4853A578882BC6B8"
-					table_id: 8617026716815135631L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "5C8A890797BC5335"
-				structure: "steamon_wilds:mega_showdown/megaroid"
-				type: "structure"
-			}]
-			x: -10.0d
-			y: 9.1d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "1466EBCE69A68379"
-			rewards: [
-				{
-					id: "4DF132D998F97571"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "477ED5A29C871D00"
-					table_id: 8617026716815135631L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "4D6972772FE47E26"
-				structure: "steamon_wilds:mega_showdown/meteorite"
-				type: "structure"
-			}]
-			x: -11.7d
-			y: 8.1d
-		}
-		{
-			dependencies: ["444BDCC3B7BF89E1"]
-			id: "4C7CD834A65EE6CD"
-			rewards: [
-				{
-					id: "216F5A7069816B21"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "547B604FC9299898"
-					table_id: 8617026716815135631L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "3112B87365475B59"
-				structure: "steamon_wilds:mega_showdown/wishing_weald"
-				type: "structure"
-			}]
-			x: -11.7d
-			y: 6.2d
+			x: 7.7d
+			y: 5.4d
 		}
 		{
 			dependencies: ["444BDCC3B7BF89E1"]
@@ -476,8 +332,8 @@
 				structure: "steamon_wilds:vanillabackport/dappled_den"
 				type: "structure"
 			}]
-			x: -8.8d
-			y: 3.4d
+			x: 9.7d
+			y: 4.2d
 		}
 		{
 			dependencies: ["444BDCC3B7BF89E1"]
@@ -500,8 +356,8 @@
 				structure: "steamon_wilds:vanillabackport/pale_camp"
 				type: "structure"
 			}]
-			x: -7.3d
-			y: 10.0d
+			x: 7.7d
+			y: 7.7d
 		}
 		{
 			dependencies: ["444BDCC3B7BF89E1"]
@@ -524,8 +380,8 @@
 				structure: "steamon_wilds:vanillabackport/sulfur_sink"
 				type: "structure"
 			}]
-			x: -13.8d
-			y: 8.0d
+			x: 5.7d
+			y: 4.2d
 		}
 		{
 			dependencies: ["0379A659736772C2"]
@@ -544,8 +400,8 @@
 				id: "02904D1C5E85FB44"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: 13.2d
+			x: 13.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["638281FBEA3689CC"]
@@ -569,8 +425,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 4.5d
-			y: 11.5d
+			x: 12.5d
+			y: 5.1d
 		}
 		{
 			dependencies: ["638281FBEA3689CC"]
@@ -583,7 +439,7 @@
 				}
 				{
 					id: "2A419E8412EA35DF"
-					table_id: 8617026716815135631L
+					table_id: 5523145270873558477L
 					type: "random"
 				}
 			]
@@ -594,8 +450,318 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 6.5d
-			y: 11.5d
+			x: 13.6d
+			y: 6.6d
+		}
+		{
+			dependencies: ["0379A659736772C2"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7AA525C95F712102"
+			tasks: [{
+				id: "5DF4BE744ABE67B8"
+				type: "checkmark"
+			}]
+			x: -9.2d
+			y: 4.9d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:redstone_lamp"
+			}
+			id: "6A5C6EA9AD2B6644"
+			rewards: [
+				{
+					id: "6E23D8F4D4C297B9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6909420DEC0CB60A"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/spark_laboratory"
+				criterion: ""
+				id: "1EFD31B5E4920B24"
+				type: "advancement"
+			}]
+			x: -13.6d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "4AE55CA11CE8F854"
+			rewards: [
+				{
+					id: "63779673B484DC7D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6B2099AC1C8147B5"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/relic_museum"
+				criterion: ""
+				id: "32EEBB5F67BE67AF"
+				type: "advancement"
+			}]
+			x: -11.9d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "75F8951EB0526441"
+			rewards: [
+				{
+					id: "2EFF29F90EDA8617"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "35AE5B3A2B23FF9C"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/might_ship"
+				criterion: ""
+				id: "0BF76D3AC55155B2"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:chiseled_stone_bricks"
+			}
+			id: "750AE2AF7DC092B8"
+			rewards: [
+				{
+					id: "53472000DB68B5DA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0A2E428F8A466078"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/might_ship_temple"
+				criterion: ""
+				id: "13F8E0AA4F4DDEDD"
+				type: "advancement"
+			}]
+			x: -8.4d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "7B8256E94E46C4A1"
+			rewards: [
+				{
+					id: "16AD5351995A7CA9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1B0C9A0B5A133669"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/marketplace"
+				criterion: ""
+				id: "22B42E8011E85765"
+				type: "advancement"
+			}]
+			x: -6.6d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "56203C19DB154BB9"
+			rewards: [
+				{
+					id: "4E299579B4560086"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "760DEBC458CD58AC"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/alliance_site"
+				criterion: ""
+				id: "4E8DA23BC168EE59"
+				type: "advancement"
+			}]
+			x: -4.9d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "677C5D2CCB8E6A2D"
+			rewards: [
+				{
+					id: "4D277A83F7545E31"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "39F32DAD5A0D34EF"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/rift_site_1"
+				criterion: ""
+				id: "2C3A54C87A9E51C3"
+				type: "advancement"
+			}]
+			x: -13.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "244974486CA5A9F8"
+			rewards: [
+				{
+					id: "2F5C251DD9251046"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5D75F8D54553384A"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/rift_site_2"
+				criterion: ""
+				id: "72F41205C507EDD5"
+				type: "advancement"
+			}]
+			x: -11.9d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "4B244F9799179FFA"
+			rewards: [
+				{
+					id: "67D405B0E0D971A8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5BB1FF31545622ED"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/rift_site_3"
+				criterion: ""
+				id: "749CE9EB5EC609ED"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "2271539DE068F297"
+			rewards: [
+				{
+					id: "5663C2AF0F375BE4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3413E1F17B4E6036"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/flare_camp"
+				criterion: ""
+				id: "216E9746B6F63D7A"
+				type: "advancement"
+			}]
+			x: -8.4d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7AA525C95F712102"]
+			icon: {
+				id: "minecraft:spruce_sapling"
+			}
+			id: "465D500D9080EAD8"
+			rewards: [
+				{
+					id: "2BF52213622D51ED"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "183B0B721358A6E7"
+					table_id: 8617026716815135631L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/lanugo_territory"
+				criterion: ""
+				id: "5AE2D0D4E5432AA4"
+				type: "advancement"
+			}]
+			x: -6.6d
+			y: 8.8d
 		}
 	]
 }

@@ -4,7 +4,7 @@
 	}
 	id: "0D0E8413D5728DEF"
 	loot_size: 1
-	order_index: 69
+	order_index: 56
 	rewards: [
 		{
 			count: 5
@@ -13,7 +13,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 148.0f
 		}
 		{
 			count: 4
@@ -22,7 +22,7 @@
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 4.0f
+			weight: 1.5f
 		}
 		{
 			count: 12
@@ -31,7 +31,7 @@
 				count: 1
 				id: "minecraft:redstone"
 			}
-			weight: 10.0f
+			weight: 3.5f
 		}
 		{
 			count: 6
@@ -40,7 +40,7 @@
 				count: 1
 				id: "minecraft:golden_carrot"
 			}
-			weight: 10.0f
+			weight: 3.5f
 		}
 		{
 			count: 8
@@ -49,7 +49,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			count: 6
@@ -58,7 +58,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			count: 6
@@ -67,7 +67,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			count: 8
@@ -76,7 +76,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			count: 8
@@ -85,7 +85,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			count: 6
@@ -94,7 +94,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 5.5f
 		}
 		{
 			id: "6721ACC6305A8CF3"
@@ -102,7 +102,7 @@
 				count: 1
 				id: "minecraft:poisonous_potato"
 			}
-			weight: 9.0f
+			weight: 3.0f
 		}
 		{
 			count: 8
@@ -111,7 +111,7 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 3.0f
 		}
 		{
 			count: 2
@@ -120,7 +120,70 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "7CB4C2C17319B733"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "42D3F0E1958CD4EB"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 8
+			id: "4ED49E866BDB902A"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 8
+			id: "7EAD2BDE369BE9FD"
+			item: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "43ACB53BE4554227"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 3
+			id: "0F27424C195AE03E"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 2
+			id: "7DD4964DC8D86797"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 2.5f
 		}
 	]
 }

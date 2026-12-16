@@ -30,12 +30,12 @@
 					}
 					type: "item"
 				}
-			
 				{
 					id: "0A99CF144799B26D"
-					table_id: 5D8F6100BD193457L
+					table_id: 1297688239013796137L
 					type: "random"
-				}]
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
@@ -49,20 +49,22 @@
 		{
 			dependencies: ["2FC36653F8E4D22F"]
 			id: "3B04AA395825AF0D"
-			rewards: [{
-				count: 2
-				id: "53A8D95DC753B3A4"
-				item: {
-					count: 1
-					id: "numismatics:spur"
-				}
-				type: "item"
-			}
+			rewards: [
 				{
-					id: "9D5583A618A6D368"
-					table_id: 5D8F6100BD193457L
+					count: 2
+					id: "53A8D95DC753B3A4"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "7C3B8B3ABD784DCA"
+					table_id: 1297688239013796137L
 					type: "random"
-				}]
+				}
+			]
 			tasks: [{
 				id: "5B8B5025E6715416"
 				structure: "minecraft:fortress"
@@ -107,7 +109,7 @@
 				}
 				{
 					id: "421CBCBBA531C766"
-					table_id: 1985124239448918868L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -123,20 +125,22 @@
 		{
 			dependencies: ["2FC36653F8E4D22F"]
 			id: "46272C40D6E5A2D0"
-			rewards: [{
-				count: 2
-				id: "10A2FBB3F2B4950E"
-				item: {
-					count: 1
-					id: "numismatics:spur"
+			rewards: [
+				{
+					count: 2
+					id: "10A2FBB3F2B4950E"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
 				}
-				type: "item"
-			}
 				{
 					id: "65DE3EBAD4B2AA57"
-					table_id: 5D8F6100BD193457L
+					table_id: 1297688239013796137L
 					type: "random"
-				}]
+				}
+			]
 			tasks: [{
 				id: "6E3E2AA1D4E72EEE"
 				structure: "minecraft:bastion_remnant"
@@ -188,7 +192,7 @@
 				}
 				{
 					id: "32A6FF053FAB192E"
-					table_id: 1985124239448918868L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -292,7 +296,7 @@
 				}
 				{
 					id: "7058787F006B244F"
-					table_id: 6741713822997361751L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -316,7 +320,7 @@
 				}
 				{
 					id: "5994CFF87C72B6B8"
-					table_id: 6741713822997361751L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -340,7 +344,7 @@
 				}
 				{
 					id: "553FA96561B558E5"
-					table_id: 6741713822997361751L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -364,7 +368,7 @@
 				}
 				{
 					id: "76CDEF419E26FDEE"
-					table_id: 6741713822997361751L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -388,7 +392,7 @@
 				}
 				{
 					id: "77C973FF85F65992"
-					table_id: 6741713822997361751L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -412,7 +416,7 @@
 				}
 				{
 					id: "5A56C4D0F5DE946F"
-					table_id: 1985124239448918868L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -449,7 +453,7 @@
 			id: "445E5C1710E3D22C"
 			rewards: [{
 				id: "2EFD52AB84AE57AF"
-				table_id: 1297688239013796137L
+				table_id: 6741713822997361751L
 				type: "random"
 			}]
 			size: 1.0d
@@ -467,7 +471,7 @@
 			id: "2414867112170381"
 			rewards: [{
 				id: "38F497523C793B46"
-				table_id: 1985124239448918868L
+				table_id: 1297688239013796137L
 				type: "random"
 			}]
 			size: 1.0d
@@ -485,7 +489,7 @@
 			id: "0AFECCE63C9663A9"
 			rewards: [{
 				id: "67B201B151292440"
-				table_id: 1985124239448918868L
+				table_id: 1297688239013796137L
 				type: "random"
 			}]
 			size: 1.0d
@@ -502,7 +506,7 @@
 			id: "414D07BAE72044E6"
 			rewards: [{
 				id: "3C1D7343B6856DAC"
-				table_id: 1297688239013796137L
+				table_id: 6741713822997361751L
 				type: "random"
 			}]
 			size: 1.0d
@@ -520,7 +524,7 @@
 			id: "1012DDF34E7ED812"
 			rewards: [{
 				id: "61A642262252A024"
-				table_id: 1297688239013796137L
+				table_id: 6741713822997361751L
 				type: "random"
 			}]
 			size: 1.0d
@@ -574,7 +578,7 @@
 				}
 				{
 					id: "65ED3C5E4D74E707"
-					table_id: 1985124239448918868L
+					table_id: 1297688239013796137L
 					type: "random"
 				}
 			]
@@ -593,7 +597,7 @@
 			id: "3BF91270B99F1F2A"
 			rewards: [{
 				id: "3229061F68301908"
-				table_id: 1985124239448918868L
+				table_id: 1297688239013796137L
 				type: "random"
 			}]
 			size: 1.0d
@@ -624,30 +628,6 @@
 			}]
 			x: -8.5d
 			y: 12.2d
-		}
-		{
-			dependencies: ["49BAC4D046BFB423"]
-			id: "31977CD8FB98E34F"
-			rewards: [
-				{
-					id: "1228D34F54B665FB"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "128D64498F008980"
-					table_id: 1297688239013796137L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [{
-				id: "3D07C5850B7CA93B"
-				structure: "steamon_wilds:molten_vents/reach"
-				type: "structure"
-			}]
-			x: -8.5d
-			y: 10.2d
 		}
 		{
 			dependencies: ["49BAC4D046BFB423"]

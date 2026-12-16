@@ -1,0 +1,87 @@
+{
+	id: "0658120F9E8444BA"
+	loot_size: 1
+	order_index: 142
+	rewards: [
+		{
+			count: 6
+			id: "6F51D1A2300EDA8B"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "434CFE3F48EEEFED"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "621B14C000DF1B2D"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "45B060B4E2572116"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "64013DB7C09DC0DB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "5D76C42435C03F5D"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "4149D6B5AD84B6C6"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "29A8522CED119426"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "088D59176286A582"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 8.0f
+		}
+	]
+}

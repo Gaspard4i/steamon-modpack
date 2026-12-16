@@ -4,7 +4,7 @@
 	}
 	id: "3E8913CBCAE58316"
 	loot_size: 1
-	order_index: 95
+	order_index: 82
 	rewards: [
 		{
 			count: 3
@@ -13,7 +13,7 @@
 				count: 1
 				id: "cobblemonarmory:cobblemon_smithing_upgrade"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -22,7 +22,7 @@
 				count: 1
 				id: "cobblemonarmory:starmie_pieces"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -31,7 +31,7 @@
 				count: 1
 				id: "cobblemonarmory:tinkaton_handle_piece"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -40,7 +40,7 @@
 				count: 1
 				id: "cobblemonarmory:decidueye_feathers"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -49,7 +49,7 @@
 				count: 1
 				id: "cobblemonarmory:feraligatr_scale"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -58,7 +58,7 @@
 				count: 1
 				id: "cobblemonarmory:inteleon_shed"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -67,7 +67,7 @@
 				count: 1
 				id: "cobblemonarmory:serperior_tail"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 3
@@ -76,7 +76,7 @@
 				count: 1
 				id: "cobblemonarmory:venusaur_flower"
 			}
-			weight: 16.0f
+			weight: 23.5f
 		}
 		{
 			count: 5
@@ -85,7 +85,7 @@
 				count: 1
 				id: "cobblemon:poke_ball"
 			}
-			weight: 10.0f
+			weight: 14.5f
 		}
 		{
 			count: 3
@@ -94,7 +94,7 @@
 				count: 1
 				id: "cobblemon:potion"
 			}
-			weight: 10.0f
+			weight: 14.5f
 		}
 		{
 			count: 3
@@ -103,7 +103,7 @@
 				count: 1
 				id: "cobblemon:exp_candy_s"
 			}
-			weight: 10.0f
+			weight: 14.5f
 		}
 		{
 			count: 8
@@ -112,7 +112,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 6
@@ -121,7 +121,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 6
@@ -130,7 +130,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 8
@@ -139,7 +139,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 8
@@ -148,7 +148,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 6
@@ -157,7 +157,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 10.0f
 		}
 		{
 			count: 4
@@ -166,7 +166,7 @@
 				count: 1
 				id: "minecraft:stick"
 			}
-			weight: 9.0f
+			weight: 5.5f
 		}
 		{
 			count: 16
@@ -175,7 +175,7 @@
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			weight: 9.0f
+			weight: 5.5f
 		}
 		{
 			id: "25EB53BA2B0FA728"
@@ -183,7 +183,70 @@
 				count: 1
 				id: "minecraft:dead_bush"
 			}
+			weight: 5.5f
+		}
+		{
+			count: 6
+			id: "187E7C67F385BD4C"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
 			weight: 9.0f
+		}
+		{
+			count: 16
+			id: "4A9184344A1B90C1"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "79688AE43854AC71"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "3C57215C49AB1EE0"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "7DBC09368D90F862"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "36B187F17B50CE89"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 4
+			id: "27D759722FA0F338"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 4.5f
 		}
 	]
 }

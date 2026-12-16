@@ -390,7 +390,7 @@
 				}
 				{
 					id: "0F20BF68BA11F70D"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -420,7 +420,7 @@
 				}
 				{
 					id: "22E16685D6BA87DD"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -450,7 +450,7 @@
 				}
 				{
 					id: "781254F083E8A4A3"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -480,7 +480,7 @@
 				}
 				{
 					id: "296117B6C6D483F2"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -510,7 +510,7 @@
 				}
 				{
 					id: "4C436596457067AD"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -540,7 +540,7 @@
 				}
 				{
 					id: "44CD4A7A1091D7C6"
-					table_id: 1097549386565542748L
+					table_id: 2938482963759764450L
 					type: "random"
 				}
 			]
@@ -570,7 +570,7 @@
 				}
 				{
 					id: "0FE2373D07FEC825"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -775,7 +775,7 @@
 				}
 				{
 					id: "33A03B2AD9DC897E"
-					table_id: 7577133089742254590L
+					table_id: 3736028560184422481L
 					type: "random"
 				}
 			]
@@ -800,7 +800,7 @@
 				}
 				{
 					id: "2F218BF3AF595D50"
-					table_id: 7577133089742254590L
+					table_id: 3736028560184422481L
 					type: "random"
 				}
 			]
@@ -951,7 +951,7 @@
 				}
 				{
 					id: "388484B18CA2383C"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -996,7 +996,7 @@
 				}
 				{
 					id: "4A776B66D8E47B54"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -1020,7 +1020,7 @@
 				}
 				{
 					id: "7836A51CD644287B"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -1044,7 +1044,7 @@
 				}
 				{
 					id: "01E3A54D79F5229C"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -1068,7 +1068,7 @@
 				}
 				{
 					id: "7ED73D5E0000BFA3"
-					table_id: 7577133089742254590L
+					table_id: 1097549386565542748L
 					type: "random"
 				}
 			]
@@ -1128,6 +1128,52 @@
 			}]
 			x: 7.8d
 			y: 4.2d
+		}
+		{
+			id: "6C3F065C78532FF0"
+			rewards: [
+				{
+					id: "2BBB08371C83D53C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5D2596B8CA3F2B71"
+					table_id: 7577133089742254590L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2533ADBCDD3AEB7A"
+				structure: "steamon_wilds:ae2/mysterious_weald"
+				type: "structure"
+			}]
+			x: -1.6d
+			y: 16.4d
+		}
+		{
+			id: "4C7CD834A65EE6CD"
+			rewards: [
+				{
+					id: "216F5A7069816B21"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "547B604FC9299898"
+					table_id: 7577133089742254590L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3112B87365475B59"
+				structure: "steamon_wilds:mega_showdown/wishing_weald"
+				type: "structure"
+			}]
+			x: 1.6d
+			y: 16.4d
 		}
 	]
 }

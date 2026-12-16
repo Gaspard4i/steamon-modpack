@@ -1,0 +1,115 @@
+{
+	id: "0359507C955F58D1"
+	loot_size: 1
+	order_index: 144
+	rewards: [
+		{
+			count: 8
+			id: "09ECC8D0ABFC3EFA"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "5922DFD284214217"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "60FD256E7F7E8DCD"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "2090D4C7F49C1F33"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "5C49357041865D9F"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "373E3195754B7C4D"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "1C20D74807E63554"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "19AB1641D5C43B7C"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "0BCFB10C7F4A977E"
+			item: {
+				count: 1
+				id: "apricogs:ball_lid"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "70D31F7BD1355C0C"
+			item: {
+				count: 1
+				id: "apricogs:brass_ball_bottom"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "50BEC6F728D874AA"
+			item: {
+				count: 1
+				id: "apricogs:brass_ball_shell"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "3AA212385F6BE96A"
+			item: {
+				count: 1
+				id: "apricogs:brass_armed_ball_shell"
+			}
+			weight: 8.0f
+		}
+	]
+}

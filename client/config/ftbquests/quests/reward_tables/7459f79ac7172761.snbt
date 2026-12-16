@@ -4,7 +4,7 @@
 	}
 	id: "7459F79AC7172761"
 	loot_size: 1
-	order_index: 116
+	order_index: 100
 	rewards: [
 		{
 			count: 8
@@ -182,6 +182,68 @@
 				id: "minecraft:poisonous_potato"
 			}
 			weight: 9.0f
+		}
+		{
+			id: "66D19DC92BCD9CA4"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "0957BD888DD7B895"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "31BF0AC0FA0BDC4D"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "0FDFD26FD11FF007"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "65AE75D7087255E3"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "4586D95E8005CB8B"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "34478F453AC2EF4A"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
 		}
 	]
 }

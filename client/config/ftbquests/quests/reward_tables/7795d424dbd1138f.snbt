@@ -4,7 +4,7 @@
 	}
 	id: "7795D424DBD1138F"
 	loot_size: 1
-	order_index: 70
+	order_index: 57
 	rewards: [
 		{
 			count: 8
@@ -13,7 +13,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 39.0f
 		}
 		{
 			count: 2
@@ -39,7 +39,7 @@
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 10.0f
+			weight: 97.5f
 		}
 		{
 			count: 8
@@ -48,7 +48,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 6
@@ -57,7 +57,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 6
@@ -66,7 +66,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 8
@@ -75,7 +75,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 8
@@ -84,7 +84,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 6
@@ -93,7 +93,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 6.0f
 		}
 		{
 			count: 2
@@ -102,7 +102,7 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 3.5f
 		}
 		{
 			count: 2
@@ -111,7 +111,7 @@
 				count: 1
 				id: "minecraft:flint"
 			}
-			weight: 9.0f
+			weight: 3.5f
 		}
 		{
 			count: 2
@@ -120,7 +120,70 @@
 				count: 1
 				id: "minecraft:bone"
 			}
-			weight: 9.0f
+			weight: 3.5f
+		}
+		{
+			count: 4
+			id: "4142389E81B99456"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 4
+			id: "0DF9FA2DEBBD4D24"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 8
+			id: "1E6C2E4289A8731A"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 8
+			id: "15A526EC33DFD1FB"
+			item: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "3285E9BEA8A138C9"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 8
+			id: "03BB1F82128DAE3A"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 6
+			id: "72EC2616CD698D25"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 2.5f
 		}
 	]
 }

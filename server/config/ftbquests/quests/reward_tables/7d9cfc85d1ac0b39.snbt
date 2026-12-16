@@ -4,7 +4,7 @@
 	}
 	id: "7D9CFC85D1AC0B39"
 	loot_size: 1
-	order_index: 71
+	order_index: 58
 	rewards: [
 		{
 			count: 3
@@ -12,15 +12,6 @@
 			item: {
 				count: 1
 				id: "cobblemon:choice_band"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "30E77B10EE87DD58"
-			item: {
-				count: 1
-				id: "cobblemon:expert_belt"
 			}
 			weight: 16.0f
 		}
@@ -59,23 +50,6 @@
 				id: "cobblemon:assault_vest"
 			}
 			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "6042BED4FF774397"
-			item: {
-				count: 1
-				id: "cobblemon:heavy_duty_boots"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "6A6938F09FB1980E"
-			item: {
-				count: 1
-				id: "cobblemon:ability_shield"
-			}
 		}
 		{
 			count: 5
@@ -182,6 +156,85 @@
 				id: "minecraft:rotten_flesh"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "60EDFCB671764A8A"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "318202FD4A586DF7"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "4FFEF85E57184C7D"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7A413F020FE09F4A"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "4F38F591A7343003"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "47041E5C43C84B22"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "7BE85646BE3AF689"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "7327880144E1CC2C"
+			item: {
+				count: 1
+				id: "cobblemon:expert_belt"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "237CD2A44729292F"
+			item: {
+				count: 1
+				id: "cobblemon:heavy_duty_boots"
+			}
+			weight: 16.0f
 		}
 	]
 }

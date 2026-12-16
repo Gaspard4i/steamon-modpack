@@ -47,7 +47,7 @@
 				}
 				{
 					id: "436E03435E419677"
-					table_id: 9051387002786417465L
+					table_id: 3602697859389815518L
 					type: "random"
 				}
 			]
@@ -57,15 +57,15 @@
 				item: { count: 1, id: "cobblemon:choice_band" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 6.8d
+			x: 12.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
 			id: "4E4A059021977B3A"
 			rewards: [{
 				id: "45090D517184A48D"
-				table_id: 9051387002786417465L
+				table_id: 3602697859389815518L
 				type: "random"
 			}]
 			tasks: [{
@@ -73,15 +73,15 @@
 				item: { count: 1, id: "cobblemon:choice_scarf" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 6.8d
+			x: 14.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
 			id: "30CA2988BFBEDB64"
 			rewards: [{
 				id: "4EC512853327E549"
-				table_id: 9051387002786417465L
+				table_id: 3602697859389815518L
 				type: "random"
 			}]
 			tasks: [{
@@ -89,8 +89,8 @@
 				item: { count: 1, id: "cobblemon:choice_specs" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 8.5d
+			x: 16.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -105,8 +105,8 @@
 				item: { count: 1, id: "cobblemon:life_orb" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 10.3d
+			x: 17.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -121,8 +121,8 @@
 				item: { count: 1, id: "cobblemon:expert_belt" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 10.3d
+			x: 19.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -137,8 +137,8 @@
 				item: { count: 1, id: "cobblemon:muscle_band" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 8.5d
+			x: 21.4d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -153,8 +153,8 @@
 				item: { count: 1, id: "cobblemon:wise_glasses" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 6.8d
+			x: 23.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -169,8 +169,8 @@
 				item: { count: 1, id: "cobblemon:scope_lens" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 5.1d
+			x: 24.9d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -185,8 +185,8 @@
 				item: { count: 1, id: "cobblemon:wide_lens" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 6.8d
+			x: 26.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -201,8 +201,8 @@
 				item: { count: 1, id: "cobblemon:zoom_lens" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 10.3d
+			x: 12.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -217,8 +217,8 @@
 				item: { count: 1, id: "cobblemon:loaded_dice" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 12.0d
+			x: 14.4d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -233,8 +233,8 @@
 				item: { count: 1, id: "cobblemon:metronome" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 10.3d
+			x: 16.2d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -249,8 +249,8 @@
 				item: { count: 1, id: "cobblemon:light_clay" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 5.1d
+			x: 17.9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -265,8 +265,8 @@
 				item: { count: 1, id: "cobblemon:throat_spray" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 5.1d
+			x: 19.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -281,8 +281,8 @@
 				item: { count: 1, id: "cobblemon:blunder_policy" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 8.5d
+			x: 21.4d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -297,8 +297,8 @@
 				item: { count: 1, id: "cobblemon:weakness_policy" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 12.0d
+			x: 23.2d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -313,8 +313,8 @@
 				item: { count: 1, id: "cobblemon:red_card" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 12.0d
+			x: 24.9d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -329,8 +329,8 @@
 				item: { count: 1, id: "cobblemon:eject_button" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 8.5d
+			x: 26.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -345,8 +345,8 @@
 				item: { count: 1, id: "cobblemon:eject_pack" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 6.8d
+			x: 12.7d
+			y: 9.3d
 		}
 		{
 			dependencies: ["0033C147A1963BBE"]
@@ -361,8 +361,8 @@
 				item: { count: 1, id: "cobblemon:room_service" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 5.1d
+			x: 14.4d
+			y: 9.3d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -389,7 +389,7 @@
 				item: { count: 1, id: "cobblemon:leftovers" }
 				type: "item"
 			}]
-			x: -16.5d
+			x: -5.9d
 			y: 7.2d
 		}
 		{
@@ -405,8 +405,8 @@
 				item: { count: 1, id: "cobblemon:focus_band" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 9.2d
+			x: -4.1d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -421,8 +421,8 @@
 				item: { count: 1, id: "cobblemon:focus_sash" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 11.2d
+			x: -2.4d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -437,8 +437,8 @@
 				item: { count: 1, id: "cobblemon:eviolite" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: 9.2d
+			x: -0.6d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -453,7 +453,7 @@
 				item: { count: 1, id: "cobblemon:assault_vest" }
 				type: "item"
 			}]
-			x: -18.5d
+			x: 1.1d
 			y: 7.2d
 		}
 		{
@@ -469,8 +469,8 @@
 				item: { count: 1, id: "cobblemon:rocky_helmet" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 5.2d
+			x: 2.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -485,7 +485,7 @@
 				item: { count: 1, id: "cobblemon:shell_bell" }
 				type: "item"
 			}]
-			x: -14.5d
+			x: 4.6d
 			y: 7.2d
 		}
 		{
@@ -501,8 +501,8 @@
 				item: { count: 1, id: "cobblemon:soothe_bell" }
 				type: "item"
 			}]
-			x: -12.5d
-			y: 9.2d
+			x: 6.4d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -517,8 +517,8 @@
 				item: { count: 1, id: "cobblemon:black_sludge" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 11.2d
+			x: 8.1d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -533,8 +533,8 @@
 				item: { count: 1, id: "cobblemon:heavy_duty_boots" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 13.2d
+			x: 9.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -549,8 +549,8 @@
 				item: { count: 1, id: "cobblemon:safety_goggles" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: 11.2d
+			x: -5.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -565,8 +565,8 @@
 				item: { count: 1, id: "cobblemon:covert_cloak" }
 				type: "item"
 			}]
-			x: -20.5d
-			y: 9.2d
+			x: -4.1d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -581,8 +581,8 @@
 				item: { count: 1, id: "cobblemon:protective_pads" }
 				type: "item"
 			}]
-			x: -20.5d
-			y: 7.2d
+			x: -2.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -597,8 +597,8 @@
 				item: { count: 1, id: "cobblemon:utility_umbrella" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: 5.2d
+			x: -0.6d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -613,8 +613,8 @@
 				item: { count: 1, id: "cobblemon:ability_shield" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 3.2d
+			x: 1.1d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -629,8 +629,8 @@
 				item: { count: 1, id: "cobblemon:clear_amulet" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 5.2d
+			x: 2.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -645,8 +645,8 @@
 				item: { count: 1, id: "cobblemon:mental_herb" }
 				type: "item"
 			}]
-			x: -12.5d
-			y: 7.2d
+			x: 4.6d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -661,8 +661,8 @@
 				item: { count: 1, id: "cobblemon:white_herb" }
 				type: "item"
 			}]
-			x: -10.5d
-			y: 9.2d
+			x: 6.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
@@ -677,15 +677,15 @@
 				item: { count: 1, id: "cobblemon:power_herb" }
 				type: "item"
 			}]
-			x: -12.5d
-			y: 11.2d
+			x: 8.1d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
 			id: "54614C3013965D08"
 			rewards: [{
 				id: "04A0E1AB7C779CB7"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -693,15 +693,15 @@
 				item: { count: 1, id: "cobblemon:mirror_herb" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 13.2d
+			x: 9.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
 			id: "7E85D263578591AA"
 			rewards: [{
 				id: "3FBFC5E93A8DEB9E"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -709,15 +709,15 @@
 				item: { count: 1, id: "cobblemon:kings_rock" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 15.2d
+			x: -5.9d
+			y: 10.7d
 		}
 		{
 			dependencies: ["17C296FBEED8824E"]
 			id: "173C3DA7740FDECD"
 			rewards: [{
 				id: "0FB539805E2BCB4F"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -725,8 +725,8 @@
 				item: { count: 1, id: "cobblemon:razor_claw" }
 				type: "item"
 			}]
-			x: -18.5d
-			y: 13.2d
+			x: -4.1d
+			y: 10.7d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
@@ -743,7 +743,7 @@
 				}
 				{
 					id: "21F0A62DED558AAD"
-					table_id: 8474942074379708231L
+					table_id: 9051387002786417465L
 					type: "random"
 				}
 			]
@@ -753,15 +753,15 @@
 				item: { count: 1, id: "cobblemon:black_belt" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 17.8d
+			x: -19.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "16ED2310A7C34F7F"
 			rewards: [{
 				id: "020F9009325211A0"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -769,15 +769,15 @@
 				item: { count: 1, id: "cobblemon:black_glasses" }
 				type: "item"
 			}]
-			x: 13.2d
-			y: 18.8d
+			x: -17.4d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "365C557536C3FC0E"
 			rewards: [{
 				id: "2986219A9CFDDF7E"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -785,15 +785,15 @@
 				item: { count: 1, id: "cobblemon:charcoal_stick" }
 				type: "item"
 			}]
-			x: 13.2d
-			y: 20.8d
+			x: -15.7d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "2FFCEC811A7A300A"
 			rewards: [{
 				id: "687685F3436A17F9"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -801,15 +801,15 @@
 				item: { count: 1, id: "cobblemon:dragon_fang" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 21.8d
+			x: -13.9d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "479056E2AE9DBEDC"
 			rewards: [{
 				id: "6DF0F79FB8CF8C74"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -817,15 +817,15 @@
 				item: { count: 1, id: "cobblemon:hard_stone" }
 				type: "item"
 			}]
-			x: 9.8d
-			y: 20.8d
+			x: -12.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "480634EDFBA03E48"
 			rewards: [{
 				id: "0071F05F1ACCE578"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -833,15 +833,15 @@
 				item: { count: 1, id: "cobblemon:magnet" }
 				type: "item"
 			}]
-			x: 9.8d
-			y: 18.8d
+			x: -10.4d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "08CF54422BD95002"
 			rewards: [{
 				id: "2469FA2A626A6736"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -849,15 +849,15 @@
 				item: { count: 1, id: "cobblemon:metal_coat" }
 				type: "item"
 			}]
-			x: 12.7d
-			y: 15.9d
+			x: -8.7d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "26C2DE2B2F94E429"
 			rewards: [{
 				id: "1EBECDAEE72B1F44"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -865,7 +865,7 @@
 				item: { count: 1, id: "cobblemon:miracle_seed" }
 				type: "item"
 			}]
-			x: 14.4d
+			x: -6.9d
 			y: 17.0d
 		}
 		{
@@ -873,7 +873,7 @@
 			id: "667B47D35451C254"
 			rewards: [{
 				id: "607A152154259694"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -881,15 +881,15 @@
 				item: { count: 1, id: "cobblemon:mystic_water" }
 				type: "item"
 			}]
-			x: 15.4d
-			y: 18.9d
+			x: -5.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "3E54628024CC2EFC"
 			rewards: [{
 				id: "1F90EFFE3802FDD4"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -897,15 +897,15 @@
 				item: { count: 1, id: "cobblemon:never_melt_ice" }
 				type: "item"
 			}]
-			x: 15.3d
-			y: 20.9d
+			x: -19.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "6D59DC8032CA7653"
 			rewards: [{
 				id: "70315C3112F88083"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -913,15 +913,15 @@
 				item: { count: 1, id: "cobblemon:poison_barb" }
 				type: "item"
 			}]
-			x: 14.2d
-			y: 22.7d
+			x: -17.4d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "344663D6A6E94969"
 			rewards: [{
 				id: "5CD7A6EF93591DAC"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -929,15 +929,15 @@
 				item: { count: 1, id: "cobblemon:sharp_beak" }
 				type: "item"
 			}]
-			x: 12.4d
-			y: 23.7d
+			x: -15.7d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "3098A08769A026C5"
 			rewards: [{
 				id: "7D5039447DB3D20E"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -945,15 +945,15 @@
 				item: { count: 1, id: "cobblemon:silk_scarf" }
 				type: "item"
 			}]
-			x: 10.3d
-			y: 23.6d
+			x: -13.9d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "6537C1718E6B76D3"
 			rewards: [{
 				id: "5F0F22977605B858"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -961,15 +961,15 @@
 				item: { count: 1, id: "cobblemon:silver_powder" }
 				type: "item"
 			}]
-			x: 8.6d
-			y: 22.5d
+			x: -12.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "602CC033EBD460A0"
 			rewards: [{
 				id: "6123A5F8A5DB7313"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -977,15 +977,15 @@
 				item: { count: 1, id: "cobblemon:soft_sand" }
 				type: "item"
 			}]
-			x: 7.6d
-			y: 20.6d
+			x: -10.4d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "23611A208120EC3D"
 			rewards: [{
 				id: "734B5747F4B5C230"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -993,15 +993,15 @@
 				item: { count: 1, id: "cobblemon:spell_tag" }
 				type: "item"
 			}]
-			x: 7.7d
-			y: 18.6d
+			x: -8.7d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "2031AA8B84610B04"
 			rewards: [{
 				id: "73CF546CEA6EC6DB"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -1009,15 +1009,15 @@
 				item: { count: 1, id: "cobblemon:twisted_spoon" }
 				type: "item"
 			}]
-			x: 8.8d
-			y: 16.8d
+			x: -6.9d
+			y: 18.8d
 		}
 		{
 			dependencies: ["04EE534F37B10D99"]
 			id: "0BBC81E135312EFB"
 			rewards: [{
 				id: "51CA0A0C894B1F93"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -1025,8 +1025,8 @@
 				item: { count: 1, id: "cobblemon:punching_glove" }
 				type: "item"
 			}]
-			x: 10.6d
-			y: 15.8d
+			x: -5.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1043,7 +1043,7 @@
 				}
 				{
 					id: "77036E3347BD64B4"
-					table_id: 8474942074379708231L
+					table_id: 9051387002786417465L
 					type: "random"
 				}
 			]
@@ -1053,15 +1053,15 @@
 				item: { count: 1, id: "cobblemon:damp_rock" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 23.0d
+			x: 16.6d
+			y: 16.0d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
 			id: "2B0BA04D548F9F6D"
 			rewards: [{
 				id: "54A96E286D98B25C"
-				table_id: 8474942074379708231L
+				table_id: 9051387002786417465L
 				type: "random"
 			}]
 			tasks: [{
@@ -1069,8 +1069,8 @@
 				item: { count: 1, id: "cobblemon:heat_rock" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 23.0d
+			x: 15.7d
+			y: 17.8d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1085,8 +1085,8 @@
 				item: { count: 1, id: "cobblemon:icy_rock" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 24.7d
+			x: 17.4d
+			y: 17.8d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1101,8 +1101,8 @@
 				item: { count: 1, id: "cobblemon:smooth_rock" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 26.4d
+			x: 14.8d
+			y: 19.5d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1117,8 +1117,8 @@
 				item: { count: 1, id: "cobblemon:terrain_extender" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 26.4d
+			x: 16.6d
+			y: 19.5d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1133,8 +1133,8 @@
 				item: { count: 1, id: "cobblemon:electric_seed" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 24.7d
+			x: 18.3d
+			y: 19.5d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1149,8 +1149,8 @@
 				item: { count: 1, id: "cobblemon:grassy_seed" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 23.0d
+			x: 13.9d
+			y: 21.2d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1165,7 +1165,7 @@
 				item: { count: 1, id: "cobblemon:misty_seed" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 15.7d
 			y: 21.2d
 		}
 		{
@@ -1181,8 +1181,8 @@
 				item: { count: 1, id: "cobblemon:psychic_seed" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 23.0d
+			x: 17.4d
+			y: 21.2d
 		}
 		{
 			dependencies: ["250D97C0E100EC56"]
@@ -1197,8 +1197,8 @@
 				item: { count: 1, id: "cobblemon:air_balloon" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 26.4d
+			x: 19.2d
+			y: 21.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1225,8 +1225,8 @@
 				item: { count: 1, id: "cobblemon:exp_share" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.2d
+			x: -26.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1241,8 +1241,8 @@
 				item: { count: 1, id: "cobblemon:lucky_egg" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 11.2d
+			x: -24.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1257,8 +1257,8 @@
 				item: { count: 1, id: "cobblemon:power_anklet" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 13.2d
+			x: -23.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1273,8 +1273,8 @@
 				item: { count: 1, id: "cobblemon:power_band" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 11.2d
+			x: -21.4d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1289,8 +1289,8 @@
 				item: { count: 1, id: "cobblemon:power_belt" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 9.2d
+			x: -19.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1305,7 +1305,7 @@
 				item: { count: 1, id: "cobblemon:power_bracer" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -17.9d
 			y: 7.2d
 		}
 		{
@@ -1321,8 +1321,8 @@
 				item: { count: 1, id: "cobblemon:power_lens" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 9.2d
+			x: -16.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1337,15 +1337,15 @@
 				item: { count: 1, id: "cobblemon:power_weight" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 11.2d
+			x: -14.4d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "64E6272502970A86"
 			rewards: [{
 				id: "6F44E3350B3810C5"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1353,15 +1353,15 @@
 				item: { count: 1, id: "cobblemon:everstone" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 13.2d
+			x: -12.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "1B09EDD932D0201D"
 			rewards: [{
 				id: "060FEA6EC1663C5B"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1369,15 +1369,15 @@
 				item: { count: 1, id: "cobblemon:destiny_knot" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 15.2d
+			x: -10.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "0282DDA922767548"
 			rewards: [{
 				id: "30DBFE442DF5431B"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1385,15 +1385,15 @@
 				item: { count: 1, id: "cobblemon:absorb_bulb" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 13.2d
+			x: -9.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "62A5CF85C4B3E422"
 			rewards: [{
 				id: "31F892D39EA0B525"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1401,15 +1401,15 @@
 				item: { count: 1, id: "cobblemon:cell_battery" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 11.2d
+			x: -26.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "1F4258302631F05C"
 			rewards: [{
 				id: "18951AF2F2EA2F84"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1417,15 +1417,15 @@
 				item: { count: 1, id: "cobblemon:binding_band" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 9.2d
+			x: -24.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "63066A037509E1EF"
 			rewards: [{
 				id: "5F98FE33C4FA2E53"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1433,15 +1433,15 @@
 				item: { count: 1, id: "cobblemon:grip_claw" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 7.2d
+			x: -23.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "7F9F05319D7E2C7D"
 			rewards: [{
 				id: "1D99844FFF72CE49"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1449,15 +1449,15 @@
 				item: { count: 1, id: "cobblemon:sticky_barb" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.2d
+			x: -21.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "61F61D9E1437502E"
 			rewards: [{
 				id: "3CF534A5618436AF"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1465,15 +1465,15 @@
 				item: { count: 1, id: "cobblemon:toxic_orb" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 7.2d
+			x: -19.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "72BB909DCF55A869"
 			rewards: [{
 				id: "129ECF71EF09548F"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1481,15 +1481,15 @@
 				item: { count: 1, id: "cobblemon:flame_orb" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 9.2d
+			x: -17.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "5A220F551CE5B8E9"
 			rewards: [{
 				id: "1E77FD8E20D76772"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1497,15 +1497,15 @@
 				item: { count: 1, id: "cobblemon:lagging_tail" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 11.2d
+			x: -16.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "5FD5032621AE54D4"
 			rewards: [{
 				id: "26FB56A9D6C3202E"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1513,15 +1513,15 @@
 				item: { count: 1, id: "cobblemon:ring_target" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 13.2d
+			x: -14.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "3D8BA92535491B92"
 			rewards: [{
 				id: "67874766DA919931"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1529,15 +1529,15 @@
 				item: { count: 1, id: "cobblemon:quick_claw" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 15.2d
+			x: -12.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "3C72A2FDF7715452"
 			rewards: [{
 				id: "21D1854DC60FB556"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1545,15 +1545,15 @@
 				item: { count: 1, id: "cobblemon:bright_powder" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 17.2d
+			x: -10.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "5E346F311A16B713"
 			rewards: [{
 				id: "672D94C985B3537B"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1561,15 +1561,15 @@
 				item: { count: 1, id: "cobblemon:quick_powder" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 15.2d
+			x: -9.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
 			id: "1DDD2E437E379153"
 			rewards: [{
 				id: "7820D302A03406CA"
-				table_id: 4056116543621113813L
+				table_id: 8474942074379708231L
 				type: "random"
 			}]
 			tasks: [{
@@ -1577,8 +1577,8 @@
 				item: { count: 1, id: "cobblemon:metal_powder" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 13.2d
+			x: -26.7d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1593,8 +1593,8 @@
 				item: { count: 1, id: "cobblemon:cleanse_tag" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 11.2d
+			x: -24.9d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1609,8 +1609,8 @@
 				item: { count: 1, id: "cobblemon:shed_shell" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 9.2d
+			x: -23.2d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1625,8 +1625,8 @@
 				item: { count: 1, id: "cobblemon:link_cable" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 7.2d
+			x: -21.4d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1641,8 +1641,8 @@
 				item: { count: 1, id: "cobblemon:smoke_ball" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 5.2d
+			x: -19.7d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1657,8 +1657,8 @@
 				item: { count: 1, id: "cobblemon:iron_ball" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.2d
+			x: -17.9d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1673,8 +1673,8 @@
 				item: { count: 1, id: "cobblemon:light_ball" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 5.2d
+			x: -16.2d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5DCCB635A7AC0A1B"]
@@ -1689,8 +1689,8 @@
 				item: { count: 1, id: "cobblemon:relic_coin" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 7.2d
+			x: -14.4d
+			y: 10.7d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1717,8 +1717,8 @@
 				item: { count: 1, id: "cobblemon:bug_gem" }
 				type: "item"
 			}]
-			x: -11.0d
-			y: 18.2d
+			x: -2.9d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1733,8 +1733,8 @@
 				item: { count: 1, id: "cobblemon:dark_gem" }
 				type: "item"
 			}]
-			x: -9.3d
-			y: 19.2d
+			x: -1.1d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1749,8 +1749,8 @@
 				item: { count: 1, id: "cobblemon:dragon_gem" }
 				type: "item"
 			}]
-			x: -9.3d
-			y: 21.2d
+			x: 0.6d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1765,8 +1765,8 @@
 				item: { count: 1, id: "cobblemon:electric_gem" }
 				type: "item"
 			}]
-			x: -11.0d
-			y: 22.2d
+			x: 2.4d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1781,8 +1781,8 @@
 				item: { count: 1, id: "cobblemon:fairy_gem" }
 				type: "item"
 			}]
-			x: -12.7d
-			y: 21.2d
+			x: 4.1d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1797,8 +1797,8 @@
 				item: { count: 1, id: "cobblemon:fighting_gem" }
 				type: "item"
 			}]
-			x: -12.7d
-			y: 19.2d
+			x: 5.9d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1813,8 +1813,8 @@
 				item: { count: 1, id: "cobblemon:fire_gem" }
 				type: "item"
 			}]
-			x: -9.8d
-			y: 16.4d
+			x: 7.6d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1829,8 +1829,8 @@
 				item: { count: 1, id: "cobblemon:flying_gem" }
 				type: "item"
 			}]
-			x: -8.1d
-			y: 17.5d
+			x: 9.4d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1845,8 +1845,8 @@
 				item: { count: 1, id: "cobblemon:ghost_gem" }
 				type: "item"
 			}]
-			x: -7.1d
-			y: 19.4d
+			x: 11.1d
+			y: 17.0d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1861,8 +1861,8 @@
 				item: { count: 1, id: "cobblemon:grass_gem" }
 				type: "item"
 			}]
-			x: -7.2d
-			y: 21.4d
+			x: -2.9d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1877,8 +1877,8 @@
 				item: { count: 1, id: "cobblemon:ground_gem" }
 				type: "item"
 			}]
-			x: -8.3d
-			y: 23.2d
+			x: -1.1d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1893,8 +1893,8 @@
 				item: { count: 1, id: "cobblemon:ice_gem" }
 				type: "item"
 			}]
-			x: -10.1d
-			y: 24.2d
+			x: 0.6d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1909,8 +1909,8 @@
 				item: { count: 1, id: "cobblemon:normal_gem" }
 				type: "item"
 			}]
-			x: -12.2d
-			y: 24.1d
+			x: 2.4d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1925,8 +1925,8 @@
 				item: { count: 1, id: "cobblemon:poison_gem" }
 				type: "item"
 			}]
-			x: -13.9d
-			y: 23.0d
+			x: 4.1d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1941,8 +1941,8 @@
 				item: { count: 1, id: "cobblemon:psychic_gem" }
 				type: "item"
 			}]
-			x: -14.9d
-			y: 21.1d
+			x: 5.9d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1957,8 +1957,8 @@
 				item: { count: 1, id: "cobblemon:rock_gem" }
 				type: "item"
 			}]
-			x: -14.8d
-			y: 19.1d
+			x: 7.6d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
@@ -1973,15 +1973,15 @@
 				item: { count: 1, id: "cobblemon:steel_gem" }
 				type: "item"
 			}]
-			x: -13.7d
-			y: 17.3d
+			x: 9.4d
+			y: 18.8d
 		}
 		{
 			dependencies: ["256C8F3D77BEB602"]
 			id: "0EF044AF27F63B6D"
 			rewards: [{
 				id: "5E8F670B633681A2"
-				table_id: 4056116543621113813L
+				table_id: 3240392542953532185L
 				type: "random"
 			}]
 			tasks: [{
@@ -1989,8 +1989,8 @@
 				item: { count: 1, id: "cobblemon:water_gem" }
 				type: "item"
 			}]
-			x: -11.9d
-			y: 16.3d
+			x: 11.1d
+			y: 18.8d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2009,8 +2009,8 @@
 				id: "4E872DD719BC4536"
 				type: "checkmark"
 			}]
-			x: 15.5d
-			y: 8.5d
+			x: 19.7d
+			y: 3.5d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2029,8 +2029,8 @@
 				id: "03CE0548C575B934"
 				type: "checkmark"
 			}]
-			x: -16.5d
-			y: 9.2d
+			x: 2.0d
+			y: 4.9d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2049,8 +2049,8 @@
 				id: "2451E5B57573458F"
 				type: "checkmark"
 			}]
-			x: 11.5d
-			y: 19.8d
+			x: -12.2d
+			y: 14.7d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2069,8 +2069,8 @@
 				id: "039940A9FE721E66"
 				type: "checkmark"
 			}]
-			x: 2.5d
-			y: 24.7d
+			x: 16.6d
+			y: 14.0d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2089,8 +2089,8 @@
 				id: "20E874727624AA55"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 11.2d
+			x: -17.9d
+			y: 4.9d
 		}
 		{
 			dependencies: ["63C2DA0577CD4E08"]
@@ -2109,8 +2109,8 @@
 				id: "3F34387675BABD80"
 				type: "checkmark"
 			}]
-			x: -11.0d
-			y: 20.2d
+			x: 4.1d
+			y: 14.7d
 		}
 	]
 }

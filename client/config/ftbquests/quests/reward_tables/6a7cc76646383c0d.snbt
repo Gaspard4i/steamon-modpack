@@ -4,7 +4,7 @@
 	}
 	id: "6A7CC76646383C0D"
 	loot_size: 1
-	order_index: 25
+	order_index: 14
 	rewards: [
 		{
 			count: 4
@@ -38,7 +38,7 @@
 				count: 1
 				id: "cobblemon:poke_ball"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			count: 2
@@ -47,7 +47,7 @@
 				count: 1
 				id: "cobblemon:potion"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			count: 4
@@ -56,7 +56,7 @@
 				count: 1
 				id: "cobblemon:oran_berry"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			count: 2
@@ -65,7 +65,7 @@
 				count: 1
 				id: "cobblemon:antidote"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 2
@@ -74,7 +74,7 @@
 				count: 1
 				id: "cobblemon:exp_candy_s"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 3
@@ -83,7 +83,7 @@
 				count: 1
 				id: "cobblemon:leppa_berry"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			id: "7DD70071724F0048"
@@ -91,7 +91,7 @@
 				count: 1
 				id: "minecraft:poisonous_potato"
 			}
-			weight: 9.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -100,7 +100,7 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 8.5f
 		}
 		{
 			count: 2
@@ -109,7 +109,153 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 8.5f
+		}
+		{
+			count: 6
+			id: "6A181EE80DD5D792"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 13.0f
+		}
+		{
+			count: 4
+			id: "61759319E14F6D5A"
+			item: {
+				count: 1
+				id: "cobblemon:chesto_berry"
+			}
+			weight: 14.5f
+		}
+		{
+			count: 2
+			id: "3DBEBD7904CCEA46"
+			item: {
+				count: 1
+				id: "cobblemon:awakening"
+			}
+			weight: 14.5f
+		}
+		{
+			count: 6
+			id: "59161CA04F5AE692"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 13.0f
+		}
+		{
+			count: 2
+			id: "18ECF889EFBC962A"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 3
+			id: "16FA4C7B990BD10E"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 2
+			id: "2F239FA5AB6BB3E7"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 3
+			id: "7D46971A9AA2D57F"
+			item: {
+				count: 1
+				id: "numismatics:sun"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 6
+			id: "40C8BEE1684F835C"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 3
+			id: "39059A498861FB8F"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "142201A41AC07A90"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "2FA4E8A00495D6BF"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "51AFD1A18B58C992"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "78ACA5E49E1FA22D"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "3A443BF220AFE275"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "356D2CC9156A6C73"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "3589C341BF4C1890"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 8.5f
 		}
 	]
 }

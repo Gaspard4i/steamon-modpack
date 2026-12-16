@@ -1,0 +1,79 @@
+{
+	id: "715253AD340A8023"
+	loot_size: 1
+	order_index: 131
+	rewards: [
+		{
+			count: 2
+			id: "6A998AC72A5347C2"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "08B0048D7E729B0C"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "0A4ED4025B88646D"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "7996D3DDB7B13BE9"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "396CA64F04F03F8E"
+			item: {
+				count: 1
+				id: "create:nixie_tube"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "6DB1E30D54F1644B"
+			item: {
+				count: 1
+				id: "create:cuckoo_clock"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "794C6A1B951F2D90"
+			item: {
+				count: 1
+				id: "create:potato_cannon"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "29C3DACB09930D73"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

@@ -1,0 +1,77 @@
+{
+	id: "2CF82FD97791EB19"
+	loot_size: 1
+	order_index: 136
+	rewards: [
+		{
+			count: 4
+			id: "17A4ABC2AE1E5C6E"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "7817BFBE82F492B6"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "053F51F35A5DC0E3"
+			item: {
+				count: 1
+				id: "cobblemon:everstone"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "3F58EEC473C38D55"
+			item: {
+				count: 1
+				id: "cobblemon:grip_claw"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "3891E2D7A9640E6B"
+			item: {
+				count: 1
+				id: "cobblemon:cleanse_tag"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "694012CBCD751D3C"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "378223007A27C901"
+			item: {
+				count: 1
+				id: "cobblemon:ability_shield"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "4708B3F07DE866BF"
+			item: {
+				count: 1
+				id: "cobblemon:ring_target"
+			}
+			weight: 10.0f
+		}
+	]
+}

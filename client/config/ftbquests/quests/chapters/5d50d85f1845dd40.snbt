@@ -69,11 +69,21 @@
 				id: "minecraft:white_banner"
 			}
 			id: "5882BC575C8DF2B7"
-			rewards: [{
-				id: "1A83D34691461B59"
-				type: "xp"
-				xp: 10
-			}]
+			rewards: [
+				{
+					id: "1A83D34691461B59"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "438AECA1FFB01D4C"
+					item: {
+						count: 1
+						id: "neoorigins:orb_of_origin"
+					}
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 1.5d
 			tasks: [{
@@ -162,66 +172,6 @@
 			}]
 			x: -3.1d
 			y: 0.0d
-		}
-		{
-			dependencies: ["6179B85AEB84F45E"]
-			icon: {
-				id: "minecraft:compass"
-			}
-			id: "2DA669996281E8AF"
-			rewards: [{
-				id: "65977E2C5CD0C4A9"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [{
-				id: "51A66B14406F25B5"
-				type: "checkmark"
-			}]
-			x: -4.6d
-			y: -2.7d
-		}
-		{
-			dependencies: ["6179B85AEB84F45E"]
-			icon: {
-				id: "minecraft:book"
-			}
-			id: "25A3052497B0308F"
-			rewards: [{
-				id: "2BC87B53CA39887A"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [{
-				id: "3D28947E8013C171"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: -5.4d
-		}
-		{
-			dependencies: ["6179B85AEB84F45E"]
-			icon: {
-				id: "minecraft:player_head"
-			}
-			id: "00912A1D2DA65E3F"
-			rewards: [{
-				id: "3EA8E1B288D663A9"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [{
-				id: "4126F668FF07E343"
-				type: "checkmark"
-			}]
-			x: 4.6d
-			y: -2.7d
 		}
 		{
 			dependencies: ["6179B85AEB84F45E"]

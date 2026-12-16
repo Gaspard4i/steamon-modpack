@@ -41,6 +41,7 @@
 			y: -3.6d
 		}
 		{
+			can_repeat: true
 			dependencies: ["1150625F3B7A04F6"]
 			icon: {
 				id: "minecraft:chest"
@@ -62,6 +63,7 @@
 			y: -5.2d
 		}
 		{
+			can_repeat: true
 			dependencies: ["1150625F3B7A04F6"]
 			icon: {
 				id: "minecraft:ender_chest"
@@ -83,6 +85,7 @@
 			y: -6.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["1150625F3B7A04F6"]
 			icon: {
 				id: "minecraft:shulker_box"
@@ -119,6 +122,7 @@
 			y: -1.1d
 		}
 		{
+			can_repeat: true
 			dependencies: ["0C48B195126646BE"]
 			icon: {
 				id: "cobblemon:poke_ball"
@@ -140,6 +144,7 @@
 			y: -3.3d
 		}
 		{
+			can_repeat: true
 			dependencies: ["0C48B195126646BE"]
 			icon: {
 				id: "cobblemon:great_ball"
@@ -161,6 +166,7 @@
 			y: -1.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["0C48B195126646BE"]
 			icon: {
 				id: "cobblemon:rare_candy"
@@ -197,6 +203,7 @@
 			y: 2.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["3CD66028979D29E6"]
 			icon: {
 				id: "minecraft:lightning_rod"
@@ -218,6 +225,7 @@
 			y: 3.2d
 		}
 		{
+			can_repeat: true
 			dependencies: ["3CD66028979D29E6"]
 			icon: {
 				id: "minecraft:redstone_block"
@@ -239,6 +247,7 @@
 			y: 4.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["3CD66028979D29E6"]
 			icon: {
 				id: "minecraft:end_crystal"
@@ -275,6 +284,7 @@
 			y: 2.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["154E163A7D114311"]
 			icon: {
 				id: "minecraft:iron_sword"
@@ -296,6 +306,7 @@
 			y: 5.3d
 		}
 		{
+			can_repeat: true
 			dependencies: ["154E163A7D114311"]
 			icon: {
 				id: "minecraft:diamond_sword"
@@ -317,6 +328,7 @@
 			y: 4.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["154E163A7D114311"]
 			icon: {
 				id: "minecraft:netherite_sword"
@@ -353,6 +365,7 @@
 			y: -1.1d
 		}
 		{
+			can_repeat: true
 			dependencies: ["354C860B7B2397D0"]
 			icon: {
 				id: "minecraft:amethyst_shard"
@@ -374,6 +387,7 @@
 			y: 0.1d
 		}
 		{
+			can_repeat: true
 			dependencies: ["354C860B7B2397D0"]
 			icon: {
 				id: "minecraft:amethyst_block"
@@ -395,6 +409,7 @@
 			y: -1.9d
 		}
 		{
+			can_repeat: true
 			dependencies: ["354C860B7B2397D0"]
 			icon: {
 				id: "minecraft:echo_shard"

@@ -1,0 +1,70 @@
+{
+	id: "6780792D20F799A5"
+	loot_size: 1
+	order_index: 123
+	rewards: [
+		{
+			count: 4
+			id: "1430B6F48FC2ABEF"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "222E67C4F29CDB3F"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "48D85735813B244D"
+			item: {
+				count: 1
+				id: "cobblemon:scroll_of_waters"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "4D727B154E5B3F9D"
+			item: {
+				count: 1
+				id: "cobblemon:cover_fossil"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "3879B9AD148B20D1"
+			item: {
+				count: 1
+				id: "cobblemon:fossilized_dino"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "798BA06D3E2AAFD7"
+			item: {
+				count: 1
+				id: "cobblemon:helix_fossil"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "5484C1F812BEDC1D"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

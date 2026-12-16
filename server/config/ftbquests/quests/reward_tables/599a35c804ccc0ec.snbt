@@ -1,0 +1,88 @@
+{
+	id: "599A35C804CCC0EC"
+	loot_size: 1
+	order_index: 125
+	rewards: [
+		{
+			count: 4
+			id: "755201F7D4BC0408"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "274E2F2B65211B89"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "638AF7222D80142C"
+			item: {
+				count: 1
+				id: "cobblemon:pp_max"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "72F6198DF62077E4"
+			item: {
+				count: 1
+				id: "cobblemon:full_restore"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "30A7BDFC53D0F97A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "78D9BC1AA77707E6"
+			item: {
+				count: 1
+				id: "cobblemon:bold_mint"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "3DD2E41624D365FC"
+			item: {
+				count: 1
+				id: "cobblemon:hasty_mint"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "0E7D8523B2BDFA0A"
+			item: {
+				count: 1
+				id: "cobblemon:mild_mint"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "209A6D3C56EFBED8"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

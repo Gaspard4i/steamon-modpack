@@ -1,0 +1,115 @@
+{
+	id: "0C1D8F52490F067B"
+	loot_size: 1
+	order_index: 149
+	rewards: [
+		{
+			count: 8
+			id: "47448A9F18ECE380"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "79A74ED8CE447A31"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "02D7B71D9B3AE449"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "073DDB36DCE90BBA"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "6BB087120F2AA42D"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "0C66FC97556BD16C"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "02B692A8CD28991F"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "50E649CDC4ACD6CA"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "18F67C354CD09D74"
+			item: {
+				count: 1
+				id: "cobblemonarmory:cobblemon_smithing_upgrade"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "7CA373E6D3580B1B"
+			item: {
+				count: 1
+				id: "cobblemonarmory:starmie_pieces"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "3CDC2DF30A6C65EE"
+			item: {
+				count: 1
+				id: "cobblemonarmory:tinkaton_handle_piece"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "543725640503B8EB"
+			item: {
+				count: 1
+				id: "cobblemonarmory:decidueye_feathers"
+			}
+			weight: 8.0f
+		}
+	]
+}

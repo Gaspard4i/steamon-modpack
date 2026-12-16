@@ -4,80 +4,8 @@
 	}
 	id: "4919A71331E9A41E"
 	loot_size: 1
-	order_index: 96
+	order_index: 83
 	rewards: [
-		{
-			count: 2
-			id: "062C2CB7C791B5C8"
-			item: {
-				count: 1
-				id: "cobblemonarmory:eevee_armor_helmet"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "27B978FE7D5D7235"
-			item: {
-				count: 1
-				id: "cobblemonarmory:jolteon_armor_leggings"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "4701BAF5D36CC114"
-			item: {
-				count: 1
-				id: "cobblemonarmory:umbreon_armor_chestplate"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "340BA52A176A77F4"
-			item: {
-				count: 1
-				id: "cobblemonarmory:glaceon_armor_boots"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "0A0163CE0254EB1E"
-			item: {
-				count: 1
-				id: "cobblemonarmory:torterra_armor_leggings"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "5D2E1CCFF32E2E23"
-			item: {
-				count: 1
-				id: "cobblemonarmory:ceruledge_armor_helmet"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "2F41883DF09B64D8"
-			item: {
-				count: 1
-				id: "cobblemonarmory:haxorus_armor_boots"
-			}
-			weight: 16.0f
-		}
-		{
-			count: 2
-			id: "0F4790D397AD498E"
-			item: {
-				count: 1
-				id: "cobblemonarmory:starmie_sword"
-			}
-			weight: 16.0f
-		}
 		{
 			count: 4
 			id: "0EA266EF7D5A6CBA"
@@ -85,7 +13,7 @@
 				count: 1
 				id: "cobblemon:great_ball"
 			}
-			weight: 10.0f
+			weight: 14.0f
 		}
 		{
 			count: 3
@@ -94,7 +22,7 @@
 				count: 1
 				id: "cobblemon:super_potion"
 			}
-			weight: 10.0f
+			weight: 14.0f
 		}
 		{
 			count: 2
@@ -103,7 +31,7 @@
 				count: 1
 				id: "cobblemon:exp_candy_m"
 			}
-			weight: 10.0f
+			weight: 14.0f
 		}
 		{
 			id: "73B28305D83022C6"
@@ -111,7 +39,7 @@
 				count: 1
 				id: "cobblemon:revive"
 			}
-			weight: 10.0f
+			weight: 14.0f
 		}
 		{
 			count: 8
@@ -120,7 +48,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 6
@@ -129,7 +57,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 6
@@ -138,7 +66,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 8
@@ -147,7 +75,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 8
@@ -156,7 +84,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 6
@@ -165,7 +93,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 10.5f
 		}
 		{
 			count: 4
@@ -174,7 +102,7 @@
 				count: 1
 				id: "minecraft:stick"
 			}
-			weight: 9.0f
+			weight: 6.0f
 		}
 		{
 			count: 16
@@ -183,7 +111,7 @@
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			weight: 9.0f
+			weight: 6.0f
 		}
 		{
 			id: "05E3B68E686C9520"
@@ -191,7 +119,134 @@
 				count: 1
 				id: "minecraft:dead_bush"
 			}
+			weight: 6.0f
+		}
+		{
+			count: 8
+			id: "6CA2C1E9E5F9CEA6"
+			item: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
 			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "63FBE4564D572D7B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 12
+			id: "1A5F56086BF38DAF"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "38FF48D9820E10EB"
+			item: {
+				count: 1
+				id: "minecraft:cookie"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "68C48D7CC91CD516"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "622E8F16FB18F52E"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 3
+			id: "14F3744C135E92F2"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 4.5f
+		}
+		{
+			id: "0446DD37666F6688"
+			item: {
+				count: 1
+				id: "cobblemonarmory:eevee_armor_helmet"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "06CD7721BC689742"
+			item: {
+				count: 1
+				id: "cobblemonarmory:jolteon_armor_leggings"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "21346B45DB1CF9B9"
+			item: {
+				count: 1
+				id: "cobblemonarmory:umbreon_armor_chestplate"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "6F84D096B21A4E01"
+			item: {
+				count: 1
+				id: "cobblemonarmory:glaceon_armor_boots"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "391D42B62B665927"
+			item: {
+				count: 1
+				id: "cobblemonarmory:torterra_armor_leggings"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "4E36E20DA2B776D9"
+			item: {
+				count: 1
+				id: "cobblemonarmory:ceruledge_armor_helmet"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "46A1DA06AD718EED"
+			item: {
+				count: 1
+				id: "cobblemonarmory:haxorus_armor_boots"
+			}
+			weight: 23.0f
+		}
+		{
+			id: "38A33D436C1FF51D"
+			item: {
+				count: 1
+				id: "cobblemonarmory:starmie_sword"
+			}
+			weight: 23.0f
 		}
 	]
 }

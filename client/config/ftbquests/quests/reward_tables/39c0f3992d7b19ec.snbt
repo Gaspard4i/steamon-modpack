@@ -4,7 +4,7 @@
 	}
 	id: "39C0F3992D7B19EC"
 	loot_size: 1
-	order_index: 44
+	order_index: 32
 	rewards: [
 		{
 			count: 3
@@ -175,6 +175,69 @@
 				id: "minecraft:stick"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "014D92654A6CC814"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "1CAAFF76459AD953"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "2594F2DF45810164"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "34A74C18B699F7FA"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "603CB5E285F45A28"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "4F3A3A5706CFDDC5"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "649FDD11732FEA77"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
 		}
 	]
 }

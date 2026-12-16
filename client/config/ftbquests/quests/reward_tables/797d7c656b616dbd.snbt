@@ -1,0 +1,115 @@
+{
+	id: "797D7C656B616DBD"
+	loot_size: 1
+	order_index: 141
+	rewards: [
+		{
+			count: 8
+			id: "628934067783EE64"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "28FE44C3F0893F8D"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "79A4188362713D13"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "36B75EC073C1E565"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "099C9B15E58FABD3"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "725932B3E075CA25"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "33F70B549CFF961F"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "604CC2DAC039AE8C"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "264A9CDE62AC8BF5"
+			item: {
+				count: 1
+				id: "create:copper_casing"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "001964BC924065E2"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "778509FF43B1C5E7"
+			item: {
+				count: 1
+				id: "create:mechanical_pump"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "351E1D60FE5FB3A1"
+			item: {
+				count: 1
+				id: "create:fluid_tank"
+			}
+			weight: 8.0f
+		}
+	]
+}

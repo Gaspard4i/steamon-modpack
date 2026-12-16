@@ -4,7 +4,7 @@
 	}
 	id: "2E48F2855F36411C"
 	loot_size: 1
-	order_index: 118
+	order_index: 102
 	rewards: [
 		{
 			id: "7907572AB2EF1854"
@@ -183,6 +183,69 @@
 				id: "minecraft:dead_bush"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "0AE1B9362475190E"
+			item: {
+				count: 1
+				id: "cobblemon:chesto_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "25EB0D328CB90AE9"
+			item: {
+				count: 1
+				id: "cobblemon:awakening"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "281DCB7BECC930B0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "7C082EC4D1EFB6DD"
+			item: {
+				count: 1
+				id: "cobblemon:pecha_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "7C2A2918D620989D"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "31AB833036988D27"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "3FF7F4B1BC2A79EA"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
 		}
 	]
 }

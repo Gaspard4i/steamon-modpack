@@ -4,7 +4,7 @@
 	}
 	id: "7DB2D3EBB29E1997"
 	loot_size: 1
-	order_index: 14
+	order_index: 3
 	rewards: [
 		{
 			count: 6
@@ -147,6 +147,119 @@
 				id: "minecraft:bone"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "2E9B3336CDA22B72"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "4491E2C256679603"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "4F942D7619CE77D9"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "41EC2AC457EF4CAD"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "15F8F8C31350AC27"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "61575633178935D0"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "3F65D81875A34CE0"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "625C2A98989C5F1B"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xl"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "2026F3EFDB895C11"
+			item: {
+				count: 1
+				id: "cobblemon:ability_capsule"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "77EFB5548F8EE724"
+			item: {
+				count: 1
+				id: "cobblemon:max_revive"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "030B871B9AA5FA68"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.5f
+		}
+		{
+			id: "288069D162CCF2FD"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.5f
+		}
+		{
+			id: "69925329DE52F3F6"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.5f
 		}
 	]
 }

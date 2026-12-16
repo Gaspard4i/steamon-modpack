@@ -4,7 +4,7 @@
 	}
 	id: "274D4AFF15F27763"
 	loot_size: 1
-	order_index: 16
+	order_index: 5
 	rewards: [
 		{
 			id: "723BDB3A2985145C"
@@ -140,6 +140,150 @@
 			item: {
 				count: 1
 				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "47CC3E97657B92EF"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "27234E0EE81044A0"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6BEE967DF3E0F1A5"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "64963C59F13D6359"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "2A2833A2A1EC41AB"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "6B0DA1B6B111C0EA"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "59EEAE91605913AF"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "22F3F6B2DCAC1354"
+			item: {
+				count: 1
+				id: "cobblemon:lucky_egg"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "35E8E8560178EDF5"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "2EF9C95A9111240A"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "75526532AE92DF1F"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "37DBE56A0C020B95"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "4FD8685D73744F95"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "08AD2C8A219488B6"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "12B73D348C055F46"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "1DC77957CA409C02"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "3315820514D3C29C"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
 			}
 			weight: 9.0f
 		}

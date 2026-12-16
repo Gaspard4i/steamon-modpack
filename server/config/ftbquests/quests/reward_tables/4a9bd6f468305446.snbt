@@ -4,7 +4,7 @@
 	}
 	id: "4A9BD6F468305446"
 	loot_size: 1
-	order_index: 46
+	order_index: 34
 	rewards: [
 		{
 			count: 2
@@ -185,6 +185,68 @@
 				id: "minecraft:flint"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "7BB590F00BF848CB"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xs"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "1F76DB5A793C8E2F"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "3600A7DCAF8FD21A"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "45C4F0734359E811"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "2962616C07C536F4"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "72FFECE09F7A3DDE"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "065177B8870F0582"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 7.0f
 		}
 	]
 }

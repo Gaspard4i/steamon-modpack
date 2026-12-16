@@ -31,12 +31,12 @@
 					}
 					type: "item"
 				}
-			
 				{
 					id: "2358A50328A5BBBB"
-					table_id: 6BFBB365AF565ACCL
+					table_id: 1957913109501104256L
 					type: "random"
-				}]
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
@@ -50,20 +50,22 @@
 		{
 			dependencies: ["69D9DBDF8BBF6199"]
 			id: "44A905FBC5D5195C"
-			rewards: [{
-				count: 5
-				id: "31A2926E14F60B9F"
-				item: {
-					count: 1
-					id: "numismatics:spur"
+			rewards: [
+				{
+					count: 5
+					id: "31A2926E14F60B9F"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
 				}
-				type: "item"
-			}
 				{
 					id: "50ABF49C8783B40F"
-					table_id: 6BFBB365AF565ACCL
+					table_id: 1957913109501104256L
 					type: "random"
-				}]
+				}
+			]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{
@@ -78,20 +80,22 @@
 		{
 			dependencies: ["14E073892B327473"]
 			id: "7D25C9ADEAA30EE2"
-			rewards: [{
-				count: 3
-				id: "54273666226F8709"
-				item: {
-					count: 1
-					id: "numismatics:spur"
+			rewards: [
+				{
+					count: 3
+					id: "54273666226F8709"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
 				}
-				type: "item"
-			}
 				{
 					id: "08DFF64829BED62F"
-					table_id: 6BFBB365AF565ACCL
+					table_id: 1957913109501104256L
 					type: "random"
-				}]
+				}
+			]
 			tasks: [{
 				id: "4AA99F147C43E441"
 				structure: "minecraft:end_city"
@@ -143,7 +147,7 @@
 				}
 				{
 					id: "6FE29B0C2030DE02"
-					table_id: 2637162325257072229L
+					table_id: 1957913109501104256L
 					type: "random"
 				}
 			]
@@ -159,7 +163,7 @@
 			id: "668C2873761E2A38"
 			rewards: [{
 				id: "10ABA279DC2751D2"
-				table_id: 7781010030527404748L
+				table_id: 1333917619646767125L
 				type: "random"
 			}]
 			size: 1.0d
@@ -217,7 +221,7 @@
 			id: "4CB891271B240E21"
 			rewards: [{
 				id: "33F1E56B15907D86"
-				table_id: 2637162325257072229L
+				table_id: 1957913109501104256L
 				type: "random"
 			}]
 			size: 1.0d
@@ -240,7 +244,7 @@
 				}
 				{
 					id: "19A9DD1EB39BA8CE"
-					table_id: 2637162325257072229L
+					table_id: 1957913109501104256L
 					type: "random"
 				}
 			]
@@ -320,7 +324,7 @@
 			id: "229F8CC382461683"
 			rewards: [{
 				id: "6CFEA5D0A10EDDE8"
-				table_id: 2637162325257072229L
+				table_id: 1957913109501104256L
 				type: "random"
 			}]
 			size: 1.0d
@@ -376,6 +380,121 @@
 			}]
 			x: 7.7d
 			y: 0.0d
+		}
+		{
+			id: "1E40D2D044D35123"
+			rewards: [
+				{
+					id: "2F97D14996D04E67"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4C880ED3068B4376"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2438144212FA7DEC"
+				structure: "steamon_wilds:ae2/certus_geode"
+				type: "structure"
+			}]
+			x: -4.8d
+			y: 11.6d
+		}
+		{
+			id: "46626511E38594F9"
+			rewards: [
+				{
+					id: "601C1E3731C537DE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "20859C6F009B5C8E"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "0564BB5AA2A51218"
+				structure: "steamon_wilds:mega_showdown/mega_site"
+				type: "structure"
+			}]
+			x: -1.6d
+			y: 11.6d
+		}
+		{
+			id: "15457C4C7ED466DA"
+			rewards: [
+				{
+					id: "27A40ABEF59A9320"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4853A578882BC6B8"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "5C8A890797BC5335"
+				structure: "steamon_wilds:mega_showdown/megaroid"
+				type: "structure"
+			}]
+			x: 1.6d
+			y: 11.6d
+		}
+		{
+			id: "1466EBCE69A68379"
+			rewards: [
+				{
+					id: "4DF132D998F97571"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "477ED5A29C871D00"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4D6972772FE47E26"
+				structure: "steamon_wilds:mega_showdown/meteorite"
+				type: "structure"
+			}]
+			x: 4.8d
+			y: 11.6d
+		}
+		{
+			id: "31977CD8FB98E34F"
+			rewards: [
+				{
+					id: "1228D34F54B665FB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "128D64498F008980"
+					table_id: 1957913109501104256L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3D07C5850B7CA93B"
+				structure: "steamon_wilds:molten_vents/reach"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 13.8d
 		}
 	]
 }

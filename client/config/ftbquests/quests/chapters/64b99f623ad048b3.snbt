@@ -49,8 +49,8 @@
 				id: "522FCA723978BA9A"
 				type: "checkmark"
 			}]
-			x: 24.0d
-			y: 15.2d
+			x: 18.8d
+			y: 22.6d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -69,8 +69,8 @@
 				id: "4A9286D606B0ADDD"
 				type: "checkmark"
 			}]
-			x: -14.5d
-			y: 12.1d
+			x: -22.2d
+			y: 14.7d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -89,8 +89,8 @@
 				id: "47EA31E6EAD1BED7"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: 21.6d
+			x: -31.2d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -109,15 +109,15 @@
 				id: "7FF53E4AC9347206"
 				type: "checkmark"
 			}]
-			x: 14.5d
-			y: 12.1d
+			x: 5.1d
+			y: 4.9d
 		}
 		{
 			dependencies: ["7316B069C9A2F011"]
 			id: "6968BA6B52DC8180"
 			rewards: [{
 				id: "60484A303352BA4E"
-				table_id: 4894933338235051314L
+				table_id: 765891219286370285L
 				type: "random"
 			}]
 			tasks: [{
@@ -125,15 +125,15 @@
 				item: { count: 1, id: "mega_showdown:z_ring" }
 				type: "item"
 			}]
-			x: 23.0d
-			y: 13.5d
+			x: 17.9d
+			y: 24.8d
 		}
 		{
 			dependencies: ["7316B069C9A2F011"]
 			id: "4519819E04636B09"
 			rewards: [{
 				id: "1B7ED9FD30E446FE"
-				table_id: 4894933338235051314L
+				table_id: 765891219286370285L
 				type: "random"
 			}]
 			tasks: [{
@@ -141,8 +141,8 @@
 				item: { count: 1, id: "mega_showdown:omni_ring" }
 				type: "item"
 			}]
-			x: 25.0d
-			y: 13.5d
+			x: 19.7d
+			y: 24.8d
 		}
 		{
 			dependencies: ["7316B069C9A2F011"]
@@ -157,8 +157,8 @@
 				item: { count: 1, id: "mega_showdown:blank_z" }
 				type: "item"
 			}]
-			x: 25.9d
-			y: 15.2d
+			x: 17.9d
+			y: 26.5d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -173,8 +173,8 @@
 				item: { count: 1, id: "mega_showdown:buginium_z" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 10.2d
+			x: -29.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -189,8 +189,8 @@
 				item: { count: 1, id: "mega_showdown:darkinium_z" }
 				type: "item"
 			}]
-			x: -12.6d
-			y: 12.1d
+			x: -27.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -205,8 +205,8 @@
 				item: { count: 1, id: "mega_showdown:dragonium_z" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 14.0d
+			x: -25.7d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -221,8 +221,8 @@
 				item: { count: 1, id: "mega_showdown:electrium_z" }
 				type: "item"
 			}]
-			x: -16.4d
-			y: 12.1d
+			x: -24.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -237,8 +237,8 @@
 				item: { count: 1, id: "mega_showdown:fairium_z" }
 				type: "item"
 			}]
-			x: -16.4d
-			y: 10.2d
+			x: -22.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -253,8 +253,8 @@
 				item: { count: 1, id: "mega_showdown:fightinium_z" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 8.2d
+			x: -20.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -269,8 +269,8 @@
 				item: { count: 1, id: "mega_showdown:firium_z" }
 				type: "item"
 			}]
-			x: -12.6d
-			y: 10.2d
+			x: -18.7d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -285,8 +285,8 @@
 				item: { count: 1, id: "mega_showdown:flyinium_z" }
 				type: "item"
 			}]
-			x: -10.6d
-			y: 12.1d
+			x: -17.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -301,8 +301,8 @@
 				item: { count: 1, id: "mega_showdown:ghostium_z" }
 				type: "item"
 			}]
-			x: -12.6d
-			y: 14.0d
+			x: -15.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -317,8 +317,8 @@
 				item: { count: 1, id: "mega_showdown:grassium_z" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 16.0d
+			x: -29.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -333,8 +333,8 @@
 				item: { count: 1, id: "mega_showdown:groundium_z" }
 				type: "item"
 			}]
-			x: -16.4d
-			y: 14.0d
+			x: -27.5d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -349,8 +349,8 @@
 				item: { count: 1, id: "mega_showdown:icium_z" }
 				type: "item"
 			}]
-			x: -18.4d
-			y: 12.1d
+			x: -25.7d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -365,8 +365,8 @@
 				item: { count: 1, id: "mega_showdown:normalium_z" }
 				type: "item"
 			}]
-			x: -18.4d
-			y: 10.2d
+			x: -24.0d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -381,8 +381,8 @@
 				item: { count: 1, id: "mega_showdown:poisonium_z" }
 				type: "item"
 			}]
-			x: -16.4d
-			y: 8.2d
+			x: -22.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -397,8 +397,8 @@
 				item: { count: 1, id: "mega_showdown:psychium_z" }
 				type: "item"
 			}]
-			x: -14.5d
-			y: 6.2d
+			x: -20.5d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -413,8 +413,8 @@
 				item: { count: 1, id: "mega_showdown:rockium_z" }
 				type: "item"
 			}]
-			x: -12.6d
-			y: 8.2d
+			x: -18.7d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -429,8 +429,8 @@
 				item: { count: 1, id: "mega_showdown:steelium_z" }
 				type: "item"
 			}]
-			x: -10.6d
-			y: 10.2d
+			x: -17.0d
+			y: 18.8d
 		}
 		{
 			dependencies: ["0078A5293F48BB0D"]
@@ -445,8 +445,8 @@
 				item: { count: 1, id: "mega_showdown:waterium_z" }
 				type: "item"
 			}]
-			x: -8.7d
-			y: 12.1d
+			x: -15.2d
+			y: 18.8d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -473,8 +473,8 @@
 				item: { count: 1, id: "mega_showdown:absolite_z" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 19.4d
+			x: -28.8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -489,8 +489,8 @@
 				item: { count: 1, id: "mega_showdown:garchompite_z" }
 				type: "item"
 			}]
-			x: 8.4d
-			y: 20.5d
+			x: -27.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -505,8 +505,8 @@
 				item: { count: 1, id: "mega_showdown:lucarionite_z" }
 				type: "item"
 			}]
-			x: 8.4d
-			y: 22.8d
+			x: -25.3d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -521,8 +521,8 @@
 				item: { count: 1, id: "mega_showdown:aloraichium_z" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 23.8d
+			x: -23.6d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -537,8 +537,8 @@
 				item: { count: 1, id: "mega_showdown:decidium_z" }
 				type: "item"
 			}]
-			x: 4.6d
-			y: 22.8d
+			x: -21.8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -553,8 +553,8 @@
 				item: { count: 1, id: "mega_showdown:eevium_z" }
 				type: "item"
 			}]
-			x: 4.6d
-			y: 20.5d
+			x: -20.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -569,8 +569,8 @@
 				item: { count: 1, id: "mega_showdown:incinium_z" }
 				type: "item"
 			}]
-			x: 7.8d
-			y: 17.4d
+			x: -18.3d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -585,8 +585,8 @@
 				item: { count: 1, id: "mega_showdown:kommonium_z" }
 				type: "item"
 			}]
-			x: 10.4d
-			y: 19.6d
+			x: -16.6d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -601,8 +601,8 @@
 				item: { count: 1, id: "mega_showdown:lycanium_z" }
 				type: "item"
 			}]
-			x: 10.7d
-			y: 23.0d
+			x: -14.8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -617,8 +617,8 @@
 				item: { count: 1, id: "mega_showdown:mimikium_z" }
 				type: "item"
 			}]
-			x: 8.6d
-			y: 25.5d
+			x: -13.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -633,8 +633,8 @@
 				item: { count: 1, id: "mega_showdown:pikanium_z" }
 				type: "item"
 			}]
-			x: 5.2d
-			y: 25.9d
+			x: -11.3d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -649,8 +649,8 @@
 				item: { count: 1, id: "mega_showdown:pikashunium_z" }
 				type: "item"
 			}]
-			x: 2.6d
-			y: 23.7d
+			x: -9.6d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -665,8 +665,8 @@
 				item: { count: 1, id: "mega_showdown:primarium_z" }
 				type: "item"
 			}]
-			x: 2.3d
-			y: 20.3d
+			x: -7.8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65A0D53127D35A6C"]
@@ -681,8 +681,8 @@
 				item: { count: 1, id: "mega_showdown:snorlium_z" }
 				type: "item"
 			}]
-			x: 4.4d
-			y: 17.8d
+			x: -6.1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -709,8 +709,8 @@
 				item: { count: 1, id: "mega_showdown:tera_orb" }
 				type: "item"
 			}]
-			x: 13.4d
-			y: 10.2d
+			x: -2.8d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -725,8 +725,8 @@
 				item: { count: 1, id: "mega_showdown:tera_pouch_white" }
 				type: "item"
 			}]
-			x: 15.6d
-			y: 10.2d
+			x: -1.0d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -755,8 +755,8 @@
 				item: { count: 1, id: "mega_showdown:bug_tera_shard" }
 				type: "item"
 			}]
-			x: 16.7d
-			y: 12.1d
+			x: 0.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -771,8 +771,8 @@
 				item: { count: 1, id: "mega_showdown:dark_tera_shard" }
 				type: "item"
 			}]
-			x: 15.6d
-			y: 14.0d
+			x: 2.5d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -787,8 +787,8 @@
 				item: { count: 1, id: "mega_showdown:dragon_tera_shard" }
 				type: "item"
 			}]
-			x: 13.4d
-			y: 14.0d
+			x: 4.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -803,8 +803,8 @@
 				item: { count: 1, id: "mega_showdown:electric_tera_shard" }
 				type: "item"
 			}]
-			x: 12.3d
-			y: 12.1d
+			x: 6.0d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -819,8 +819,8 @@
 				item: { count: 1, id: "mega_showdown:fairy_tera_shard" }
 				type: "item"
 			}]
-			x: 11.2d
-			y: 10.2d
+			x: 7.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -835,8 +835,8 @@
 				item: { count: 1, id: "mega_showdown:fighting_tera_shard" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 8.3d
+			x: 9.5d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -851,8 +851,8 @@
 				item: { count: 1, id: "mega_showdown:fire_tera_shard" }
 				type: "item"
 			}]
-			x: 17.8d
-			y: 10.2d
+			x: 11.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -867,8 +867,8 @@
 				item: { count: 1, id: "mega_showdown:flying_tera_shard" }
 				type: "item"
 			}]
-			x: 17.8d
-			y: 14.0d
+			x: 13.0d
+			y: 7.2d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -883,8 +883,8 @@
 				item: { count: 1, id: "mega_showdown:ghost_tera_shard" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 15.9d
+			x: -2.8d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -899,8 +899,8 @@
 				item: { count: 1, id: "mega_showdown:grass_tera_shard" }
 				type: "item"
 			}]
-			x: 11.2d
-			y: 14.0d
+			x: -1.0d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -915,8 +915,8 @@
 				item: { count: 1, id: "mega_showdown:ground_tera_shard" }
 				type: "item"
 			}]
-			x: 12.3d
-			y: 8.3d
+			x: 0.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -931,8 +931,8 @@
 				item: { count: 1, id: "mega_showdown:ice_tera_shard" }
 				type: "item"
 			}]
-			x: 16.7d
-			y: 8.3d
+			x: 2.5d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -947,8 +947,8 @@
 				item: { count: 1, id: "mega_showdown:normal_tera_shard" }
 				type: "item"
 			}]
-			x: 18.9d
-			y: 12.1d
+			x: 4.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -963,8 +963,8 @@
 				item: { count: 1, id: "mega_showdown:poison_tera_shard" }
 				type: "item"
 			}]
-			x: 16.7d
-			y: 15.9d
+			x: 6.0d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -979,8 +979,8 @@
 				item: { count: 1, id: "mega_showdown:psychic_tera_shard" }
 				type: "item"
 			}]
-			x: 12.3d
-			y: 15.9d
+			x: 7.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
@@ -995,15 +995,15 @@
 				item: { count: 1, id: "mega_showdown:rock_tera_shard" }
 				type: "item"
 			}]
-			x: 10.1d
-			y: 12.1d
+			x: 9.5d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
 			id: "15F9221EB9D00853"
 			rewards: [{
 				id: "1A006D13E4DCC713"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1011,15 +1011,15 @@
 				item: { count: 1, id: "mega_showdown:steel_tera_shard" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 10.2d
+			x: 11.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
 			id: "4BF326D439B0C7A1"
 			rewards: [{
 				id: "0BB8810232B4E268"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1027,15 +1027,15 @@
 				item: { count: 1, id: "mega_showdown:stellar_tera_shard" }
 				type: "item"
 			}]
-			x: 10.1d
-			y: 8.3d
+			x: 13.0d
+			y: 8.9d
 		}
 		{
 			dependencies: ["78C8FD27CE74A1E6"]
 			id: "1FBB6F1B5BC167BE"
 			rewards: [{
 				id: "26B8ABCCAB286496"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1043,8 +1043,8 @@
 				item: { count: 1, id: "mega_showdown:water_tera_shard" }
 				type: "item"
 			}]
-			x: 13.4d
-			y: 6.4d
+			x: -2.8d
+			y: 10.7d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -1063,8 +1063,8 @@
 				id: "1FFCBBDDB615C55F"
 				type: "checkmark"
 			}]
-			x: -5.0d
-			y: 22.7d
+			x: 8.5d
+			y: 14.7d
 		}
 		{
 			dependencies: [
@@ -1084,7 +1084,7 @@
 				}
 				{
 					id: "3A97515E3640AC16"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1094,8 +1094,8 @@
 				item: { count: 1, id: "mega_showdown:mega_stone" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 20.5d
+			x: 2.4d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1105,7 +1105,7 @@
 			id: "272E0088AC0939D6"
 			rewards: [{
 				id: "1187C2B08BAE7576"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1113,8 +1113,8 @@
 				item: { count: 1, id: "mega_showdown:keystone" }
 				type: "item"
 			}]
-			x: -2.8d
-			y: 22.7d
+			x: 4.1d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1124,7 +1124,7 @@
 			id: "3DC20F5522764BC4"
 			rewards: [{
 				id: "6BE9E5B0362D4161"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1132,8 +1132,8 @@
 				item: { count: 1, id: "mega_showdown:mega_bracelet" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 24.9d
+			x: 5.9d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1143,7 +1143,7 @@
 			id: "660D15678F0CC9BF"
 			rewards: [{
 				id: "099B85E0A318F82B"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1151,8 +1151,8 @@
 				item: { count: 1, id: "mega_showdown:mega_ring" }
 				type: "item"
 			}]
-			x: -7.2d
-			y: 22.7d
+			x: 7.6d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1162,7 +1162,7 @@
 			id: "2353F2995DB5EFE8"
 			rewards: [{
 				id: "049568585ACFDFCA"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1170,8 +1170,8 @@
 				item: { count: 1, id: "mega_showdown:brendan_mega_cuff" }
 				type: "item"
 			}]
-			x: -7.2d
-			y: 20.5d
+			x: 9.4d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1181,7 +1181,7 @@
 			id: "185F839A6C35CAC6"
 			rewards: [{
 				id: "718646A0EC952F15"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1189,8 +1189,8 @@
 				item: { count: 1, id: "mega_showdown:lysandre_ring" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 18.3d
+			x: 11.1d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1200,7 +1200,7 @@
 			id: "754A2996DC3F6793"
 			rewards: [{
 				id: "28781F08386C11F9"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1208,8 +1208,8 @@
 				item: { count: 1, id: "mega_showdown:maxie_glasses" }
 				type: "item"
 			}]
-			x: -2.8d
-			y: 20.5d
+			x: 12.9d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1219,7 +1219,7 @@
 			id: "54B40876C52F7999"
 			rewards: [{
 				id: "0D7BF12A499E9782"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1227,8 +1227,8 @@
 				item: { count: 1, id: "mega_showdown:lisia_mega_tiara" }
 				type: "item"
 			}]
-			x: -0.6d
-			y: 22.7d
+			x: 14.6d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -1238,7 +1238,7 @@
 			id: "0F78114CD4F5D695"
 			rewards: [{
 				id: "6621412E4CA06C0F"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1246,8 +1246,8 @@
 				item: { count: 1, id: "mega_showdown:diantha_mega_charm" }
 				type: "item"
 			}]
-			x: -2.8d
-			y: 24.9d
+			x: 2.4d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -1257,7 +1257,7 @@
 			id: "394808C787D739D5"
 			rewards: [{
 				id: "392D885FE8236D27"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1265,8 +1265,8 @@
 				item: { count: 1, id: "mega_showdown:zinnia_mega_anklet" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 27.1d
+			x: 4.1d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -1276,7 +1276,7 @@
 			id: "0E7369E66FFF941B"
 			rewards: [{
 				id: "791A4E431001BA11"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1284,8 +1284,8 @@
 				item: { count: 1, id: "mega_showdown:korrina_glove" }
 				type: "item"
 			}]
-			x: -7.2d
-			y: 24.9d
+			x: 5.9d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -1295,7 +1295,7 @@
 			id: "0FFE24F4C94E85B9"
 			rewards: [{
 				id: "4799D081EB65AC35"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1303,8 +1303,8 @@
 				item: { count: 1, id: "mega_showdown:archie_anchor" }
 				type: "item"
 			}]
-			x: -9.4d
-			y: 22.7d
+			x: 7.6d
+			y: 18.8d
 		}
 		{
 			dependencies: [
@@ -1314,7 +1314,7 @@
 			id: "0D02173F0BCA3428"
 			rewards: [{
 				id: "7241977AA18730BA"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1322,8 +1322,8 @@
 				item: { count: 1, id: "mega_showdown:may_bracelet" }
 				type: "item"
 			}]
-			x: -9.4d
-			y: 20.5d
+			x: 9.4d
+			y: 18.8d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -1342,8 +1342,8 @@
 				id: "2540EE131FA2D8D8"
 				type: "checkmark"
 			}]
-			x: -16.5d
-			y: 24.6d
+			x: -6.4d
+			y: 14.0d
 		}
 		{
 			dependencies: [
@@ -1366,7 +1366,7 @@
 				}
 				{
 					id: "5B56EE8F36A19C30"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1375,8 +1375,8 @@
 				item: { count: 1, id: "mega_showdown:abomasite" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 22.4d
+			x: -13.4d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1399,7 +1399,7 @@
 				}
 				{
 					id: "7E0F3090108D493C"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1408,8 +1408,8 @@
 				item: { count: 1, id: "mega_showdown:absolite" }
 				type: "item"
 			}]
-			x: -14.6d
-			y: 23.5d
+			x: -11.7d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1432,7 +1432,7 @@
 				}
 				{
 					id: "58FC576373F4C883"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1441,8 +1441,8 @@
 				item: { count: 1, id: "mega_showdown:aerodactylite" }
 				type: "item"
 			}]
-			x: -14.6d
-			y: 25.8d
+			x: -9.9d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1465,7 +1465,7 @@
 				}
 				{
 					id: "08949A0A71DE9F5A"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1474,8 +1474,8 @@
 				item: { count: 1, id: "mega_showdown:aggronite" }
 				type: "item"
 			}]
-			x: -16.5d
-			y: 26.8d
+			x: -8.2d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1498,7 +1498,7 @@
 				}
 				{
 					id: "0851E5C189A2503B"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1507,8 +1507,8 @@
 				item: { count: 1, id: "mega_showdown:alakazite" }
 				type: "item"
 			}]
-			x: -18.4d
-			y: 25.8d
+			x: -6.4d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1531,7 +1531,7 @@
 				}
 				{
 					id: "0A7890F01E09CDCA"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1540,8 +1540,8 @@
 				item: { count: 1, id: "mega_showdown:altarianite" }
 				type: "item"
 			}]
-			x: -18.4d
-			y: 23.5d
+			x: -4.7d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1564,7 +1564,7 @@
 				}
 				{
 					id: "3A1AD15315301DA0"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1573,8 +1573,8 @@
 				item: { count: 1, id: "mega_showdown:ampharosite" }
 				type: "item"
 			}]
-			x: -15.2d
-			y: 20.4d
+			x: -2.9d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1594,7 +1594,7 @@
 				}
 				{
 					id: "7222A44D72E8B6BE"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1604,8 +1604,8 @@
 				item: { count: 1, id: "mega_showdown:audinite" }
 				type: "item"
 			}]
-			x: -13.3d
-			y: 21.7d
+			x: -1.2d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1615,7 +1615,7 @@
 			id: "62AD6B8E38E6813B"
 			rewards: [{
 				id: "34B3EC3250B74ACE"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1623,8 +1623,8 @@
 				item: { count: 1, id: "mega_showdown:banettite" }
 				type: "item"
 			}]
-			x: -12.2d
-			y: 23.7d
+			x: 0.6d
+			y: 16.3d
 		}
 		{
 			dependencies: [
@@ -1634,7 +1634,7 @@
 			id: "64CFBAEC2573FDA7"
 			rewards: [{
 				id: "3A37AD080A30D500"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1642,8 +1642,8 @@
 				item: { count: 1, id: "mega_showdown:barbaracite" }
 				type: "item"
 			}]
-			x: -12.3d
-			y: 26.0d
+			x: -13.4d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1653,7 +1653,7 @@
 			id: "2208F43BAE35B279"
 			rewards: [{
 				id: "2A285E7CD157F7BB"
-				table_id: 3694809663051129349L
+				table_id: 4894933338235051314L
 				type: "random"
 			}]
 			tasks: [{
@@ -1661,8 +1661,8 @@
 				item: { count: 1, id: "mega_showdown:baxcalibrite" }
 				type: "item"
 			}]
-			x: -13.5d
-			y: 27.9d
+			x: -11.7d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1685,7 +1685,7 @@
 				}
 				{
 					id: "36C1581AEDDB1192"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1694,8 +1694,8 @@
 				item: { count: 1, id: "mega_showdown:beedrillite" }
 				type: "item"
 			}]
-			x: -15.5d
-			y: 28.9d
+			x: -9.9d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1718,7 +1718,7 @@
 				}
 				{
 					id: "56B0FA1E2F18F297"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1727,8 +1727,8 @@
 				item: { count: 1, id: "mega_showdown:blastoisinite" }
 				type: "item"
 			}]
-			x: -17.8d
-			y: 28.9d
+			x: -8.2d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1751,7 +1751,7 @@
 				}
 				{
 					id: "51EF7592768923A6"
-					table_id: 3694809663051129349L
+					table_id: 4894933338235051314L
 					type: "random"
 				}
 			]
@@ -1760,8 +1760,8 @@
 				item: { count: 1, id: "mega_showdown:blazikenite" }
 				type: "item"
 			}]
-			x: -19.7d
-			y: 27.6d
+			x: -6.4d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1779,8 +1779,8 @@
 				item: { count: 1, id: "mega_showdown:cameruptite" }
 				type: "item"
 			}]
-			x: -20.8d
-			y: 25.6d
+			x: -4.7d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1798,8 +1798,8 @@
 				item: { count: 1, id: "mega_showdown:chandelurite" }
 				type: "item"
 			}]
-			x: -20.7d
-			y: 23.3d
+			x: -2.9d
+			y: 18.1d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -1818,8 +1818,8 @@
 				id: "5A7CCD4C1F809957"
 				type: "checkmark"
 			}]
-			x: 25.5d
-			y: 7.2d
+			x: 23.1d
+			y: 15.4d
 		}
 		{
 			dependencies: [
@@ -1837,8 +1837,8 @@
 				item: { count: 1, id: "mega_showdown:charizardite_x" }
 				type: "item"
 			}]
-			x: -19.5d
-			y: 21.4d
+			x: -1.2d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1856,8 +1856,8 @@
 				item: { count: 1, id: "mega_showdown:charizardite_y" }
 				type: "item"
 			}]
-			x: -17.5d
-			y: 20.4d
+			x: 0.6d
+			y: 18.1d
 		}
 		{
 			dependencies: [
@@ -1875,8 +1875,8 @@
 				item: { count: 1, id: "mega_showdown:chesnaughtite" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: 5.5d
+			x: 16.9d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1894,8 +1894,8 @@
 				item: { count: 1, id: "mega_showdown:chimechite" }
 				type: "item"
 			}]
-			x: 26.5d
-			y: 5.5d
+			x: 18.7d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1913,8 +1913,8 @@
 				item: { count: 1, id: "mega_showdown:clefablite" }
 				type: "item"
 			}]
-			x: 27.4d
-			y: 7.2d
+			x: 20.4d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1932,8 +1932,8 @@
 				item: { count: 1, id: "mega_showdown:crabominite" }
 				type: "item"
 			}]
-			x: 26.5d
-			y: 8.8d
+			x: 22.2d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1951,8 +1951,8 @@
 				item: { count: 1, id: "mega_showdown:delphoxite" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: 8.8d
+			x: 23.9d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1970,8 +1970,8 @@
 				item: { count: 1, id: "mega_showdown:dragalgite" }
 				type: "item"
 			}]
-			x: 23.6d
-			y: 7.2d
+			x: 25.7d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -1989,8 +1989,8 @@
 				item: { count: 1, id: "mega_showdown:dragoninite" }
 				type: "item"
 			}]
-			x: 22.6d
-			y: 5.5d
+			x: 27.4d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -2008,8 +2008,8 @@
 				item: { count: 1, id: "mega_showdown:drampanite" }
 				type: "item"
 			}]
-			x: 25.5d
-			y: 3.8d
+			x: 29.2d
+			y: 17.7d
 		}
 		{
 			dependencies: [
@@ -2027,8 +2027,8 @@
 				item: { count: 1, id: "mega_showdown:eelektrossite" }
 				type: "item"
 			}]
-			x: 28.4d
-			y: 5.5d
+			x: 16.9d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2046,8 +2046,8 @@
 				item: { count: 1, id: "mega_showdown:emboarite" }
 				type: "item"
 			}]
-			x: 28.4d
-			y: 8.8d
+			x: 18.7d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2065,8 +2065,8 @@
 				item: { count: 1, id: "mega_showdown:excadrite" }
 				type: "item"
 			}]
-			x: 25.5d
-			y: 10.5d
+			x: 20.4d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2084,8 +2084,8 @@
 				item: { count: 1, id: "mega_showdown:falinksite" }
 				type: "item"
 			}]
-			x: 22.6d
-			y: 8.8d
+			x: 22.2d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2103,8 +2103,8 @@
 				item: { count: 1, id: "mega_showdown:feraligite" }
 				type: "item"
 			}]
-			x: 23.6d
-			y: 3.8d
+			x: 23.9d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2122,8 +2122,8 @@
 				item: { count: 1, id: "mega_showdown:floettite" }
 				type: "item"
 			}]
-			x: 27.4d
-			y: 3.8d
+			x: 25.7d
+			y: 19.4d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -2142,8 +2142,8 @@
 				id: "77AF9BC1695B687A"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 9.9d
+			x: -13.6d
+			y: 21.9d
 		}
 		{
 			dependencies: [
@@ -2161,8 +2161,8 @@
 				item: { count: 1, id: "mega_showdown:froslassite" }
 				type: "item"
 			}]
-			x: 29.4d
-			y: 7.2d
+			x: 27.4d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2180,8 +2180,8 @@
 				item: { count: 1, id: "mega_showdown:galladite" }
 				type: "item"
 			}]
-			x: 27.4d
-			y: 10.5d
+			x: 29.2d
+			y: 19.4d
 		}
 		{
 			dependencies: [
@@ -2199,8 +2199,8 @@
 				item: { count: 1, id: "mega_showdown:garchompite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.7d
+			x: -19.7d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2218,8 +2218,8 @@
 				item: { count: 1, id: "mega_showdown:gardevoirite" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 9.9d
+			x: -18.0d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2237,8 +2237,8 @@
 				item: { count: 1, id: "mega_showdown:gengarite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 12.1d
+			x: -16.2d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2248,7 +2248,7 @@
 			id: "53255D06D78881EE"
 			rewards: [{
 				id: "3A36009CCF0624CA"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2256,8 +2256,8 @@
 				item: { count: 1, id: "mega_showdown:glalitite" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 9.9d
+			x: -14.5d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2267,7 +2267,7 @@
 			id: "486B306E1AFE954A"
 			rewards: [{
 				id: "44279EF20A36A270"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2275,8 +2275,8 @@
 				item: { count: 1, id: "mega_showdown:glimmoranite" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 7.7d
+			x: -12.7d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2286,7 +2286,7 @@
 			id: "71183EDBEB4D7C7A"
 			rewards: [{
 				id: "3731DBE5F5DC7F4C"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2294,8 +2294,8 @@
 				item: { count: 1, id: "mega_showdown:golisopite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.5d
+			x: -11.0d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2305,7 +2305,7 @@
 			id: "6A87F65542F38B17"
 			rewards: [{
 				id: "7408C8EB0DF2CD37"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2313,8 +2313,8 @@
 				item: { count: 1, id: "mega_showdown:golurkite" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 7.7d
+			x: -9.2d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2324,7 +2324,7 @@
 			id: "3DD2F93713200439"
 			rewards: [{
 				id: "6191BC242856E5D6"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2332,8 +2332,8 @@
 				item: { count: 1, id: "mega_showdown:greninjite" }
 				type: "item"
 			}]
-			x: 4.4d
-			y: 9.9d
+			x: -7.5d
+			y: 24.2d
 		}
 		{
 			dependencies: [
@@ -2343,7 +2343,7 @@
 			id: "42B4B30A95BD75E4"
 			rewards: [{
 				id: "1F1BDDDA10011C0E"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2351,8 +2351,8 @@
 				item: { count: 1, id: "mega_showdown:gyaradosite" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 12.1d
+			x: -19.7d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2362,7 +2362,7 @@
 			id: "60E97E20E5A9235B"
 			rewards: [{
 				id: "3BD2D089AFF63525"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2370,8 +2370,8 @@
 				item: { count: 1, id: "mega_showdown:hawluchanite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 14.3d
+			x: -18.0d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2381,7 +2381,7 @@
 			id: "4658AD935E3D1A3C"
 			rewards: [{
 				id: "431458FE3EE8BA3D"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2389,8 +2389,8 @@
 				item: { count: 1, id: "mega_showdown:heracronite" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 12.1d
+			x: -16.2d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2410,7 +2410,7 @@
 				}
 				{
 					id: "614344B93B88DF2D"
-					table_id: 6488172715481719104L
+					table_id: 3694809663051129349L
 					type: "random"
 				}
 			]
@@ -2420,8 +2420,8 @@
 				item: { count: 1, id: "mega_showdown:houndoominite" }
 				type: "item"
 			}]
-			x: -4.4d
-			y: 9.9d
+			x: -14.5d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2431,7 +2431,7 @@
 			id: "0DD1C3CA80B1E9C0"
 			rewards: [{
 				id: "2FAFAEC5588CEF69"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2439,8 +2439,8 @@
 				item: { count: 1, id: "mega_showdown:kangaskhanite" }
 				type: "item"
 			}]
-			x: -4.4d
-			y: 7.7d
+			x: -12.7d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2450,7 +2450,7 @@
 			id: "025F0CC25A00B129"
 			rewards: [{
 				id: "0E4E55D1DCCBAFC3"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2458,8 +2458,8 @@
 				item: { count: 1, id: "mega_showdown:lopunnite" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 5.5d
+			x: -11.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -2478,8 +2478,8 @@
 				id: "36ED599B9B5EF126"
 				type: "checkmark"
 			}]
-			x: 1.5d
-			y: 31.6d
+			x: 23.5d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -2489,7 +2489,7 @@
 			id: "6B8CC5F875D0CB32"
 			rewards: [{
 				id: "5416A1B36139F221"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2497,8 +2497,8 @@
 				item: { count: 1, id: "mega_showdown:lucarionite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.3d
+			x: -9.2d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -2508,7 +2508,7 @@
 			id: "44E9AE9D72F8252F"
 			rewards: [{
 				id: "7799A34AFE17DBBB"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2516,8 +2516,8 @@
 				item: { count: 1, id: "mega_showdown:malamarite" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 29.7d
+			x: 15.8d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2527,7 +2527,7 @@
 			id: "4C5FE4BD59DF45A3"
 			rewards: [{
 				id: "77BCFC98C30664FC"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2535,8 +2535,8 @@
 				item: { count: 1, id: "mega_showdown:manectite" }
 				type: "item"
 			}]
-			x: 3.2d
-			y: 30.7d
+			x: 16.9d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2546,7 +2546,7 @@
 			id: "50C14A8793E7461D"
 			rewards: [{
 				id: "6B5C9521544A26A1"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2554,8 +2554,8 @@
 				item: { count: 1, id: "mega_showdown:mawilite" }
 				type: "item"
 			}]
-			x: 3.2d
-			y: 32.6d
+			x: 18.0d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2565,7 +2565,7 @@
 			id: "4F7577BE7D6E0DB4"
 			rewards: [{
 				id: "7BC5AF76C160BBA1"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2573,8 +2573,8 @@
 				item: { count: 1, id: "mega_showdown:medichamite" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 33.6d
+			x: 19.1d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2584,7 +2584,7 @@
 			id: "1D301EA99304B75D"
 			rewards: [{
 				id: "5BF74B256CD8150F"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2592,8 +2592,8 @@
 				item: { count: 1, id: "mega_showdown:meganiumite" }
 				type: "item"
 			}]
-			x: -0.2d
-			y: 32.6d
+			x: 20.2d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2603,7 +2603,7 @@
 			id: "3B0C21D00A83CBDD"
 			rewards: [{
 				id: "7B1991ACE497DF86"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2611,8 +2611,8 @@
 				item: { count: 1, id: "mega_showdown:meowsticite" }
 				type: "item"
 			}]
-			x: -0.2d
-			y: 30.7d
+			x: 21.3d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2622,7 +2622,7 @@
 			id: "4C10EAB037CE9FDB"
 			rewards: [{
 				id: "6EB4B4DE0AF6B0DA"
-				table_id: 6488172715481719104L
+				table_id: 3694809663051129349L
 				type: "random"
 			}]
 			tasks: [{
@@ -2630,8 +2630,8 @@
 				item: { count: 1, id: "mega_showdown:metagrossite" }
 				type: "item"
 			}]
-			x: 2.7d
-			y: 27.9d
+			x: 22.4d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2649,8 +2649,8 @@
 				item: { count: 1, id: "mega_showdown:pidgeotite" }
 				type: "item"
 			}]
-			x: 4.8d
-			y: 29.5d
+			x: 23.5d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2668,8 +2668,8 @@
 				item: { count: 1, id: "mega_showdown:pinsirite" }
 				type: "item"
 			}]
-			x: 5.4d
-			y: 32.1d
+			x: 24.6d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2687,8 +2687,8 @@
 				item: { count: 1, id: "mega_showdown:pyroarite" }
 				type: "item"
 			}]
-			x: 4.2d
-			y: 34.5d
+			x: 25.7d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2706,8 +2706,8 @@
 				item: { count: 1, id: "mega_showdown:raichunite_x" }
 				type: "item"
 			}]
-			x: 1.7d
-			y: 35.5d
+			x: 26.8d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2725,8 +2725,8 @@
 				item: { count: 1, id: "mega_showdown:raichunite_y" }
 				type: "item"
 			}]
-			x: -0.9d
-			y: 34.8d
+			x: 27.9d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2744,8 +2744,8 @@
 				item: { count: 1, id: "mega_showdown:sablenite" }
 				type: "item"
 			}]
-			x: -2.3d
-			y: 32.5d
+			x: 29.0d
+			y: 5.1d
 		}
 		{
 			dependencies: [
@@ -2763,8 +2763,8 @@
 				item: { count: 1, id: "mega_showdown:salamencite" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 29.9d
+			x: 30.1d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -2782,8 +2782,8 @@
 				item: { count: 1, id: "mega_showdown:sceptilite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 28.1d
+			x: 31.2d
+			y: 5.1d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -2802,8 +2802,8 @@
 				id: "1469D3513C223270"
 				type: "checkmark"
 			}]
-			x: 17.5d
-			y: 24.1d
+			x: 1.5d
+			y: 22.6d
 		}
 		{
 			dependencies: [
@@ -2833,8 +2833,8 @@
 				item: { count: 1, id: "mega_showdown:scizorite" }
 				type: "item"
 			}]
-			x: 16.4d
-			y: 22.2d
+			x: -4.7d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2852,8 +2852,8 @@
 				item: { count: 1, id: "mega_showdown:scolipite" }
 				type: "item"
 			}]
-			x: 18.6d
-			y: 22.2d
+			x: -2.9d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2871,8 +2871,8 @@
 				item: { count: 1, id: "mega_showdown:scovillainite" }
 				type: "item"
 			}]
-			x: 19.7d
-			y: 24.1d
+			x: -1.2d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2890,8 +2890,8 @@
 				item: { count: 1, id: "mega_showdown:scraftinite" }
 				type: "item"
 			}]
-			x: 18.6d
-			y: 26.1d
+			x: 0.6d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2909,8 +2909,8 @@
 				item: { count: 1, id: "mega_showdown:sharpedonite" }
 				type: "item"
 			}]
-			x: 16.4d
-			y: 26.1d
+			x: 2.3d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2928,8 +2928,8 @@
 				item: { count: 1, id: "mega_showdown:skarmorite" }
 				type: "item"
 			}]
-			x: 15.3d
-			y: 24.1d
+			x: 4.1d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2947,8 +2947,8 @@
 				item: { count: 1, id: "mega_showdown:slowbronite" }
 				type: "item"
 			}]
-			x: 14.2d
-			y: 22.2d
+			x: 5.8d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2966,8 +2966,8 @@
 				item: { count: 1, id: "mega_showdown:staraptite" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 20.3d
+			x: 7.6d
+			y: 24.8d
 		}
 		{
 			dependencies: [
@@ -2985,8 +2985,8 @@
 				item: { count: 1, id: "mega_showdown:starminite" }
 				type: "item"
 			}]
-			x: 20.8d
-			y: 22.2d
+			x: -4.7d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3004,8 +3004,8 @@
 				item: { count: 1, id: "mega_showdown:steelixite" }
 				type: "item"
 			}]
-			x: 20.8d
-			y: 26.1d
+			x: -2.9d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3023,8 +3023,8 @@
 				item: { count: 1, id: "mega_showdown:swampertite" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 28.0d
+			x: -1.2d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3042,8 +3042,8 @@
 				item: { count: 1, id: "zamega:tatsugirinite" }
 				type: "item"
 			}]
-			x: 14.2d
-			y: 26.1d
+			x: 0.6d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3061,8 +3061,8 @@
 				item: { count: 1, id: "mega_showdown:tyranitarite" }
 				type: "item"
 			}]
-			x: 15.3d
-			y: 20.3d
+			x: 2.3d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3080,8 +3080,8 @@
 				item: { count: 1, id: "mega_showdown:venusaurite" }
 				type: "item"
 			}]
-			x: 19.7d
-			y: 20.3d
+			x: 4.1d
+			y: 26.5d
 		}
 		{
 			dependencies: [
@@ -3099,8 +3099,8 @@
 				item: { count: 1, id: "mega_showdown:victreebelite" }
 				type: "item"
 			}]
-			x: 21.9d
-			y: 24.1d
+			x: 5.8d
+			y: 26.5d
 		}
 		{
 			dependencies: ["5972384EC9CEB63C"]
@@ -3119,8 +3119,8 @@
 				id: "069D17C1FD9F0E48"
 				type: "checkmark"
 			}]
-			x: -26.5d
-			y: 7.7d
+			x: 12.0d
+			y: 21.9d
 		}
 		{
 			dependencies: [
@@ -3150,8 +3150,8 @@
 				item: { count: 1, id: "mega_showdown:pink_nectar" }
 				type: "item"
 			}]
-			x: -26.5d
-			y: 5.5d
+			x: 12.0d
+			y: 23.9d
 		}
 		{
 			dependencies: [
@@ -3169,8 +3169,8 @@
 				item: { count: 1, id: "mega_showdown:purple_nectar" }
 				type: "item"
 			}]
-			x: -24.3d
-			y: 7.7d
+			x: 11.1d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -3188,8 +3188,8 @@
 				item: { count: 1, id: "mega_showdown:red_nectar" }
 				type: "item"
 			}]
-			x: -26.5d
-			y: 9.9d
+			x: 12.9d
+			y: 25.7d
 		}
 		{
 			dependencies: [
@@ -3207,8 +3207,8 @@
 				item: { count: 1, id: "mega_showdown:yellow_nectar" }
 				type: "item"
 			}]
-			x: -28.7d
-			y: 7.7d
+			x: 10.3d
+			y: 27.4d
 		}
 		{
 			dependencies: [
@@ -3226,8 +3226,8 @@
 				item: { count: 1, id: "mega_showdown:dynamax_band" }
 				type: "item"
 			}]
-			x: -28.7d
-			y: 5.5d
+			x: 12.0d
+			y: 27.4d
 		}
 		{
 			dependencies: [
@@ -3245,8 +3245,8 @@
 				item: { count: 1, id: "mega_showdown:dynamax_candy" }
 				type: "item"
 			}]
-			x: -26.5d
-			y: 3.2d
+			x: 13.8d
+			y: 27.4d
 		}
 		{
 			dependencies: [
@@ -3264,8 +3264,8 @@
 				item: { count: 1, id: "mega_showdown:wishing_star" }
 				type: "item"
 			}]
-			x: -24.3d
-			y: 5.5d
+			x: 9.4d
+			y: 29.2d
 		}
 		{
 			dependencies: [
@@ -3283,8 +3283,8 @@
 				item: { count: 1, id: "mega_showdown:max_honey" }
 				type: "item"
 			}]
-			x: -22.1d
-			y: 7.7d
+			x: 11.1d
+			y: 29.2d
 		}
 		{
 			dependencies: [
@@ -3302,8 +3302,8 @@
 				item: { count: 1, id: "mega_showdown:max_soup" }
 				type: "item"
 			}]
-			x: -24.3d
-			y: 9.9d
+			x: 12.9d
+			y: 29.2d
 		}
 		{
 			dependencies: [
@@ -3321,8 +3321,8 @@
 				item: { count: 1, id: "mega_showdown:sweet_max_soup" }
 				type: "item"
 			}]
-			x: -26.5d
-			y: 12.1d
+			x: 14.6d
+			y: 29.2d
 		}
 		{
 			dependencies: [
@@ -3332,7 +3332,7 @@
 			id: "750BF8F2B59D4581"
 			rewards: [{
 				id: "263F6C24B6FD3DF2"
-				table_id: 6488172715481719104L
+				table_id: 1793365683276452542L
 				type: "random"
 			}]
 			tasks: [{
@@ -3340,8 +3340,8 @@
 				item: { count: 1, id: "mega_showdown:max_mushroom" }
 				type: "item"
 			}]
-			x: -28.7d
-			y: 9.9d
+			x: 12.0d
+			y: 30.9d
 		}
 	]
 }

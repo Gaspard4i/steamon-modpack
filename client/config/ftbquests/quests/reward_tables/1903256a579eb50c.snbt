@@ -4,7 +4,7 @@
 	}
 	id: "1903256A579EB50C"
 	loot_size: 1
-	order_index: 15
+	order_index: 4
 	rewards: [
 		{
 			count: 5
@@ -155,6 +155,134 @@
 				id: "minecraft:stick"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "269FCF551D655AB2"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "076DA24EA4924850"
+			item: {
+				count: 1
+				id: "cobblemon:pecha_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "46A99A34EC7D1BCF"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xs"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "2FF69D3BAFC9C20E"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "550DC286382FF305"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "5FC6A3C8B99621FB"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "6371BA669FFF2CC8"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "02FADCFB6FC80C18"
+			item: {
+				count: 1
+				id: "cobblemon:ability_patch"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "6FFE36C4CE74D8EA"
+			item: {
+				count: 1
+				id: "cobblemon:pp_max"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "12267BADEAB53991"
+			item: {
+				count: 1
+				id: "cobblemon:lucky_egg"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 6
+			id: "693030362D9EC33D"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xl"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "1EE58E033E9B00C9"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "71F1D3EC0B297995"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "4E5119CC9EA68110"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "6DF418840DA0C8DA"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 8.0f
 		}
 	]
 }

@@ -4,7 +4,7 @@
 	}
 	id: "6E23EC8CFFD4DDDA"
 	loot_size: 1
-	order_index: 41
+	order_index: 29
 	rewards: [
 		{
 			count: 3
@@ -13,7 +13,7 @@
 				count: 1
 				id: "cobblemon:red_apricorn"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 8
@@ -22,7 +22,7 @@
 				count: 1
 				id: "cobblemon:poke_ball"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 3
@@ -31,7 +31,7 @@
 				count: 1
 				id: "cobblemon:healing_machine"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 3
@@ -40,7 +40,7 @@
 				count: 1
 				id: "cobblemon:pc"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 3
@@ -49,7 +49,7 @@
 				count: 1
 				id: "cobblemon:pasture"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 3
@@ -58,7 +58,7 @@
 				count: 1
 				id: "cobblemon:potion"
 			}
-			weight: 10.0f
+			weight: 10.5f
 		}
 		{
 			count: 3
@@ -67,7 +67,7 @@
 				count: 1
 				id: "cobblemon:exp_candy_s"
 			}
-			weight: 10.0f
+			weight: 10.5f
 		}
 		{
 			count: 4
@@ -76,7 +76,7 @@
 				count: 1
 				id: "cobblemon:oran_berry"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			count: 2
@@ -85,7 +85,7 @@
 				count: 1
 				id: "cobblemon:antidote"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			count: 3
@@ -94,7 +94,7 @@
 				count: 1
 				id: "cobblemon:leppa_berry"
 			}
-			weight: 14.0f
+			weight: 14.5f
 		}
 		{
 			id: "1020D4E59A4BB556"
@@ -102,7 +102,7 @@
 				count: 1
 				id: "cobblemon:full_heal"
 			}
-			weight: 16.0f
+			weight: 16.5f
 		}
 		{
 			count: 8
@@ -111,7 +111,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 15.0f
 		}
 		{
 			count: 6
@@ -120,7 +120,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 15.0f
 		}
 		{
 			count: 8
@@ -129,7 +129,7 @@
 				count: 1
 				id: "minecraft:dirt"
 			}
-			weight: 9.0f
+			weight: 8.5f
 		}
 		{
 			id: "008815DF9662E535"
@@ -137,7 +137,7 @@
 				count: 1
 				id: "minecraft:poisonous_potato"
 			}
-			weight: 9.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -146,7 +146,70 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 8.5f
+		}
+		{
+			count: 6
+			id: "06BBD3F9FCF338A9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 13.5f
+		}
+		{
+			count: 4
+			id: "74196B4A3B3C4136"
+			item: {
+				count: 1
+				id: "cobblemon:chesto_berry"
+			}
+			weight: 14.5f
+		}
+		{
+			count: 2
+			id: "0477FF7F1DA79460"
+			item: {
+				count: 1
+				id: "cobblemon:awakening"
+			}
+			weight: 14.5f
+		}
+		{
+			count: 6
+			id: "524D9B8A90B79315"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 13.5f
+		}
+		{
+			count: 2
+			id: "221FA198E7247F78"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 3
+			id: "7987ECA3DB04FDA7"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 2
+			id: "751FC21658E4D44A"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 6.5f
 		}
 	]
 }

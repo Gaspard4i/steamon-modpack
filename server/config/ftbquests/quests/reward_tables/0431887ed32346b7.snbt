@@ -4,40 +4,8 @@
 	}
 	id: "0431887ED32346B7"
 	loot_size: 1
-	order_index: 97
+	order_index: 84
 	rewards: [
-		{
-			id: "24FD53FEAC821A39"
-			item: {
-				count: 1
-				id: "cobblemonarmory:nates_hat"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "6E8B02FCF4D093D0"
-			item: {
-				count: 1
-				id: "cobblemonarmory:elios_hat"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "784B9070568309AB"
-			item: {
-				count: 1
-				id: "cobblemonarmory:shiny_blaziken_armor_boots"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "6489B6803353A580"
-			item: {
-				count: 1
-				id: "cobblemonarmory:shiny_eevee_armor_chestplate"
-			}
-			weight: 20.0f
-		}
 		{
 			id: "0429F2D87461DC80"
 			item: {
@@ -182,6 +150,69 @@
 				id: "minecraft:poisonous_potato"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "314B59407EC78103"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 16
+			id: "5ADC71562B2055B1"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "6ACE7F740ADFD57F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "521925A6E8A2ED75"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "721AEA23D8D1C23F"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "57251B5FF0ED0554"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "7A67B039AAE2A952"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
 		}
 	]
 }

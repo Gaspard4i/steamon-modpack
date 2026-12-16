@@ -4,7 +4,7 @@
 	}
 	id: "1E8FB80CAA720318"
 	loot_size: 1
-	order_index: 30
+	order_index: 19
 	rewards: [
 		{
 			count: 4
@@ -13,7 +13,7 @@
 				count: 1
 				id: "sliceanddice:sprinkler"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 4
@@ -22,7 +22,7 @@
 				count: 1
 				id: "sliceanddice:slicer"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 4
@@ -31,7 +31,7 @@
 				count: 1
 				id: "sliceanddice:floor_sprinkler"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 4
@@ -40,7 +40,7 @@
 				count: 1
 				id: "sliceanddice:fertilizer_bucket"
 			}
-			weight: 16.0f
+			weight: 44.5f
 		}
 		{
 			count: 5
@@ -49,7 +49,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 11.0f
 		}
 		{
 			count: 4
@@ -58,7 +58,7 @@
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 4.0f
+			weight: 2.0f
 		}
 		{
 			count: 12
@@ -67,7 +67,7 @@
 				count: 1
 				id: "minecraft:redstone"
 			}
-			weight: 10.0f
+			weight: 4.5f
 		}
 		{
 			count: 6
@@ -76,7 +76,7 @@
 				count: 1
 				id: "minecraft:golden_carrot"
 			}
-			weight: 10.0f
+			weight: 4.5f
 		}
 		{
 			count: 8
@@ -85,7 +85,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -94,7 +94,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -103,7 +103,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 8
@@ -112,7 +112,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 8
@@ -121,7 +121,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 6
@@ -130,7 +130,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 7.5f
 		}
 		{
 			count: 4
@@ -139,7 +139,7 @@
 				count: 1
 				id: "minecraft:stick"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			count: 16
@@ -148,7 +148,7 @@
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			weight: 9.0f
+			weight: 4.0f
 		}
 		{
 			id: "0E5643335CFE830D"
@@ -156,7 +156,70 @@
 				count: 1
 				id: "minecraft:dead_bush"
 			}
-			weight: 9.0f
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "026ED4BD4EE30DFE"
+			item: {
+				count: 1
+				id: "minecraft:cookie"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 6
+			id: "386FC4DA88F28D7E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 8
+			id: "20D859E484123354"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 16
+			id: "25B9AD885D710521"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 3
+			id: "67819D4F9ACE254F"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "619FB663FCF72196"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "765B43FCA2901BFB"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 3.0f
 		}
 	]
 }

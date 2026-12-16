@@ -4,7 +4,7 @@
 	}
 	id: "1B8C93FA675ECB54"
 	loot_size: 1
-	order_index: 115
+	order_index: 99
 	rewards: [
 		{
 			count: 2
@@ -20,7 +20,7 @@
 				count: 1
 				id: "minecraft:netherite_scrap"
 			}
-			weight: 20.0f
+			weight: 40.0f
 		}
 		{
 			id: "1B17F413CA85DBAD"
@@ -28,7 +28,7 @@
 				count: 1
 				id: "minecraft:blaze_rod"
 			}
-			weight: 20.0f
+			weight: 40.0f
 		}
 		{
 			id: "64AE1373DD519FBA"
@@ -36,7 +36,7 @@
 				count: 1
 				id: "minecraft:netherite_upgrade_smithing_template"
 			}
-			weight: 20.0f
+			weight: 40.0f
 		}
 		{
 			id: "70A39E10758FF3EB"
@@ -44,7 +44,7 @@
 				count: 1
 				id: "minecraft:beacon"
 			}
-			weight: 20.0f
+			weight: 40.0f
 		}
 		{
 			count: 8
@@ -53,7 +53,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 8.0f
 		}
 		{
 			count: 2
@@ -79,7 +79,7 @@
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 10.0f
+			weight: 20.0f
 		}
 		{
 			count: 8
@@ -88,7 +88,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 6
@@ -97,7 +97,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 6
@@ -106,7 +106,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -115,7 +115,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -124,7 +124,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 6
@@ -133,7 +133,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -142,7 +142,7 @@
 				count: 1
 				id: "minecraft:gravel"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			count: 2
@@ -151,7 +151,7 @@
 				count: 1
 				id: "minecraft:rotten_flesh"
 			}
-			weight: 9.0f
+			weight: 5.0f
 		}
 		{
 			count: 2
@@ -160,7 +160,70 @@
 				count: 1
 				id: "minecraft:flint"
 			}
-			weight: 9.0f
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "1760157884A25EB9"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "253919DBFE88831D"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "02C4CABC3F9743DE"
+			item: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "7553FC63C9175722"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 2
+			id: "63393E9F6ED10435"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 3
+			id: "74E4D0190D816F91"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 2
+			id: "5CA02514DE309D44"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 3.5f
 		}
 	]
 }

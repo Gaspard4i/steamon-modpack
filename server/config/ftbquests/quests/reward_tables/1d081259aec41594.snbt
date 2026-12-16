@@ -1,0 +1,115 @@
+{
+	id: "1D081259AEC41594"
+	loot_size: 1
+	order_index: 124
+	rewards: [
+		{
+			count: 8
+			id: "0C401E451558020A"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "1CF2B40D3D8A320B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "151E5A3413F303CC"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "37D87C05BD2657A2"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "1EA397D70893D1B2"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "5FB483F33373AA70"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "08BF0C25454A4E93"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "6EAE50F2E29BBECD"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "612076FEB10EEB87"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "5EB6AF55538C100B"
+			item: {
+				count: 1
+				id: "cobblemon:energy_root"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "45053DE9CE3A38A7"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "427F2CCA11D97CF0"
+			item: {
+				count: 1
+				id: "cobblemon:max_elixir"
+			}
+			weight: 8.0f
+		}
+	]
+}

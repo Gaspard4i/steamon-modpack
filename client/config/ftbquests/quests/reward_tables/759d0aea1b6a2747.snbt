@@ -4,7 +4,7 @@
 	}
 	id: "759D0AEA1B6A2747"
 	loot_size: 1
-	order_index: 72
+	order_index: 59
 	rewards: [
 		{
 			count: 2
@@ -193,6 +193,69 @@
 				id: "minecraft:bone"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "6CD13B42FCA3BDAD"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "5432E4743C191CD8"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6B5705F94E8F5BC3"
+			item: {
+				count: 1
+				id: "cobblemon:ice_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "38AD7F07B15FC90A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "532AB285EF465F36"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "644AC2C91EE1805D"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "71B7A2FD9C5F7CDF"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
 		}
 	]
 }

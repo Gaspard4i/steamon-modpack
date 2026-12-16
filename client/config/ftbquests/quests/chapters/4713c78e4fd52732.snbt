@@ -55,8 +55,8 @@
 				item: { count: 1, id: "comforts:sleeping_bag_blue" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 4.0d
+			x: -3.4d
+			y: 5.4d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -81,8 +81,8 @@
 				item: { count: 1, id: "magnumtorch:amethyst_magnum_torch" }
 				type: "item"
 			}]
-			x: 13.1d
-			y: 4.9d
+			x: -4.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -107,8 +107,8 @@
 				item: { count: 1, id: "trashcans:item_trash_can" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 7.0d
+			x: -5.0d
+			y: 8.4d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -133,8 +133,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 				type: "item"
 			}]
-			x: 13.1d
-			y: 9.1d
+			x: -6.3d
+			y: 9.6d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -159,8 +159,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 10.0d
+			x: -7.9d
+			y: 10.4d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -185,8 +185,8 @@
 				item: { count: 1, id: "cobblemon:heal_ball" }
 				type: "item"
 			}]
-			x: 8.9d
-			y: 9.1d
+			x: -9.6d
+			y: 10.8d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -211,8 +211,8 @@
 				item: { count: 1, id: "create:goggles" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 7.0d
+			x: -11.3d
+			y: 10.8d
 		}
 		{
 			dependencies: ["7915C35305B9997D"]
@@ -231,8 +231,8 @@
 				id: "48AD1E987CAA46F5"
 				type: "checkmark"
 			}]
-			x: 11.0d
-			y: 7.0d
+			x: -10.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["7915C35305B9997D"]
@@ -251,8 +251,8 @@
 				id: "0AFE1F5E5835F377"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 20.0d
+			x: 5.4d
+			y: 4.9d
 		}
 		{
 			dependencies: ["7915C35305B9997D"]
@@ -271,8 +271,8 @@
 				id: "297168A43882C4C0"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 9.0d
+			x: 16.7d
+			y: 4.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -284,8 +284,8 @@
 				id: "6454E2B128EFBAE8"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 14.4d
+			x: -1.6d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -297,8 +297,8 @@
 				id: "63F9219A8A08A24D"
 				type: "checkmark"
 			}]
-			x: 1.8d
-			y: 14.7d
+			x: 0.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -310,8 +310,8 @@
 				id: "23ED59644CAC8A9C"
 				type: "checkmark"
 			}]
-			x: 3.4d
-			y: 15.6d
+			x: 1.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -323,8 +323,8 @@
 				id: "53761338EB8C436E"
 				type: "checkmark"
 			}]
-			x: 4.7d
-			y: 16.9d
+			x: 3.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -337,7 +337,7 @@
 				type: "checkmark"
 			}]
 			x: 5.4d
-			y: 18.6d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -349,8 +349,8 @@
 				id: "7B420A6ACA57E113"
 				type: "checkmark"
 			}]
-			x: 5.6d
-			y: 20.5d
+			x: 7.2d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -362,8 +362,8 @@
 				id: "5315014C32EB91AB"
 				type: "checkmark"
 			}]
-			x: 5.1d
-			y: 22.2d
+			x: 8.9d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -375,8 +375,8 @@
 				id: "781242A940F7AD5B"
 				type: "checkmark"
 			}]
-			x: 4.1d
-			y: 23.8d
+			x: 10.7d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -388,8 +388,8 @@
 				id: "45E47B8F57C6F8DF"
 				type: "checkmark"
 			}]
-			x: 2.7d
-			y: 24.9d
+			x: 12.4d
+			y: 7.2d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -401,8 +401,8 @@
 				id: "6EFD8E1F7B71CA3D"
 				type: "checkmark"
 			}]
-			x: 0.9d
-			y: 25.5d
+			x: -1.6d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -414,8 +414,8 @@
 				id: "0A6443CE0FE26FE3"
 				type: "checkmark"
 			}]
-			x: -0.9d
-			y: 25.5d
+			x: 0.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -427,8 +427,8 @@
 				id: "693622F2EBD6EBB1"
 				type: "checkmark"
 			}]
-			x: -2.7d
-			y: 24.9d
+			x: 1.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -440,8 +440,8 @@
 				id: "71B345BFA1A1C733"
 				type: "checkmark"
 			}]
-			x: -4.1d
-			y: 23.8d
+			x: 3.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -453,8 +453,8 @@
 				id: "4EA51FCC5C3EC313"
 				type: "checkmark"
 			}]
-			x: -5.1d
-			y: 22.2d
+			x: 5.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -466,8 +466,8 @@
 				id: "5D0A6A64F21BF0A3"
 				type: "checkmark"
 			}]
-			x: -5.6d
-			y: 20.5d
+			x: 7.2d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -479,8 +479,8 @@
 				id: "79AAD213A9D9C3DE"
 				type: "checkmark"
 			}]
-			x: -5.4d
-			y: 18.6d
+			x: 8.9d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -492,8 +492,8 @@
 				id: "4AB58A756C7CB11A"
 				type: "checkmark"
 			}]
-			x: -4.7d
-			y: 16.9d
+			x: 10.7d
+			y: 8.9d
 		}
 		{
 			dependencies: ["68B1D747FB044524"]
@@ -505,8 +505,8 @@
 				id: "365DAB27AAA5269E"
 				type: "checkmark"
 			}]
-			x: -3.4d
-			y: 15.6d
+			x: 12.4d
+			y: 8.9d
 		}
 		{
 			dependencies: ["675A3B33B435213B"]
@@ -521,8 +521,8 @@
 				item: { count: 1, id: "cobblemon:healing_machine" }
 				type: "item"
 			}]
-			x: 1.8d
-			y: 7.2d
+			x: 16.7d
+			y: 6.2d
 		}
 		{
 			dependencies: ["675A3B33B435213B"]
@@ -537,15 +537,15 @@
 				item: { count: 1, id: "cobblemon:pc" }
 				type: "item"
 			}]
-			x: 2.3d
-			y: 10.2d
+			x: 15.7d
+			y: 8.1d
 		}
 		{
 			dependencies: ["675A3B33B435213B"]
 			id: "5AE084C01246E62F"
 			rewards: [{
 				id: "0C5DA2A91C27A946"
-				table_id: 764917824425169292L
+				table_id: 2798005705285369418L
 				type: "random"
 			}]
 			tasks: [{
@@ -553,15 +553,15 @@
 				item: { count: 1, id: "cobblemon:poke_ball" }
 				type: "item"
 			}]
-			x: -0.4d
-			y: 11.6d
+			x: 17.6d
+			y: 8.1d
 		}
 		{
 			dependencies: ["675A3B33B435213B"]
 			id: "41BDE17AD8BEE3F5"
 			rewards: [{
 				id: "1938688311EFDEA7"
-				table_id: 764917824425169292L
+				table_id: 2798005705285369418L
 				type: "random"
 			}]
 			tasks: [{
@@ -569,8 +569,8 @@
 				item: { count: 1, id: "cobblemon:potion" }
 				type: "item"
 			}]
-			x: -2.6d
-			y: 9.4d
+			x: 16.7d
+			y: 10.1d
 		}
 		{
 			dependencies: ["7915C35305B9997D"]
@@ -590,7 +590,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 32.0d
+			y: 12.6d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -608,8 +608,8 @@
 				item: { count: 1, id: "trashcans:liquid_trash_can" }
 				type: "item"
 			}]
-			x: 12.8d
-			y: 1.9d
+			x: -13.0d
+			y: 10.4d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -627,8 +627,8 @@
 				item: { count: 1, id: "trashcans:energy_trash_can" }
 				type: "item"
 			}]
-			x: 16.4d
-			y: 7.2d
+			x: -14.6d
+			y: 9.6d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -646,8 +646,8 @@
 				item: { count: 1, id: "comforts:rope_and_nail" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 12.2d
+			x: -15.9d
+			y: 8.4d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -665,8 +665,8 @@
 				item: { count: 1, id: "comforts:hammock_red" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 10.0d
+			x: -16.9d
+			y: 7.0d
 		}
 		{
 			dependencies: ["053BD390484CA309"]
@@ -676,7 +676,7 @@
 			id: "64131A6D3D07A847"
 			rewards: [{
 				id: "6FF0A8E8D2EC84FC"
-				table_id: 2798005705285369418L
+				table_id: 3371154066946871807L
 				type: "random"
 			}]
 			tasks: [{
@@ -684,8 +684,8 @@
 				item: { count: 1, id: "magnumtorch:diamond_magnum_torch" }
 				type: "item"
 			}]
-			x: 6.7d
-			y: 3.7d
+			x: -17.6d
+			y: 5.4d
 		}
 	]
 }

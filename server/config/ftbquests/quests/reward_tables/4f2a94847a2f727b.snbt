@@ -4,7 +4,7 @@
 	}
 	id: "4F2A94847A2F727B"
 	loot_size: 1
-	order_index: 83
+	order_index: 70
 	rewards: [
 		{
 			count: 3
@@ -13,7 +13,7 @@
 				count: 1
 				id: "comforts:sleeping_bag_blue"
 			}
-			weight: 16.0f
+			weight: 34.5f
 		}
 		{
 			count: 3
@@ -22,7 +22,7 @@
 				count: 1
 				id: "magnumtorch:amethyst_magnum_torch"
 			}
-			weight: 16.0f
+			weight: 34.5f
 		}
 		{
 			count: 3
@@ -31,24 +31,7 @@
 				count: 1
 				id: "trashcans:item_trash_can"
 			}
-			weight: 16.0f
-		}
-		{
-			count: 3
-			id: "511C2557B454D7E4"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:magnet_upgrade"
-			}
-		}
-		{
-			count: 3
-			id: "79D421006DD3B00E"
-			item: {
-				count: 1
-				id: "sophisticatedbackpacks:feeding_upgrade"
-			}
-			weight: 16.0f
+			weight: 34.5f
 		}
 		{
 			count: 8
@@ -57,7 +40,7 @@
 				count: 1
 				id: "cobblemon:heal_ball"
 			}
-			weight: 16.0f
+			weight: 34.5f
 		}
 		{
 			count: 3
@@ -66,7 +49,7 @@
 				count: 1
 				id: "create:goggles"
 			}
-			weight: 16.0f
+			weight: 34.5f
 		}
 		{
 			count: 3
@@ -75,7 +58,7 @@
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 4.0f
+			weight: 8.5f
 		}
 		{
 			count: 8
@@ -84,7 +67,7 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 16
@@ -93,7 +76,7 @@
 				count: 1
 				id: "minecraft:torch"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 12
@@ -102,7 +85,7 @@
 				count: 1
 				id: "minecraft:coal"
 			}
-			weight: 10.0f
+			weight: 5.0f
 		}
 		{
 			count: 6
@@ -111,7 +94,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 6
@@ -120,7 +103,7 @@
 				count: 1
 				id: "minecraft:cooked_chicken"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 8
@@ -129,7 +112,7 @@
 				count: 1
 				id: "minecraft:baked_potato"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 8
@@ -138,7 +121,7 @@
 				count: 1
 				id: "minecraft:carrot"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 6
@@ -147,7 +130,7 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 4
@@ -156,7 +139,7 @@
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 16.0f
+			weight: 8.0f
 		}
 		{
 			count: 2
@@ -165,7 +148,7 @@
 				count: 1
 				id: "minecraft:bone"
 			}
-			weight: 9.0f
+			weight: 4.5f
 		}
 		{
 			count: 4
@@ -174,7 +157,7 @@
 				count: 1
 				id: "minecraft:stick"
 			}
-			weight: 9.0f
+			weight: 4.5f
 		}
 		{
 			count: 16
@@ -183,7 +166,78 @@
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			weight: 9.0f
+			weight: 4.5f
+		}
+		{
+			count: 4
+			id: "1343D856DCA9490A"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "1B877C4FC8DD9035"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 16
+			id: "4F4B721EF1012E32"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "79B172A46B83272B"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "778BD0DDED7FAC39"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 4
+			id: "5F00CA816A14ED8E"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 3
+			id: "71A7046B663F49B5"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 3.5f
+		}
+		{
+			id: "2C9DD6404EE53766"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			weight: 34.5f
 		}
 	]
 }

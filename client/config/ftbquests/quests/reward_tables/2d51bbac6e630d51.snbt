@@ -1,0 +1,88 @@
+{
+	id: "2D51BBAC6E630D51"
+	loot_size: 1
+	order_index: 145
+	rewards: [
+		{
+			count: 4
+			id: "26CD7A6C8EE2427A"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "0D323F6922EA611A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "1A581C8767F8A1D7"
+			item: {
+				count: 1
+				id: "apricogs:ancient_ultra_ball_stencil"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "6D2FFFDD7DCACB26"
+			item: {
+				count: 1
+				id: "apricogs:cherish_ball_stencil"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "0685E81F02780020"
+			item: {
+				count: 1
+				id: "apricogs:blue_exp_candy_glass"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "38E4430A54EA383F"
+			item: {
+				count: 1
+				id: "apricogs:chiseled_exp_candy_bricks"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "72C8C17D484339D4"
+			item: {
+				count: 1
+				id: "apricogs:chiseled_origin_bricks"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "1B4F315F8AEA7CC3"
+			item: {
+				count: 1
+				id: "apricogs:deepslate_origin_ore"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "79BEB27A21E0DEC5"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

@@ -32,8 +32,8 @@
 				id: "1DBB8EC602D0BA6D"
 				type: "checkmark"
 			}]
-			x: -14.0d
-			y: 9.1d
+			x: -9.6d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -55,8 +55,8 @@
 				id: "37B643A0543A6041"
 				type: "checkmark"
 			}]
-			x: 12.0d
-			y: 7.2d
+			x: 2.8d
+			y: 4.9d
 		}
 		{
 			dependencies: [
@@ -78,8 +78,8 @@
 				id: "1ABB2851D5778BEF"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: 17.1d
+			x: -24.2d
+			y: 15.1d
 		}
 		{
 			dependencies: [
@@ -101,8 +101,8 @@
 				id: "76892798FC6D65B5"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: 23.6d
+			x: 0.0d
+			y: 21.1d
 		}
 		{
 			hide_dependent_lines: true
@@ -129,7 +129,7 @@
 			id: "02700863A07734BE"
 			rewards: [{
 				id: "495B3A9D5AF9D07E"
-				table_id: 4506154668164219670L
+				table_id: 873011486355555963L
 				type: "random"
 			}]
 			tasks: [{
@@ -137,15 +137,15 @@
 				item: { count: 1, id: "cobblemonarmory:cobblemon_smithing_upgrade" }
 				type: "item"
 			}]
-			x: -15.0d
-			y: 7.4d
+			x: -19.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
 			id: "16D74C6E1D43912B"
 			rewards: [{
 				id: "0E2815F2FDBFE9F2"
-				table_id: 4506154668164219670L
+				table_id: 873011486355555963L
 				type: "random"
 			}]
 			tasks: [{
@@ -153,8 +153,8 @@
 				item: { count: 1, id: "cobblemonarmory:charizard_scales" }
 				type: "item"
 			}]
-			x: -13.0d
-			y: 7.4d
+			x: -17.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -169,8 +169,8 @@
 				item: { count: 1, id: "cobblemonarmory:eevee_fur" }
 				type: "item"
 			}]
-			x: -12.1d
-			y: 9.1d
+			x: -15.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -185,8 +185,8 @@
 				item: { count: 1, id: "cobblemonarmory:haxorus_shard" }
 				type: "item"
 			}]
-			x: -13.0d
-			y: 10.8d
+			x: -14.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -201,8 +201,8 @@
 				item: { count: 1, id: "cobblemonarmory:starmie_pieces" }
 				type: "item"
 			}]
-			x: -15.0d
-			y: 10.8d
+			x: -12.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -217,8 +217,8 @@
 				item: { count: 1, id: "cobblemonarmory:primeape_fur" }
 				type: "item"
 			}]
-			x: -15.9d
-			y: 9.1d
+			x: -10.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -233,8 +233,8 @@
 				item: { count: 1, id: "cobblemonarmory:bastiodon_skull" }
 				type: "item"
 			}]
-			x: -16.9d
-			y: 7.4d
+			x: -8.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -249,8 +249,8 @@
 				item: { count: 1, id: "cobblemonarmory:tinkaton_hammer_piece" }
 				type: "item"
 			}]
-			x: -14.0d
-			y: 5.7d
+			x: -7.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -265,8 +265,8 @@
 				item: { count: 1, id: "cobblemonarmory:tinkaton_handle_piece" }
 				type: "item"
 			}]
-			x: -11.1d
-			y: 7.4d
+			x: -5.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -281,8 +281,8 @@
 				item: { count: 1, id: "cobblemonarmory:blastoise_shell" }
 				type: "item"
 			}]
-			x: -11.1d
-			y: 10.8d
+			x: -3.5d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -297,8 +297,8 @@
 				item: { count: 1, id: "cobblemonarmory:blaziken_feathers" }
 				type: "item"
 			}]
-			x: -14.0d
-			y: 12.5d
+			x: -1.7d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -313,8 +313,8 @@
 				item: { count: 1, id: "cobblemonarmory:cinderace_fur" }
 				type: "item"
 			}]
-			x: -16.9d
-			y: 10.8d
+			x: 0.0d
+			y: 5.8d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -329,8 +329,8 @@
 				item: { count: 1, id: "cobblemonarmory:decidueye_feathers" }
 				type: "item"
 			}]
-			x: -15.9d
-			y: 5.7d
+			x: -19.2d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -345,8 +345,8 @@
 				item: { count: 1, id: "cobblemonarmory:delphox_fur" }
 				type: "item"
 			}]
-			x: -12.1d
-			y: 5.7d
+			x: -17.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -361,8 +361,8 @@
 				item: { count: 1, id: "cobblemonarmory:emboar_skin" }
 				type: "item"
 			}]
-			x: -10.1d
-			y: 9.1d
+			x: -15.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -377,8 +377,8 @@
 				item: { count: 1, id: "cobblemonarmory:empoleon_horns" }
 				type: "item"
 			}]
-			x: -12.1d
-			y: 12.5d
+			x: -14.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -393,8 +393,8 @@
 				item: { count: 1, id: "cobblemonarmory:feraligatr_scale" }
 				type: "item"
 			}]
-			x: -15.9d
-			y: 12.5d
+			x: -12.2d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -409,8 +409,8 @@
 				item: { count: 1, id: "cobblemonarmory:incineroar_fur" }
 				type: "item"
 			}]
-			x: -17.9d
-			y: 9.1d
+			x: -10.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -425,8 +425,8 @@
 				item: { count: 1, id: "cobblemonarmory:infernape_plating" }
 				type: "item"
 			}]
-			x: -18.9d
-			y: 7.4d
+			x: -8.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -441,8 +441,8 @@
 				item: { count: 1, id: "cobblemonarmory:greninja_skin" }
 				type: "item"
 			}]
-			x: -17.9d
-			y: 5.7d
+			x: -7.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -457,8 +457,8 @@
 				item: { count: 1, id: "cobblemonarmory:inteleon_shed" }
 				type: "item"
 			}]
-			x: -15.0d
-			y: 4.0d
+			x: -5.2d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -473,8 +473,8 @@
 				item: { count: 1, id: "cobblemonarmory:meganium_petals" }
 				type: "item"
 			}]
-			x: -13.0d
-			y: 4.0d
+			x: -3.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -489,8 +489,8 @@
 				item: { count: 1, id: "cobblemonarmory:samurott_plating" }
 				type: "item"
 			}]
-			x: -10.1d
-			y: 5.7d
+			x: -1.7d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -505,8 +505,8 @@
 				item: { count: 1, id: "cobblemonarmory:sceptile_leaves" }
 				type: "item"
 			}]
-			x: -9.1d
-			y: 7.4d
+			x: 0.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -521,8 +521,8 @@
 				item: { count: 1, id: "cobblemonarmory:serperior_tail" }
 				type: "item"
 			}]
-			x: -9.1d
-			y: 10.8d
+			x: -19.2d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -537,8 +537,8 @@
 				item: { count: 1, id: "cobblemonarmory:swampert_skin" }
 				type: "item"
 			}]
-			x: -10.1d
-			y: 12.5d
+			x: -17.5d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -553,8 +553,8 @@
 				item: { count: 1, id: "cobblemonarmory:torterra_shell" }
 				type: "item"
 			}]
-			x: -13.0d
-			y: 14.2d
+			x: -15.7d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -569,8 +569,8 @@
 				item: { count: 1, id: "cobblemonarmory:typhlosion_fur" }
 				type: "item"
 			}]
-			x: -15.0d
-			y: 14.2d
+			x: -14.0d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -585,8 +585,8 @@
 				item: { count: 1, id: "cobblemonarmory:venusaur_flower" }
 				type: "item"
 			}]
-			x: -17.9d
-			y: 12.5d
+			x: -12.2d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -601,8 +601,8 @@
 				item: { count: 1, id: "cobblemonarmory:metagross_plate" }
 				type: "item"
 			}]
-			x: -18.9d
-			y: 10.8d
+			x: -10.5d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -617,8 +617,8 @@
 				item: { count: 1, id: "cobblemonarmory:corviknight_feathers" }
 				type: "item"
 			}]
-			x: -16.9d
-			y: 4.0d
+			x: -8.7d
+			y: 9.3d
 		}
 		{
 			dependencies: ["037AA61D23525E79"]
@@ -633,15 +633,15 @@
 				item: { count: 1, id: "cobblemonarmory:mimikyu_fabric" }
 				type: "item"
 			}]
-			x: -11.1d
-			y: 4.0d
+			x: -7.0d
+			y: 9.3d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "076293DC576AF100"
 			rewards: [{
 				id: "038402D83B92EA63"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -666,15 +666,15 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 5.2d
+			x: 5.2d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "20946EE88FF09EE5"
 			rewards: [{
 				id: "02D7740685B2AE93"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -699,15 +699,15 @@
 					type: "item"
 				}
 			]
-			x: 13.9d
-			y: 7.2d
+			x: 6.9d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "27D64AC961D7F889"
 			rewards: [{
 				id: "6277598B559399AF"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -732,15 +732,15 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 9.1d
+			x: 8.7d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "0D6009231D969D57"
 			rewards: [{
 				id: "676C487F2AE35986"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -765,15 +765,15 @@
 					type: "item"
 				}
 			]
-			x: 10.1d
-			y: 7.2d
+			x: 10.4d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "1A3536A6706D5652"
 			rewards: [{
 				id: "094E3F83F04AD393"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -798,15 +798,15 @@
 					type: "item"
 				}
 			]
-			x: 10.1d
-			y: 5.2d
+			x: 12.2d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "6B143CF1B75F913F"
 			rewards: [{
 				id: "1A31B0AC461ED90B"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -831,15 +831,15 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 3.3d
+			x: 13.9d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "6AD1E16E4021EEEB"
 			rewards: [{
 				id: "547BF1145092155B"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -864,15 +864,15 @@
 					type: "item"
 				}
 			]
-			x: 13.9d
-			y: 5.2d
+			x: 15.7d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "47BDD7EB813CFAF7"
 			rewards: [{
 				id: "55A2B547378A330A"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -897,15 +897,15 @@
 					type: "item"
 				}
 			]
-			x: 15.9d
-			y: 7.2d
+			x: 17.4d
+			y: 4.9d
 		}
 		{
 			dependencies: ["1563B974D5053DC1"]
 			id: "0A39421E7C5F6C6E"
 			rewards: [{
 				id: "2AF8533AC63637AC"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -930,15 +930,15 @@
 					type: "item"
 				}
 			]
-			x: 13.9d
-			y: 9.1d
+			x: 19.2d
+			y: 4.9d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "2B5A60DBA10A207A"
 			rewards: [{
 				id: "274C3D8C1E6A3988"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -963,15 +963,15 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 15.2d
+			x: -22.4d
+			y: 15.1d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "24C7D55FD0C843FF"
 			rewards: [{
 				id: "4FD2DB751F37BF1E"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -996,15 +996,15 @@
 					type: "item"
 				}
 			]
-			x: 10.7d
-			y: 16.2d
+			x: -20.7d
+			y: 17.0d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "28DF2EBC522B1639"
 			rewards: [{
 				id: "2976906D2814F2D8"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1029,15 +1029,15 @@
 					type: "item"
 				}
 			]
-			x: 10.7d
-			y: 18.1d
+			x: -18.9d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "62541DDFC9F6DBF2"
 			rewards: [{
 				id: "0B8F8AD04B9E8468"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1062,15 +1062,15 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 19.1d
+			x: -17.2d
+			y: 16.2d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "5559BA7FA779FB34"
 			rewards: [{
 				id: "59AAD606E14FECBE"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1095,15 +1095,15 @@
 					type: "item"
 				}
 			]
-			x: 7.3d
-			y: 18.1d
+			x: -15.4d
+			y: 14.1d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "40DBE51273FA5237"
 			rewards: [{
 				id: "4E95F5075A031C1D"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1128,15 +1128,15 @@
 					type: "item"
 				}
 			]
-			x: 7.3d
-			y: 16.2d
+			x: -13.7d
+			y: 12.8d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "43D9419B8C8ADF15"
 			rewards: [{
 				id: "2E51B1E2C60341CE"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1161,15 +1161,15 @@
 					type: "item"
 				}
 			]
-			x: 10.2d
-			y: 13.4d
+			x: -11.9d
+			y: 13.3d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "5939AE93023D539A"
 			rewards: [{
 				id: "32AF9A9EDEEFF7D6"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1184,15 +1184,15 @@
 					type: "item"
 				}
 			]
-			x: 11.7d
-			y: 20.0d
+			x: -10.2d
+			y: 15.2d
 		}
 		{
 			dependencies: ["2106084004DC5783"]
 			id: "2541F6D087DF72CE"
 			rewards: [{
 				id: "54B360C27314C1AA"
-				table_id: 5267424940070118430L
+				table_id: 4506154668164219670L
 				type: "random"
 			}]
 			tasks: [
@@ -1217,8 +1217,8 @@
 					type: "item"
 				}
 			]
-			x: 5.2d
-			y: 18.0d
+			x: -8.4d
+			y: 17.1d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1233,8 +1233,8 @@
 				item: { count: 1, id: "cobblemonarmory:bastiodon_shield" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 21.9d
+			x: 3.9d
+			y: 22.1d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1249,8 +1249,8 @@
 				item: { count: 1, id: "cobblemonarmory:tinkaton_hammer" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 21.9d
+			x: 3.1d
+			y: 23.7d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1265,8 +1265,8 @@
 				item: { count: 1, id: "cobblemonarmory:primeape_gloves" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 23.6d
+			x: 1.7d
+			y: 24.7d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1281,8 +1281,8 @@
 				item: { count: 1, id: "cobblemonarmory:starmie_sword" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 25.3d
+			x: 0.0d
+			y: 25.1d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1297,8 +1297,8 @@
 				item: { count: 1, id: "cobblemonarmory:sirfetchd_sword" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 25.3d
+			x: -1.7d
+			y: 24.7d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1313,8 +1313,8 @@
 				item: { count: 1, id: "cobblemonarmory:ceruledge_sword" }
 				type: "item"
 			}]
-			x: 0.1d
-			y: 23.6d
+			x: -3.1d
+			y: 23.7d
 		}
 		{
 			dependencies: ["4F9A6BC71234F763"]
@@ -1329,8 +1329,8 @@
 				item: { count: 1, id: "cobblemonarmory:metagross_hammer" }
 				type: "item"
 			}]
-			x: -0.9d
-			y: 21.9d
+			x: -3.9d
+			y: 22.1d
 		}
 		{
 			dependencies: ["3C209F1ED2E9C720"]
@@ -1349,8 +1349,8 @@
 				id: "2D159650BB00A09F"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 9.1d
+			x: 1.2d
+			y: 13.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1365,8 +1365,8 @@
 				item: { count: 1, id: "cobblemonarmory:reds_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.1d
+			x: -6.6d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1381,8 +1381,8 @@
 				item: { count: 1, id: "cobblemonarmory:ethans_hat" }
 				type: "item"
 			}]
-			x: 1.9d
-			y: 9.1d
+			x: -4.9d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1397,8 +1397,8 @@
 				item: { count: 1, id: "cobblemonarmory:kriss_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 11.0d
+			x: -3.1d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1413,8 +1413,8 @@
 				item: { count: 1, id: "cobblemonarmory:mays_hat" }
 				type: "item"
 			}]
-			x: -1.9d
-			y: 9.1d
+			x: -1.4d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1429,8 +1429,8 @@
 				item: { count: 1, id: "cobblemonarmory:dawns_hat" }
 				type: "item"
 			}]
-			x: -1.9d
-			y: 7.1d
+			x: 0.4d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1445,8 +1445,8 @@
 				item: { count: 1, id: "cobblemonarmory:leafs_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.2d
+			x: 2.1d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1461,15 +1461,15 @@
 				item: { count: 1, id: "cobblemonarmory:lyras_hat" }
 				type: "item"
 			}]
-			x: 1.9d
-			y: 7.1d
+			x: 3.9d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "7A19181749DE2FD0"
 			rewards: [{
 				id: "490A613F7B2BC51F"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1477,15 +1477,15 @@
 				item: { count: 1, id: "cobblemonarmory:nates_hat" }
 				type: "item"
 			}]
-			x: 3.9d
-			y: 9.1d
+			x: 5.6d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "7188269C04D32C61"
 			rewards: [{
 				id: "5E4B02EEB23B1247"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1493,15 +1493,15 @@
 				item: { count: 1, id: "cobblemonarmory:calems_hat" }
 				type: "item"
 			}]
-			x: 1.9d
-			y: 11.0d
+			x: 7.4d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "111B291C8E6A768E"
 			rewards: [{
 				id: "108DB12C03A2C8C4"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1509,15 +1509,15 @@
 				item: { count: 1, id: "cobblemonarmory:brendans_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 13.0d
+			x: 9.1d
+			y: 15.8d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "17E28EC76DC52823"
 			rewards: [{
 				id: "472B538A7FD1E3E2"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1525,15 +1525,15 @@
 				item: { count: 1, id: "cobblemonarmory:lucass_hat" }
 				type: "item"
 			}]
-			x: -1.9d
-			y: 11.0d
+			x: -6.6d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "5CDE2A396B93D663"
 			rewards: [{
 				id: "40463F3F6C5F7255"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1541,15 +1541,15 @@
 				item: { count: 1, id: "cobblemonarmory:hilberts_hat" }
 				type: "item"
 			}]
-			x: -3.9d
-			y: 9.1d
+			x: -4.9d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "608AC264E58E0589"
 			rewards: [{
 				id: "720BB47A82C5086B"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1557,15 +1557,15 @@
 				item: { count: 1, id: "cobblemonarmory:hildas_hat" }
 				type: "item"
 			}]
-			x: -3.9d
-			y: 7.1d
+			x: -3.1d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "6BC9EA6DF836E0ED"
 			rewards: [{
 				id: "4D770B4BEBE569D7"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1573,15 +1573,15 @@
 				item: { count: 1, id: "cobblemonarmory:rosas_hat" }
 				type: "item"
 			}]
-			x: -1.9d
-			y: 5.2d
+			x: -1.4d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "7B70D3009CFBD7A2"
 			rewards: [{
 				id: "108E5100D2C753E6"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1589,15 +1589,15 @@
 				item: { count: 1, id: "cobblemonarmory:serenas_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.2d
+			x: 0.4d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "095C579E5F43D818"
 			rewards: [{
 				id: "38E640FCA0ECD625"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1605,15 +1605,15 @@
 				item: { count: 1, id: "cobblemonarmory:selenes_hat" }
 				type: "item"
 			}]
-			x: 1.9d
-			y: 5.2d
+			x: 2.1d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "7EC8DBC37F3DD0EB"
 			rewards: [{
 				id: "3B66A290B21CAF7D"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1622,14 +1622,14 @@
 				type: "item"
 			}]
 			x: 3.9d
-			y: 7.1d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "3305CE8AD87E43D0"
 			rewards: [{
 				id: "45CA0FD76E31135B"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1637,15 +1637,15 @@
 				item: { count: 1, id: "cobblemonarmory:glorias_hat" }
 				type: "item"
 			}]
-			x: 5.8d
-			y: 9.1d
+			x: 5.6d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
 			id: "687F4DDBDC434751"
 			rewards: [{
 				id: "4EDF9C823FE86F76"
-				table_id: 302172728300095159L
+				table_id: 5267424940070118430L
 				type: "random"
 			}]
 			tasks: [{
@@ -1653,8 +1653,8 @@
 				item: { count: 1, id: "cobblemonarmory:victors_hat" }
 				type: "item"
 			}]
-			x: 3.9d
-			y: 11.0d
+			x: 7.4d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1669,8 +1669,8 @@
 				item: { count: 1, id: "cobblemonarmory:squirtle_glasses" }
 				type: "item"
 			}]
-			x: 1.9d
-			y: 13.0d
+			x: 9.1d
+			y: 17.5d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1685,8 +1685,8 @@
 				item: { count: 1, id: "cobblemonarmory:galarian_weezing_hat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 14.9d
+			x: -6.6d
+			y: 19.3d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1701,8 +1701,8 @@
 				item: { count: 1, id: "cobblemonarmory:slowking_crown" }
 				type: "item"
 			}]
-			x: -1.9d
-			y: 13.0d
+			x: -4.9d
+			y: 19.3d
 		}
 		{
 			dependencies: ["2772C5E8914C672C"]
@@ -1717,8 +1717,8 @@
 				item: { count: 1, id: "cobblemonarmory:greninja_scarf" }
 				type: "item"
 			}]
-			x: -3.9d
-			y: 11.0d
+			x: -3.1d
+			y: 19.3d
 		}
 		{
 			dependencies: ["3C209F1ED2E9C720"]
@@ -1737,8 +1737,8 @@
 				id: "0F83FA8630C43ED3"
 				type: "checkmark"
 			}]
-			x: -6.5d
-			y: 19.1d
+			x: 18.0d
+			y: 12.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1770,8 +1770,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 17.2d
+			x: 11.9d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1803,8 +1803,8 @@
 					type: "item"
 				}
 			]
-			x: -4.8d
-			y: 18.2d
+			x: 13.7d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1836,8 +1836,8 @@
 					type: "item"
 				}
 			]
-			x: -4.8d
-			y: 20.1d
+			x: 15.4d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1869,8 +1869,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 21.1d
+			x: 17.2d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1902,8 +1902,8 @@
 					type: "item"
 				}
 			]
-			x: -8.2d
-			y: 20.1d
+			x: 18.9d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1935,8 +1935,8 @@
 					type: "item"
 				}
 			]
-			x: -8.2d
-			y: 18.2d
+			x: 20.7d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -1968,8 +1968,8 @@
 					type: "item"
 				}
 			]
-			x: -5.3d
-			y: 15.4d
+			x: 22.4d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2001,8 +2001,8 @@
 					type: "item"
 				}
 			]
-			x: -3.4d
-			y: 16.8d
+			x: 24.2d
+			y: 15.1d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2034,8 +2034,8 @@
 					type: "item"
 				}
 			]
-			x: -2.6d
-			y: 19.1d
+			x: 11.9d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2067,8 +2067,8 @@
 					type: "item"
 				}
 			]
-			x: -3.3d
-			y: 21.4d
+			x: 13.7d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2100,8 +2100,8 @@
 					type: "item"
 				}
 			]
-			x: -5.2d
-			y: 22.8d
+			x: 15.4d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2123,8 +2123,8 @@
 					type: "item"
 				}
 			]
-			x: -7.7d
-			y: 22.9d
+			x: 17.2d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2156,8 +2156,8 @@
 					type: "item"
 				}
 			]
-			x: -9.6d
-			y: 21.5d
+			x: 18.9d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2189,8 +2189,8 @@
 					type: "item"
 				}
 			]
-			x: -10.4d
-			y: 19.2d
+			x: 20.7d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
@@ -2222,15 +2222,15 @@
 					type: "item"
 				}
 			]
-			x: -9.7d
-			y: 16.9d
+			x: 22.4d
+			y: 16.8d
 		}
 		{
 			dependencies: ["7F4E21884995DE8E"]
 			id: "2413F100693D7B7B"
 			rewards: [{
 				id: "466F42459EB16F0B"
-				table_id: 302172728300095159L
+				table_id: 3274955419317021438L
 				type: "random"
 			}]
 			tasks: [
@@ -2255,8 +2255,8 @@
 					type: "item"
 				}
 			]
-			x: -7.8d
-			y: 15.5d
+			x: 24.2d
+			y: 16.8d
 		}
 	]
 }

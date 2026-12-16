@@ -1,0 +1,79 @@
+{
+	id: "66D7632A34FDCE73"
+	loot_size: 1
+	order_index: 121
+	rewards: [
+		{
+			count: 4
+			id: "4F232E078629E744"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "362C2D21F3190E9A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xl"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "1EED66EDE28038C2"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "54941E79A3C5C552"
+			item: {
+				count: 1
+				id: "cobblemon:life_orb"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "36E1E65C50B9438D"
+			item: {
+				count: 1
+				id: "cobblemon:leftovers"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "221E41DCF9B7F6A6"
+			item: {
+				count: 1
+				id: "cobblemon:choice_scarf"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "6ED8BCE3000AB500"
+			item: {
+				count: 1
+				id: "cobblemon:choice_specs"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "733F6B2BF4A810BB"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

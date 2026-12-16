@@ -39,8 +39,8 @@
 				item: { count: 1, id: "sliceanddice:slicer" }
 				type: "item"
 			}]
-			x: -1.1d
-			y: -1.9d
+			x: -2.6d
+			y: 4.9d
 		}
 		{
 			dependencies: ["6EDE243199BC6582"]
@@ -60,7 +60,7 @@
 				}
 				{
 					id: "0E19E6370AAF1C2A"
-					table_id: 2202181107346178840L
+					table_id: 1872324271314295476L
 					type: "random"
 				}
 			]
@@ -69,8 +69,8 @@
 				item: { count: 1, id: "sliceanddice:sprinkler" }
 				type: "item"
 			}]
-			x: 1.1d
-			y: -1.9d
+			x: -0.9d
+			y: 4.9d
 		}
 		{
 			dependencies: ["6EDE243199BC6582"]
@@ -90,7 +90,7 @@
 				}
 				{
 					id: "5B2C4A04CE7C9B91"
-					table_id: 2281214814241415588L
+					table_id: 2202181107346178840L
 					type: "random"
 				}
 			]
@@ -99,8 +99,8 @@
 				item: { count: 1, id: "sliceanddice:floor_sprinkler" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 0.0d
+			x: 0.9d
+			y: 6.8d
 		}
 		{
 			dependencies: ["6EDE243199BC6582"]
@@ -129,8 +129,8 @@
 				item: { count: 1, id: "sliceanddice:fertilizer_bucket" }
 				type: "item"
 			}]
-			x: 1.1d
-			y: 1.9d
+			x: 2.6d
+			y: 7.2d
 		}
 		{
 			hide_dependent_lines: true

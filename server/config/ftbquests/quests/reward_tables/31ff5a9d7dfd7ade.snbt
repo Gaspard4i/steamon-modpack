@@ -1,0 +1,105 @@
+{
+	id: "31FF5A9D7DFD7ADE"
+	loot_size: 1
+	order_index: 135
+	rewards: [
+		{
+			count: 8
+			id: "6CE967E13C46B038"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "5D6CF59BE83F7548"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			id: "64D3042D7E0DF901"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "0A4675C5AD70AF4C"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "3AFE268D4D1CEBD3"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "034A6949E5FAEC74"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "441244802E7DDC19"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "0485B203902AEDC3"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 3
+			id: "155C579C6FFE371F"
+			item: {
+				count: 1
+				id: "cobblemon:choice_band"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "24C37B844BBDCD26"
+			item: {
+				count: 1
+				id: "cobblemon:zoom_lens"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "7CA444FD2A9AF2C3"
+			item: {
+				count: 1
+				id: "cobblemon:blunder_policy"
+			}
+			weight: 8.0f
+		}
+	]
+}

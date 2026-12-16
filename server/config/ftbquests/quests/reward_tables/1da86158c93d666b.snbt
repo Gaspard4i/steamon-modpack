@@ -1,0 +1,70 @@
+{
+	id: "1DA86158C93D666B"
+	loot_size: 1
+	order_index: 137
+	rewards: [
+		{
+			count: 2
+			id: "5F2D4FE5FB059B0C"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 3
+			id: "13DC1689E293194E"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "5D29C72D86484D93"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "1000B91DC53939D7"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "21636CC1A98B6D97"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "25BD274C01439E00"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_vase"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "15D672D78A701879"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

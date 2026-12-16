@@ -4,7 +4,7 @@
 	}
 	id: "52274822B6039DCC"
 	loot_size: 1
-	order_index: 22
+	order_index: 11
 	rewards: [
 		{
 			id: "594869C621F97C48"
@@ -134,6 +134,150 @@
 				id: "minecraft:flint"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "3D95BACC74571A22"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "6D578BAF1F5258F6"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6E6777C2DFB8D632"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "31657EBD9FB581D3"
+			item: {
+				count: 1
+				id: "cobblemon:sitrus_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "733874EB9DB3A83E"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "0C0E91968FE40ECF"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "2A1F1452880D206B"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "7F9F9432EAEFC848"
+			item: {
+				count: 1
+				id: "cobblemon:choice_band"
+			}
+			weight: 6.5f
+		}
+		{
+			id: "28DC569CEC9B1AA0"
+			item: {
+				count: 1
+				id: "cobblemon:assault_vest"
+			}
+			weight: 6.5f
+		}
+		{
+			id: "350B3772C2721735"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 9.5f
+		}
+		{
+			id: "77CC86D3707C1972"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.5f
+		}
+		{
+			count: 2
+			id: "1C7D3F6CB533086B"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 6.5f
+		}
+		{
+			id: "4199D53B182B719E"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 6.5f
+		}
+		{
+			id: "4B68F27C6E6DC077"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 6.5f
+		}
+		{
+			id: "47BDDD81AC2D72EC"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 9.5f
+		}
+		{
+			id: "5803563A9F8E0FE8"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 9.5f
+		}
+		{
+			id: "60B789F40766E355"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.5f
 		}
 	]
 }

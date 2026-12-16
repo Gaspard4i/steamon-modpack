@@ -4,7 +4,7 @@
 	}
 	id: "5997FF566D8C0C90"
 	loot_size: 1
-	order_index: 20
+	order_index: 9
 	rewards: [
 		{
 			count: 5
@@ -126,6 +126,117 @@
 				id: "minecraft:dirt"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "2E6EAC1D94649F2E"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "1F6273D6C3614F27"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "2BA5E1C70A8C0E10"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "7E20143DF955D51C"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "0D4A1AB26A8B13A9"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "650457053767E4D5"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "473AEFBE1067E5B6"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "4FEB82833851FE80"
+			item: {
+				count: 1
+				id: "cobblemon:expert_belt"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "6DD2FEFAEA0B037B"
+			item: {
+				count: 1
+				id: "cobblemon:focus_sash"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "5DCACDE0CDB11FE8"
+			item: {
+				count: 1
+				id: "cobblemon:assault_vest"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "61A9F48183B783D4"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "04D0B396E0B801E5"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "5CE24EC6CD05C73A"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 8.5f
 		}
 	]
 }

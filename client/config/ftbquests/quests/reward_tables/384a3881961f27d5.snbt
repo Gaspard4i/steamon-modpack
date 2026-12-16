@@ -4,7 +4,7 @@
 	}
 	id: "384A3881961F27D5"
 	loot_size: 1
-	order_index: 73
+	order_index: 60
 	rewards: [
 		{
 			id: "3DACFE22BBF4F678"
@@ -19,14 +19,6 @@
 			item: {
 				count: 1
 				id: "cobblemon:grip_claw"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "30CEBCA06AB0F9EE"
-			item: {
-				count: 1
-				id: "cobblemon:ring_target"
 			}
 			weight: 20.0f
 		}
@@ -183,6 +175,69 @@
 				id: "minecraft:spider_eye"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "3E823849F603C1EF"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "36B0B177C1D8A218"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "46591B98F00F2498"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "7DC80A147D6B5F16"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "757FDB52AA2B1B96"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "1A0A1C7FF811182D"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "480988BEA6D45890"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
 		}
 	]
 }

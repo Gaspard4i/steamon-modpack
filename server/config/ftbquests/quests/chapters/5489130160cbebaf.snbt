@@ -30,7 +30,7 @@
 				}
 				{
 					id: "414E8913BF758441"
-					table_id: 7631527828529494352L
+					table_id: 1129222737768345546L
 					type: "random"
 				}
 			]
@@ -39,8 +39,8 @@
 				item: { count: 1, id: "artifacts:cowboy_hat" }
 				type: "item"
 			}]
-			x: -1.1d
-			y: -1.9d
+			x: 0.0d
+			y: 4.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -60,7 +60,7 @@
 				}
 				{
 					id: "215DDDBE8884B606"
-					table_id: 7631527828529494352L
+					table_id: 1129222737768345546L
 					type: "random"
 				}
 			]
@@ -69,8 +69,8 @@
 				item: { count: 1, id: "artifacts:anglers_hat" }
 				type: "item"
 			}]
-			x: 1.1d
-			y: -1.9d
+			x: -8.8d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -99,8 +99,8 @@
 				item: { count: 1, id: "artifacts:night_vision_goggles" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 0.0d
+			x: -7.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -129,8 +129,8 @@
 				item: { count: 1, id: "artifacts:running_shoes" }
 				type: "item"
 			}]
-			x: 1.1d
-			y: 1.9d
+			x: -5.2d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -159,8 +159,8 @@
 				item: { count: 1, id: "artifacts:bunny_hoppers" }
 				type: "item"
 			}]
-			x: -1.1d
-			y: 1.9d
+			x: -3.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -189,8 +189,8 @@
 				item: { count: 1, id: "artifacts:flippers" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 0.0d
+			x: -1.8d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -219,8 +219,8 @@
 				item: { count: 1, id: "artifacts:aqua_dashers" }
 				type: "item"
 			}]
-			x: -3.4d
-			y: -1.9d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -249,8 +249,8 @@
 				item: { count: 1, id: "artifacts:rooted_boots" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -3.9d
+			x: 1.8d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -279,8 +279,8 @@
 				item: { count: 1, id: "artifacts:kitty_slippers" }
 				type: "item"
 			}]
-			x: 3.4d
-			y: -1.9d
+			x: 3.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -309,8 +309,8 @@
 				item: { count: 1, id: "artifacts:cloud_in_a_bottle" }
 				type: "item"
 			}]
-			x: 3.4d
-			y: 1.9d
+			x: 5.2d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -330,7 +330,7 @@
 				}
 				{
 					id: "3D119918829D493E"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -339,8 +339,8 @@
 				item: { count: 1, id: "artifacts:helium_flamingo" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.9d
+			x: 7.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -360,7 +360,7 @@
 				}
 				{
 					id: "18246AE5DE1F973A"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -369,8 +369,8 @@
 				item: { count: 1, id: "artifacts:digging_claws" }
 				type: "item"
 			}]
-			x: -3.4d
-			y: 1.9d
+			x: 8.8d
+			y: 6.5d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -390,7 +390,7 @@
 				}
 				{
 					id: "7952E135C080E1B3"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -399,8 +399,8 @@
 				item: { count: 1, id: "artifacts:feral_claws" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: -3.9d
+			x: -8.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -420,7 +420,7 @@
 				}
 				{
 					id: "7FE8A1B5EEC4D748"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -429,8 +429,8 @@
 				item: { count: 1, id: "artifacts:power_glove" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: -3.9d
+			x: -7.0d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -450,7 +450,7 @@
 				}
 				{
 					id: "436D1648616519F7"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -459,8 +459,8 @@
 				item: { count: 1, id: "artifacts:fire_gauntlet" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: -5.2d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -480,7 +480,7 @@
 				}
 				{
 					id: "47E8A399CFA7475C"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -489,8 +489,8 @@
 				item: { count: 1, id: "artifacts:pickaxe_heater" }
 				type: "item"
 			}]
-			x: 2.2d
-			y: 3.9d
+			x: -3.5d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -510,7 +510,7 @@
 				}
 				{
 					id: "2D4CDF7D5B95D298"
-					table_id: 7275585690563592678L
+					table_id: 7631527828529494352L
 					type: "random"
 				}
 			]
@@ -519,8 +519,8 @@
 				item: { count: 1, id: "artifacts:flame_pendant" }
 				type: "item"
 			}]
-			x: -2.2d
-			y: 3.9d
+			x: -1.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -549,8 +549,8 @@
 				item: { count: 1, id: "artifacts:cross_necklace" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 0.0d
+			x: 0.0d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -579,8 +579,8 @@
 				item: { count: 1, id: "artifacts:crystal_heart" }
 				type: "item"
 			}]
-			x: -5.6d
-			y: -1.9d
+			x: 1.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -609,8 +609,8 @@
 				item: { count: 1, id: "artifacts:panic_necklace" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: -3.9d
+			x: 3.5d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -630,7 +630,7 @@
 				}
 				{
 					id: "27230F45CC640358"
-					table_id: 9155013149842092232L
+					table_id: 7275585690563592678L
 					type: "random"
 				}
 			]
@@ -639,8 +639,8 @@
 				item: { count: 1, id: "artifacts:obsidian_skull" }
 				type: "item"
 			}]
-			x: -1.1d
-			y: -5.8d
+			x: 5.2d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -660,7 +660,7 @@
 				}
 				{
 					id: "5A243994079C4D2F"
-					table_id: 9155013149842092232L
+					table_id: 7275585690563592678L
 					type: "random"
 				}
 			]
@@ -669,8 +669,8 @@
 				item: { count: 1, id: "artifacts:antidote_vessel" }
 				type: "item"
 			}]
-			x: 1.1d
-			y: -5.8d
+			x: 7.0d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -690,7 +690,7 @@
 				}
 				{
 					id: "57C1774371135249"
-					table_id: 9155013149842092232L
+					table_id: 7275585690563592678L
 					type: "random"
 				}
 			]
@@ -699,8 +699,8 @@
 				item: { count: 1, id: "artifacts:charm_of_sinking" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -3.9d
+			x: 8.8d
+			y: 8.2d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -720,7 +720,7 @@
 				}
 				{
 					id: "55699F15B544E7D5"
-					table_id: 9155013149842092232L
+					table_id: 7275585690563592678L
 					type: "random"
 				}
 			]
@@ -729,8 +729,8 @@
 				item: { count: 1, id: "artifacts:lucky_scarf" }
 				type: "item"
 			}]
-			x: 5.6d
-			y: -1.9d
+			x: -8.8d
+			y: 10.0d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -759,68 +759,8 @@
 				item: { count: 1, id: "artifacts:golden_hook" }
 				type: "item"
 			}]
-			x: 5.6d
-			y: 1.9d
-		}
-		{
-			dependencies: ["37DE7FBC18A5A39B"]
-			icon: {
-				id: "artifacts:eternal_steak"
-			}
-			id: "780108061ABD74B3"
-			rewards: [
-				{
-					count: 3
-					id: "384DF41E8CAC8CEA"
-					item: {
-						count: 1
-						id: "numismatics:spur"
-					}
-					type: "item"
-				}
-				{
-					id: "3022E710AA19E93E"
-					table_id: 9155013149842092232L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "4355381BB5566441"
-				item: { count: 1, id: "artifacts:eternal_steak" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 3.9d
-		}
-		{
-			dependencies: ["37DE7FBC18A5A39B"]
-			icon: {
-				id: "artifacts:everlasting_beef"
-			}
-			id: "6D8BA447B116A596"
-			rewards: [
-				{
-					count: 3
-					id: "242980D31748C1F2"
-					item: {
-						count: 1
-						id: "numismatics:spur"
-					}
-					type: "item"
-				}
-				{
-					id: "4E216B5376FB4CE9"
-					table_id: 9155013149842092232L
-					type: "random"
-				}
-			]
-			tasks: [{
-				id: "25DF40B3306C6B65"
-				item: { count: 1, id: "artifacts:everlasting_beef" }
-				type: "item"
-			}]
-			x: 1.1d
-			y: 5.8d
+			x: -7.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -849,8 +789,8 @@
 				item: { count: 1, id: "artifacts:onion_ring" }
 				type: "item"
 			}]
-			x: -1.1d
-			y: 5.8d
+			x: -5.2d
+			y: 10.0d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -879,8 +819,8 @@
 				item: { count: 1, id: "artifacts:pocket_piston" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 3.9d
+			x: -3.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["37DE7FBC18A5A39B"]
@@ -900,7 +840,7 @@
 				}
 				{
 					id: "7B4E09F11B765214"
-					table_id: 9155013149842092232L
+					table_id: 351337644217932845L
 					type: "random"
 				}
 			]
@@ -909,8 +849,8 @@
 				item: { count: 1, id: "artifacts:scarf_of_invisibility" }
 				type: "item"
 			}]
-			x: -5.6d
-			y: 1.9d
+			x: -1.8d
+			y: 10.0d
 		}
 		{
 			hide_dependent_lines: true

@@ -1,0 +1,115 @@
+{
+	id: "389332110596E5E3"
+	loot_size: 1
+	order_index: 156
+	rewards: [
+		{
+			count: 8
+			id: "36C6047541CCD3DE"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 16
+			id: "50F105CC7FFEA5F5"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 12
+			id: "7AE34CACE3649802"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "2A31387CB9EAEB50"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "400F27379FA06C66"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "02C8DF604641B37C"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "46DE5FF6FD63CE70"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 6
+			id: "4C2E4BB917C7B14F"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "21E768B923BEFDBB"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "3C466F6CADC0E9C7"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "23D70173D37289AA"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "43FC61FA81D4E38C"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			weight: 8.0f
+		}
+	]
+}

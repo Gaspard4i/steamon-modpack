@@ -4,7 +4,7 @@
 	}
 	id: "5A0A9EB57BAB6140"
 	loot_size: 1
-	order_index: 103
+	order_index: 90
 	rewards: [
 		{
 			id: "3EE8339DECA14F88"
@@ -184,6 +184,69 @@
 				id: "minecraft:stick"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "7945F5959D2B3C1F"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "24EB2910ECA6C418"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 16
+			id: "3E9D68655BB12BAE"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "0C56C27159D6DB5C"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "747EDDB7DCBCD1A3"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "0B8D0BD03BE63D1F"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "31804A44BF3F2B03"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
 		}
 	]
 }

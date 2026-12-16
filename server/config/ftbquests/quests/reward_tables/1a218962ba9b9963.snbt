@@ -4,7 +4,7 @@
 	}
 	id: "1A218962BA9B9963"
 	loot_size: 1
-	order_index: 40
+	order_index: 28
 	rewards: [
 		{
 			id: "5A5D767F73561257"
@@ -184,6 +184,69 @@
 				id: "minecraft:cobblestone"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "458766D1FF21B207"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "16A9FE2F412478E8"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "322C3114086B0941"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "21F76504DABD40BE"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "219A1E1DE5D4BC23"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "6AEA31FC6645360A"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "0F6A3F498BE7E5A3"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
 		}
 	]
 }

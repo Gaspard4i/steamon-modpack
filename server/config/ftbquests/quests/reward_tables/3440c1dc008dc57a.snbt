@@ -4,7 +4,7 @@
 	}
 	id: "3440C1DC008DC57A"
 	loot_size: 1
-	order_index: 24
+	order_index: 13
 	rewards: [
 		{
 			count: 5
@@ -112,6 +112,136 @@
 				id: "minecraft:stick"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "6138266F72C32330"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "6B69E9FCB0686409"
+			item: {
+				count: 1
+				id: "cobblemon:paralyze_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "056DF3AA5AF9B362"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "4CE4046BBF5E903D"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "21782591D6435249"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "4A83421AA85D1BCE"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "366215F8F40FBEC5"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "31887990E030E4AC"
+			item: {
+				count: 1
+				id: "numismatics:sun"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 3
+			id: "1DAFF176AD30143F"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "45D636CC67D1883E"
+			item: {
+				count: 1
+				id: "minecraft:diamond_block"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "36FBBB743E895D56"
+			item: {
+				count: 1
+				id: "minecraft:ancient_debris"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "32FD1CA46CFE18EF"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "7FA8A8D87FF7598D"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "42E8D1A5F439D562"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 8.5f
+		}
+		{
+			id: "36CF1F0A7E64BBBC"
+			item: {
+				count: 1
+				id: "minecraft:cobweb"
+			}
+			weight: 8.5f
 		}
 	]
 }

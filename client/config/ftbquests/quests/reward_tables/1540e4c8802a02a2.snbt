@@ -4,7 +4,7 @@
 	}
 	id: "1540E4C8802A02A2"
 	loot_size: 1
-	order_index: 23
+	order_index: 12
 	rewards: [
 		{
 			count: 2
@@ -120,6 +120,118 @@
 				id: "minecraft:gravel"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "5AAA502C0F95AA22"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "639BEBB05D521F81"
+			item: {
+				count: 1
+				id: "cobblemon:pecha_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 3
+			id: "308EC4894B44367A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_xs"
+			}
+			weight: 14.0f
+		}
+		{
+			id: "4CD765424D0AD9AD"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "51535B7412C779CB"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "41D435D0A223128E"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "167BBAAFA55E8084"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 7.0f
+		}
+		{
+			id: "7C66B82406DA3951"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "07710808565356F7"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_block"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "57794E5DC9895799"
+			item: {
+				count: 1
+				id: "minecraft:gold_block"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "17B97D5CCEDBA691"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "0E7EDE4E02CAA95B"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "30B541DC8E5B6BA5"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 8.0f
 		}
 	]
 }

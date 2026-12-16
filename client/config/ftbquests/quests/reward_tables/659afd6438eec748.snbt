@@ -4,7 +4,7 @@
 	}
 	id: "659AFD6438EEC748"
 	loot_size: 1
-	order_index: 42
+	order_index: 30
 	rewards: [
 		{
 			count: 2
@@ -165,6 +165,69 @@
 				id: "minecraft:flint"
 			}
 			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "484F97F68A969AB3"
+			item: {
+				count: 1
+				id: "cobblemon:rawst_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "404E0293677E36D3"
+			item: {
+				count: 1
+				id: "cobblemon:burn_heal"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "0C4224745EE7D476"
+			item: {
+				count: 1
+				id: "minecraft:cooked_mutton"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "56BCDD1E6133E42F"
+			item: {
+				count: 1
+				id: "cobblemon:cheri_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "32ED08513EF61030"
+			item: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "293F218EE8A19E04"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "5E053B3B8240F5C0"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
 		}
 	]
 }
