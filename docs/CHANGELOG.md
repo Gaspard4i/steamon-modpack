@@ -6,6 +6,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Changed
+
+- Waystones teleport cost via Numismatics (Technophobia's compat, `technonw`
+  config): creative-mode players now pay the normal cost
+  (`creativeBypassesCost` set to `false`, was bypassing cost entirely);
+  raised the maximum teleport cost cap from 1024 to 4096 coins
+  (`maxCost`), allowing longer-distance warps to scale further before
+  hitting the ceiling.
+
 ## [2.0.1] - 2026-12-15 (release)
 
 ### Changed
