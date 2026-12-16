@@ -25,13 +25,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   raised the maximum teleport cost cap from 1024 to 4096 coins
   (`maxCost`), allowing longer-distance warps to scale further before
   hitting the ceiling.
-- Steamon Core bumped to 1.5.5: renamed the three rift structures
-  (Rift Site 1/2/3) to Nether Rift, Aether Rift and Otherside Rift;
-  fixed the purple/black checkerboard background on the "Places" and
-  "Steamon Story" advancement tabs (missing `parent`, now rooted under
+- Steamon Core bumped to 1.5.6: renamed the three rift structures
+  (Rift Site 1/2/3) to Nether Rift, Aether Rift and Otherside Rift,
+  including the actual structure ids (`steamoncore:nether_rift`,
+  `aether_rift`, `otherside_rift`), so `/locate` reflects the new names
+  too (note: rifts already generated in an existing world keep the old
+  id and stop being recognised; new worlds are unaffected); fixed the
+  purple/black checkerboard background on the "Places" and "Steamon
+  Story" advancement tabs (missing `parent`, now rooted under
   `steamoncore:places/root` and `steamoncore:story/root`); drastically
   reduced Dense Ores generation across the pack (count and rarity cut
-  on all 18 ore features), with ancient debris made even rarer on top.
+  on all 18 ore features), while ancient debris generation is unchanged
+  from its vanilla-pack baseline.
 - Steamon Trainers datapack bumped to 2.0.9 (fixes the same checkerboard
   issue for the RCT trainer advancements) and its companion resource
   pack to 0.2.5.
