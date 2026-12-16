@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Added
+
+- Chipped (mod, decorative furniture/blocks) and its dependency
+  Resourceful Lib.
+
 ### Changed
 
 - Waystones teleport cost via Numismatics (Technophobia's compat, `technonw`
