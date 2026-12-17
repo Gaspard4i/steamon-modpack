@@ -213,12 +213,23 @@ jobs:
       - name: Refresh and export
         id: export
         working-directory: ${{ needs.meta.outputs.variant }}
+        env:
+          CF_CLIENT_NAME_PREFIX: ${{ needs.meta.outputs.cf_client_name_prefix }}
+          VERSION: ${{ needs.meta.outputs.version }}
         run: |
           packwiz refresh
           # Modrinth pack (for Modrinth + GitHub Release): .mrpack format.
           packwiz modrinth export
           ls -la *.mrpack
-          MRPACK="$(ls *.mrpack | head -1)"
+          RAW="$(ls *.mrpack | head -1)"
+          # packwiz names the file after pack.toml's `name` field, which for
+          # Aeronautics contains a colon ("Steamon Plus: Create..."). Colons
+          # (and the other NTFS-reserved characters) break
+          # actions/upload-artifact outright ("Contains the following
+          # character: Colon"), so rename to a safe, pack-derived filename
+          # right away instead of relying on the pack's display name.
+          MRPACK="${CF_CLIENT_NAME_PREFIX}-${VERSION}.mrpack"
+          mv "$RAW" "$MRPACK"
           echo "MRPACK_PATH=${{ needs.meta.outputs.variant }}/$MRPACK" >> "$GITHUB_ENV"
           echo "mrpack_name=$MRPACK" >> "$GITHUB_OUTPUT"
 
