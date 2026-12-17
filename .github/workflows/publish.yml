@@ -729,11 +729,22 @@ jobs:
           # -s/--side both make the underlying installer reject with
           # UnrecognizedOptionException): it installs into the CURRENT
           # working directory, so cd into a throwaway dir first.
+          #
+          # --bootstrap-update-token is required: on every run the bootstrap
+          # checks api.github.com/repos/comp500/packwiz-installer/releases
+          # to fetch the actual packwiz-installer.jar, and an unauthenticated
+          # request there is capped at 60/hour - verified in practice: a
+          # 403 hit after a handful of releases tagged in quick succession,
+          # and --bootstrap-no-update alone just fails outright (it also
+          # skips the FIRST download, not just update checks). The default
+          # GITHUB_TOKEN raises that to 5000/hour, which is what we actually
+          # need, not skipping the download.
           curl -sSL -o /tmp/packwiz-installer-bootstrap.jar \
             https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
           mkdir -p /tmp/server-pack-build
           PACK_TOML="$GITHUB_WORKSPACE/server/pack.toml"
-          (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g "file://$PACK_TOML")
+          (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g \
+            --bootstrap-update-token "${{ github.token }}" "file://$PACK_TOML")
 
           mkdir -p /tmp/server-pack-zip
           cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
