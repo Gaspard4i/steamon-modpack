@@ -1,0 +1,288 @@
+name: Publish Modpack Variants
+
+# Publishes pack variants (currently just Aeronautics) as a thin overlay on
+# top of the main 2.0 pack, built fresh in CI every run instead of being kept
+# as a separate long-lived branch that needs a real git merge at every
+# release. The overlay is tiny (variants/aeronautics/, see that folder's
+# variant.toml): one extra mod per side, one renamed pack.toml `name`. There
+# is nothing there that can conflict, so there is nothing to merge.
+#
+# Runs automatically right after the main pack's "Publish Modpack" workflow
+# succeeds on a version tag, so a variant is never more than one run behind
+# the main pack, with no manual step required.
+on:
+  workflow_run:
+    workflows: ['Publish Modpack']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: 'Which variants/<name> overlay to publish'
+        required: true
+        type: string
+        default: aeronautics
+      pack-variant:
+        description: 'client or server'
+        required: true
+        type: choice
+        options: [client, server]
+      version:
+        description: 'Version (e.g. 2.0.2)'
+        required: true
+        type: string
+      channel:
+        description: 'Release channel'
+        required: true
+        type: choice
+        options: [alpha, beta, release]
+        default: alpha
+
+jobs:
+  publish-variant:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Detect variant, pack-variant, version and channel
+        id: meta
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            OVERLAY="${{ inputs.variant }}"
+            PACK_VARIANT="${{ inputs.pack-variant }}"
+            VERSION="${{ inputs.version }}"
+            CHANNEL="${{ inputs.channel }}"
+          else
+            # Re-parse the SAME tag format publish.yml's own "Detect variant,
+            # version and channel" step uses, so the two workflows can never
+            # silently drift apart on what a tag means.
+            TAG="${{ github.event.workflow_run.head_branch }}"
+            OVERLAY="aeronautics"
+            if [[ "$TAG" == *-client ]]; then
+              PACK_VARIANT=client; REST="${TAG%-client}"
+            elif [[ "$TAG" == *-server ]]; then
+              PACK_VARIANT=server; REST="${TAG%-server}"
+            else
+              echo "::notice::Triggering tag '$TAG' doesn't end with -client/-server, nothing to publish."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [[ "$REST" == *-alpha ]]; then CHANNEL=alpha; VERSION="${REST#v}"; VERSION="${VERSION%-alpha}"
+            elif [[ "$REST" == *-beta ]]; then CHANNEL=beta; VERSION="${REST#v}"; VERSION="${VERSION%-beta}"
+            elif [[ "$REST" == *-release ]]; then CHANNEL=release; VERSION="${REST#v}"; VERSION="${VERSION%-release}"
+            else CHANNEL=alpha; VERSION="${REST#v}"; fi
+          fi
+          if [ ! -d "variants/${OVERLAY}" ]; then
+            echo "::error::variants/${OVERLAY} does not exist."
+            exit 1
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "overlay=$OVERLAY" >> "$GITHUB_OUTPUT"
+          echo "pack_variant=$PACK_VARIANT" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "channel=$CHANNEL" >> "$GITHUB_OUTPUT"
+          echo "Detected: overlay=$OVERLAY pack_variant=$PACK_VARIANT version=$VERSION channel=$CHANNEL"
+
+      - name: Cache packwiz binary
+        if: steps.meta.outputs.skip != 'true'
+        id: cache-packwiz
+        uses: actions/cache@v4
+        with:
+          path: ~/go/bin/packwiz
+          key: packwiz-bin-v1
+
+      - name: Setup Go
+        if: steps.meta.outputs.skip != 'true' && steps.cache-packwiz.outputs.cache-hit != 'true'
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Install packwiz
+        if: steps.meta.outputs.skip != 'true' && steps.cache-packwiz.outputs.cache-hit != 'true'
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Add packwiz to PATH
+        if: steps.meta.outputs.skip != 'true'
+        run: echo "$HOME/go/bin" >> "$GITHUB_PATH"
+
+      # Stage the variant: copy the main pack's client/ or server/ folder,
+      # overlay this variant's extra files on top, patch pack.toml's name and
+      # version, then packwiz refresh to recompute index.toml's hash. All of
+      # this happens in a throwaway build/ directory so the repo's own
+      # client/ and server/ (the main pack, this run's checkout) are never
+      # touched - the overlay produces its own separate, disposable pack.
+      - name: Stage variant pack
+        if: steps.meta.outputs.skip != 'true'
+        env:
+          PACK_VARIANT: ${{ steps.meta.outputs.pack_variant }}
+          OVERLAY: ${{ steps.meta.outputs.overlay }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -euo pipefail
+          BUILD="build/${PACK_VARIANT}"
+          rm -rf "$BUILD"
+          mkdir -p "$(dirname "$BUILD")"
+          cp -r "$PACK_VARIANT" "$BUILD"
+
+          # Overlay: copy every file under variants/<overlay>/<pack_variant>/
+          # on top, preserving its relative path (currently just mods/*.pw.toml,
+          # but this generalizes to any future per-variant file without
+          # workflow changes).
+          OVERLAY_DIR="variants/${OVERLAY}/${PACK_VARIANT}"
+          if [ -d "$OVERLAY_DIR" ]; then
+            cp -r "$OVERLAY_DIR"/. "$BUILD"/
+          fi
+
+          NAME="$(python3 -c "
+          import tomllib
+          with open('variants/${OVERLAY}/variant.toml', 'rb') as f:
+              print(tomllib.load(f)['${PACK_VARIANT}']['name'])
+          ")"
+          sed -i "s/^name = \".*\"/name = \"${NAME}\"/" "$BUILD/pack.toml"
+          sed -i "s/^version = \".*\"/version = \"${VERSION}\"/" "$BUILD/pack.toml"
+
+          echo "VARIANT_DIR=$BUILD" >> "$GITHUB_ENV"
+          echo "Staged: $NAME ($BUILD)"
+
+      - name: Refresh and export
+        if: steps.meta.outputs.skip != 'true'
+        working-directory: ${{ env.VARIANT_DIR }}
+        run: |
+          packwiz refresh
+          packwiz modrinth export
+          MRPACK="$(ls *.mrpack | head -1)"
+          echo "MRPACK_PATH=${{ env.VARIANT_DIR }}/$MRPACK" >> "$GITHUB_ENV"
+
+      # Smoke test, same checks as the main pack's "Validate modpack" step
+      # (inlined rather than factored out, to avoid a cross-workflow script
+      # dependency for a handful of lines).
+      - name: Validate modpack (smoke test)
+        if: steps.meta.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          python3 - "$MRPACK_PATH" << 'PYEOF'
+          import sys, json, zipfile, os
+          path = sys.argv[1]
+          if not os.path.exists(path):
+              sys.exit(f"[FAIL] mrpack file missing: {path}")
+          if os.path.getsize(path) < 1000:
+              sys.exit(f"[FAIL] mrpack suspiciously small")
+          with zipfile.ZipFile(path) as z:
+              if z.testzip():
+                  sys.exit("[FAIL] corrupt zip entry")
+              if 'modrinth.index.json' not in z.namelist():
+                  sys.exit("[FAIL] modrinth.index.json missing")
+              idx = json.loads(z.read('modrinth.index.json'))
+          if idx.get('formatVersion') != 1:
+              sys.exit(f"[FAIL] unexpected formatVersion: {idx.get('formatVersion')}")
+          print("[smoke] OK")
+          PYEOF
+
+      # Pushed to the variant's OWN Modrinth project, set as a repo variable
+      # once that project exists (mirrors the main pack's MODRINTH_PROJECT_ID
+      # pattern in publish.yml). No-ops with a clear notice until then, so
+      # this workflow runs safely on every tag even before Gaspard creates
+      # the Aeronautics Modrinth page.
+      - name: Publish to Modrinth
+        if: steps.meta.outputs.skip != 'true' && vars.AERONAUTICS_MODRINTH_PROJECT_ID != ''
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          MR_PROJECT_ID: ${{ vars.AERONAUTICS_MODRINTH_PROJECT_ID }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_VARIANT: ${{ steps.meta.outputs.pack_variant }}
+        run: |
+          set -euo pipefail
+          if [ "$PACK_VARIANT" != "client" ]; then
+            echo "Server variant: Modrinth only lists the client pack (same policy as the main pack), skipping."
+            exit 0
+          fi
+          MRPACK_FILE="$(basename "$MRPACK_PATH")"
+          NAME="Steamon Aeronautics ${VERSION} (${CHANNEL})"
+          FEATURED=false
+          if [ "$CHANNEL" = "release" ]; then FEATURED=true; fi
+
+          NAME="$NAME" VERSION_NUMBER="$VERSION" VERSION_TYPE="$CHANNEL" \
+              FEATURED="$FEATURED" MRPACK_FILE="$MRPACK_FILE" MR_PROJECT_ID="$MR_PROJECT_ID" \
+              python3 - <<'PYEOF' > /tmp/mr_data.json
+          import json, os
+          print(json.dumps({
+              'name': os.environ['NAME'],
+              'version_number': os.environ['VERSION_NUMBER'],
+              'changelog': 'See the main Steamon modpack changelog on Modrinth/GitHub for details - this variant tracks it release for release.',
+              'project_id': os.environ['MR_PROJECT_ID'],
+              'dependencies': [],
+              'game_versions': ['1.21.1'],
+              'version_type': os.environ['VERSION_TYPE'],
+              'loaders': ['neoforge'],
+              'featured': os.environ['FEATURED'] == 'true',
+              'status': 'listed',
+              'file_parts': [os.environ['MRPACK_FILE']],
+          }))
+          PYEOF
+
+          EXISTING_ID=$(curl -s \
+              -H "Authorization: $MODRINTH_TOKEN" \
+              -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+              "https://api.modrinth.com/v2/project/${MR_PROJECT_ID}/version" \
+              | VERSION_NUMBER="$VERSION" python3 -c "
+          import json, sys, os
+          vn = os.environ['VERSION_NUMBER']
+          for v in json.load(sys.stdin):
+              if v.get('version_number') == vn:
+                  print(v['id']); break
+          ")
+          if [ -n "$EXISTING_ID" ]; then
+            echo "Modrinth version $VERSION already exists ($EXISTING_ID), skipping upload."
+            exit 0
+          fi
+          HTTP=$(curl -s -o /tmp/mr_resp.json -w "%{http_code}" \
+            -X POST "https://api.modrinth.com/v2/version" \
+            -H "Authorization: $MODRINTH_TOKEN" \
+            -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+            -F "data=@/tmp/mr_data.json;type=application/json" \
+            -F "${MRPACK_FILE}=@${MRPACK_PATH};type=application/x-modrinth-modpack+zip")
+          echo "HTTP: $HTTP"; cat /tmp/mr_resp.json; echo
+          if [ "$HTTP" != "200" ]; then exit 1; fi
+
+      # CurseForge publish for Aeronautics is intentionally left out for now:
+      # the main pack's CF-native zip step (publish.yml, "Build CF-native
+      # zip") carries ~150 lines of hard-won fingerprint/override-resolution
+      # logic specific to the exact mod set and their individual CF
+      # licensing quirks. That logic would need re-validating mod by mod for
+      # Aeronautics (one extra mod: Create Aeronautics itself), which is real
+      # work someone should sign off on deliberately rather than this
+      # workflow silently reusing untested logic against a second CF project.
+      # TODO(Gaspard): once an Aeronautics CurseForge project exists, decide
+      # whether to extend this step or factor publish.yml's CF logic out into
+      # something both workflows can call.
+      - name: CurseForge publish (not yet implemented)
+        if: steps.meta.outputs.skip != 'true' && steps.meta.outputs.pack_variant == 'client'
+        run: |
+          echo "::notice::Aeronautics CurseForge publish is not implemented yet (see workflow comment). Modrinth-only for now."
+
+      - name: Update stable "aeronautics-latest" release
+        if: steps.meta.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_VARIANT: ${{ steps.meta.outputs.pack_variant }}
+        run: |
+          set -euo pipefail
+          TAG="aeronautics-${PACK_VARIANT}-latest"
+          ASSET="Steamon-Aeronautics-$(echo "$PACK_VARIANT" | sed 's/./\U&/').mrpack"
+          cp "$MRPACK_PATH" "$ASSET"
+          NOTES="Always-latest Steamon Aeronautics ${PACK_VARIANT} pack. Current: ${VERSION} (${CHANNEL}). Built automatically from the main Steamon pack plus the Create Aeronautics overlay."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "Steamon Aeronautics (latest $PACK_VARIANT)" --notes "$NOTES"
+            gh release upload "$TAG" "$ASSET" --clobber
+          else
+            gh release create "$TAG" "$ASSET" --title "Steamon Aeronautics (latest $PACK_VARIANT)" --notes "$NOTES" --prerelease
+          fi

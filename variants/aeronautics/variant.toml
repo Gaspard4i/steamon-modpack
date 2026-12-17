@@ -1,0 +1,14 @@
+# Overlay manifest for the "Steamon Plus: Create Aeronautics" variant.
+#
+# This is the ENTIRE diff from the main pack: one extra mod per side (see
+# client/mods/ and server/mods/ next to this file) and a renamed pack.toml
+# `name` field. CI builds the variant by copying client/ and server/ as-is,
+# overlaying these mod files on top, and patching `name` to the values below
+# - no separate long-lived branch, no git merge, no drift to reconcile at
+# release time. See .github/workflows/publish-variants.yml.
+
+[client]
+name = "Steamon Plus: Create Aeronautics Client"
+
+[server]
+name = "Steamon Plus: Create Aeronautics Server"
