@@ -73,6 +73,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   was removed earlier when Tree Harvester was replaced by TreeChop,
   breaking the server pack build. Nothing else needs it.
 
+## [0.0.3-citest] - 2026-12-17 (alpha)
+
+### Added
+
+- CI test entry, published only as a throwaway alpha tag to verify the
+  server pack after removing Double Doors. Removed once confirmed.
+
 ## [0.0.2-citest] - 2026-12-17 (alpha)
 
 ### Added
