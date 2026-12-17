@@ -67,6 +67,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   chapter; Eternal Steak and Everlasting Beef removed (disabled item);
   17 unused reward tables removed.
 
+### Removed
+
+- Double Doors (server-only mod): hard depended on Collective, which
+  was removed earlier when Tree Harvester was replaced by TreeChop,
+  breaking the server pack build. Nothing else needs it.
+
 ## [0.0.2-citest] - 2026-12-17 (alpha)
 
 ### Added
