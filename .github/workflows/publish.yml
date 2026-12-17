@@ -3,12 +3,14 @@ name: Publish Modpack
 on:
   push:
     tags:
-      # Tag format: v<version>-<channel>-<variant>
+      # Tag format: v<version>-<channel>-<variant>[-aeronautics]
       #   channel  = alpha | beta | release
       #   variant  = client | server
       # e.g. v0.3.0-alpha-client, v0.3.0-beta-server, v1.0.0-release-client
       - 'v*-client'
       - 'v*-server'
+      - 'v*-client-aeronautics'
+      - 'v*-server-aeronautics'
   workflow_dispatch:
     inputs:
       variant:
@@ -26,6 +28,12 @@ on:
         type: choice
         options: [alpha, beta, release]
         default: alpha
+      pack:
+        description: 'Pack project to publish'
+        required: true
+        type: choice
+        options: [steamon, aeronautics]
+        default: steamon
 
 jobs:
   publish:
@@ -39,19 +47,32 @@ jobs:
 
       - name: Detect variant, version and channel
         id: meta
+        env:
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_PROJECT_ID_AERONAUTICS: ${{ vars.MODRINTH_PROJECT_ID_AERONAUTICS }}
+          CURSEFORGE_ID: ${{ vars.CURSEFORGE_ID }}
+          CURSEFORGE_ID_AERONAUTICS: ${{ vars.CURSEFORGE_ID_AERONAUTICS }}
         run: |
           if [ -n "${{ inputs.variant }}" ]; then
             VARIANT="${{ inputs.variant }}"
             VERSION="${{ inputs.version }}"
             CHANNEL="${{ inputs.channel }}"
+            PACK="${{ inputs.pack }}"
+            PACK="${PACK:-steamon}"
           else
             TAG="${GITHUB_REF_NAME}"        # e.g. v0.3.0-alpha-client
-            if [[ "$TAG" == *-client ]]; then
+            if [[ "$TAG" == *-client-aeronautics ]]; then
+              VARIANT=client; PACK=aeronautics; REST="${TAG%-client-aeronautics}"
+            elif [[ "$TAG" == *-server-aeronautics ]]; then
+              VARIANT=server; PACK=aeronautics; REST="${TAG%-server-aeronautics}"
+            elif [[ "$TAG" == *-client ]]; then
               VARIANT=client; REST="${TAG%-client}"
+              PACK=steamon
             elif [[ "$TAG" == *-server ]]; then
               VARIANT=server; REST="${TAG%-server}"
+              PACK=steamon
             else
-              echo "Tag does not end with -client or -server"; exit 1
+              echo "Tag does not end with a supported client/server suffix"; exit 1
             fi
             # REST = v<version>-<channel>  (channel optional, defaults to alpha)
             if [[ "$REST" == *-alpha ]]; then CHANNEL=alpha; VERSION="${REST#v}"; VERSION="${VERSION%-alpha}"
@@ -59,12 +80,53 @@ jobs:
             elif [[ "$REST" == *-release ]]; then CHANNEL=release; VERSION="${REST#v}"; VERSION="${VERSION%-release}"
             else CHANNEL=alpha; VERSION="${REST#v}"; fi
           fi
+          if [ "$PACK" = aeronautics ]; then
+            PACK_DISPLAY="Steamon Plus: Create Aeronautics"
+            MR_PROJECT_ID="${MODRINTH_PROJECT_ID_AERONAUTICS:-}"
+            CF_PROJECT_ID="${CURSEFORGE_ID_AERONAUTICS:-}"
+            CLIENT_TAG=latest-aeronautics
+            SERVER_TAG=server-latest-aeronautics
+            CLIENT_ASSET="Steamon-Client.mrpack"
+            SERVER_ASSET="Steamon-Server.mrpack"
+            CF_CLIENT_NAME_PREFIX="Steamon-Aeronautics"
+            MODRINTH_URL="https://modrinth.com/modpack/steamon-plus-create-aeronautics"
+            CURSEFORGE_URL="https://www.curseforge.com/minecraft/modpacks/steamon-plus-create-aeronautics"
+            if [ -z "$MR_PROJECT_ID" ] || [ -z "$CF_PROJECT_ID" ]; then
+              echo "::error::Aeronautics project IDs are not configured."
+              exit 1
+            fi
+          elif [ "$PACK" = steamon ]; then
+            PACK_DISPLAY="Steamon"
+            MR_PROJECT_ID="${MODRINTH_PROJECT_ID:-CR2XFGJ4}"
+            CF_PROJECT_ID="${CURSEFORGE_ID:-}"
+            CLIENT_TAG=latest
+            SERVER_TAG=server-latest
+            CLIENT_ASSET="Steamon-Client.mrpack"
+            SERVER_ASSET="Steamon-Server.mrpack"
+            CF_CLIENT_NAME_PREFIX="Steamon"
+            MODRINTH_URL="https://modrinth.com/modpack/steamon"
+            CURSEFORGE_URL="https://www.curseforge.com/minecraft/modpacks/steamon"
+          else
+            echo "::error::Unsupported pack project: $PACK"
+            exit 1
+          fi
           echo "variant=$VARIANT" >> "$GITHUB_OUTPUT"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "channel=$CHANNEL" >> "$GITHUB_OUTPUT"
+          echo "pack=$PACK" >> "$GITHUB_OUTPUT"
+          echo "pack_display=$PACK_DISPLAY" >> "$GITHUB_OUTPUT"
+          echo "modrinth_project_id=$MR_PROJECT_ID" >> "$GITHUB_OUTPUT"
+          echo "curseforge_id=$CF_PROJECT_ID" >> "$GITHUB_OUTPUT"
+          echo "client_tag=$CLIENT_TAG" >> "$GITHUB_OUTPUT"
+          echo "server_tag=$SERVER_TAG" >> "$GITHUB_OUTPUT"
+          echo "client_asset=$CLIENT_ASSET" >> "$GITHUB_OUTPUT"
+          echo "server_asset=$SERVER_ASSET" >> "$GITHUB_OUTPUT"
+          echo "cf_client_name_prefix=$CF_CLIENT_NAME_PREFIX" >> "$GITHUB_OUTPUT"
+          echo "modrinth_url=$MODRINTH_URL" >> "$GITHUB_OUTPUT"
+          echo "curseforge_url=$CURSEFORGE_URL" >> "$GITHUB_OUTPUT"
           DISPLAY="$(echo "$VARIANT" | sed 's/.*/\u&/')"
           echo "display=$DISPLAY" >> "$GITHUB_OUTPUT"
-          echo "Detected: variant=$VARIANT version=$VERSION channel=$CHANNEL"
+          echo "Detected: pack=$PACK variant=$VARIANT version=$VERSION channel=$CHANNEL"
 
       # Cache the compiled packwiz binary across runs (gain ~40s/run).
       # Key is bumped when we want to force a rebuild (e.g. new packwiz feature).
@@ -88,6 +150,30 @@ jobs:
       - name: Add packwiz to PATH
         run: echo "$HOME/go/bin" >> "$GITHUB_PATH"
 
+      # Aeronautics has no long-lived branch of its own: it's the main pack
+      # (checked out above, same commit) plus the tiny overlay in
+      # variants/aeronautics/ (one extra mod per side, a renamed pack.toml
+      # `name`). Applied in place on client/ or server/ of THIS checkout,
+      # which is fresh and thrown away at the end of the run, so there's
+      # nothing to merge or keep in sync by hand at release time.
+      - name: Apply Aeronautics overlay
+        if: steps.meta.outputs.pack == 'aeronautics'
+        env:
+          VARIANT: ${{ steps.meta.outputs.variant }}
+        run: |
+          set -euo pipefail
+          OVERLAY_DIR="variants/aeronautics/${VARIANT}"
+          if [ -d "$OVERLAY_DIR" ]; then
+            cp -r "$OVERLAY_DIR"/. "${VARIANT}"/
+          fi
+          NAME="$(python3 -c "
+          import tomllib
+          with open('variants/aeronautics/variant.toml', 'rb') as f:
+              print(tomllib.load(f)['${VARIANT}']['name'])
+          ")"
+          sed -i "s/^name = \".*\"/name = \"${NAME}\"/" "${VARIANT}/pack.toml"
+          echo "Overlaid Aeronautics onto ${VARIANT}/ (name=${NAME})"
+
       - name: Bump pack version
         working-directory: ${{ steps.meta.outputs.variant }}
         run: |
@@ -110,6 +196,7 @@ jobs:
         working-directory: client
         env:
           VERSION: ${{ steps.meta.outputs.version }}
+          CF_NAME_PREFIX: ${{ steps.meta.outputs.cf_client_name_prefix }}
           CF_CORE_KEY: ${{ secrets.CF_CORE_KEY }}
         run: |
           set -euo pipefail
@@ -222,13 +309,29 @@ jobs:
           rm -f *.zip
           packwiz curseforge export -y
           ORIG="$(ls *.zip | head -1)"
-          CF_NAME="Steamon-${VERSION}.zip"
+          CF_NAME="${CF_NAME_PREFIX}-${VERSION}.zip"
           mv "$ORIG" "$CF_NAME"
           echo "CF_ZIP_PATH=client/$CF_NAME" >> "$GITHUB_ENV"
 
           # Inspect the zip and report what is still in overrides/mods/ (should be
           # only the known Modrinth-only mods; anything else is a resolution gap).
           mkdir -p _check && (cd _check && unzip -oq "../$CF_NAME")
+          python3 - "$CF_NAME" <<'PYEOF'
+          import json, sys, zipfile
+          with zipfile.ZipFile(sys.argv[1]) as archive:
+              names = [name.lower() for name in archive.namelist()]
+              if any('nochatreports' in name or 'no-chat-reports' in name for name in names):
+                  raise SystemExit("[FAIL] No Chat Reports must not be present in the CurseForge build.")
+              manifest = json.loads(archive.read('manifest.json'))
+          blocked = [
+              item for item in manifest.get('files', [])
+              if str(item.get('projectID')) == '634062'
+              or str(item.get('fileID')) == '5885735'
+          ]
+          if blocked:
+              raise SystemExit("[FAIL] CurseForge manifest still references removed No Chat Reports.")
+          print("[guard] No Chat Reports is absent from the CurseForge archive and manifest.")
+          PYEOF
           REFS=$(python3 -c "import json;print(len(json.load(open('_check/manifest.json')).get('files',[])))")
           OVR_JARS=$(ls _check/overrides/mods/*.jar 2>/dev/null | wc -l || echo 0)
           echo "manifest refs=$REFS | overrides/mods jars=$OVR_JARS"
@@ -521,29 +624,32 @@ jobs:
           print("[depcheck] All mandatory dependencies satisfied")
           PYEOF
 
-      # Extract this version's section from docs/CHANGELOG.md so we can feed
-      # the SAME English changelog text to Modrinth, CurseForge and the
+      # Extract this version's section from the selected pack's changelog so we
+      # can feed the SAME English text to Modrinth, CurseForge and the
       # Discord embed instead of a placeholder. Fails hard if the version's
       # section is missing. Enforces the 'no tag without changelog' rule.
+      # Needed by both variants: client CF/Modrinth upload, and the server
+      # pack's CurseForge changelog (see the server pack steps below).
       - name: Extract changelog for this version
-        if: steps.meta.outputs.variant == 'client'
         id: changelog
         env:
           VERSION: ${{ steps.meta.outputs.version }}
+          PACK: ${{ steps.meta.outputs.pack }}
         run: |
           set -euo pipefail
           python3 - << 'PYEOF'
           import os, re, pathlib
           version = os.environ['VERSION']
-          src = pathlib.Path('docs/CHANGELOG.md').read_text(encoding='utf-8')
+          changelog_path = 'docs/CHANGELOG-AERONAUTICS.md' if os.environ['PACK'] == 'aeronautics' else 'docs/CHANGELOG.md'
+          src = pathlib.Path(changelog_path).read_text(encoding='utf-8')
           # Match ## [X.Y.Z] ... up to the next ## [ heading (or EOF)
           pat = re.compile(rf'^## \[{re.escape(version)}\][^\n]*\n(.*?)(?=^## \[|\Z)', re.S | re.M)
           m = pat.search(src)
           if not m:
-              raise SystemExit(f"[FAIL] No '## [{version}]' section in docs/CHANGELOG.md, add one before tagging.")
+              raise SystemExit(f"[FAIL] No '## [{version}]' section in {changelog_path}, add one before tagging.")
           body = m.group(1).strip()
           if not body:
-              raise SystemExit(f"[FAIL] Section '## [{version}]' is empty in docs/CHANGELOG.md.")
+              raise SystemExit(f"[FAIL] Section '## [{version}]' is empty in {changelog_path}.")
           print(f"[changelog] Extracted {len(body)} chars for v{version}")
           print(body[:300] + ('...' if len(body) > 300 else ''))
           # Multiline-safe export via heredoc
@@ -570,25 +676,199 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.meta.outputs.version }}
           CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
+          SERVER_TAG: ${{ steps.meta.outputs.server_tag }}
+          SERVER_ASSET: ${{ steps.meta.outputs.server_asset }}
         run: |
           set -euo pipefail
           # Stable, never-changing server pack URL for the panel's MODRINTH_MODPACK:
-          #   .../releases/download/server-latest/Steamon-Server.mrpack
+          #   .../releases/download/<server tag>/<server asset>
           # Fixed tag + fixed asset filename, clobbered each server release, so the
           # panel never needs its Modpack URL changed when a new version ships.
-          ASSET="Steamon-Server.mrpack"
+          ASSET="$SERVER_ASSET"
           cp "$MRPACK_PATH" "$ASSET"
-          NOTES="Always-latest Steamon server pack for self-hosting (not on Modrinth, client only). This download link never changes. Current: ${VERSION} (${CHANNEL}). Point the panel's Modpack URL here for auto-sync."
-          if gh release view server-latest >/dev/null 2>&1; then
-            gh release edit server-latest --title "Steamon (latest server)" --notes "$NOTES"
-            gh release upload server-latest "$ASSET" --clobber
+          NOTES="Always-latest ${PACK_DISPLAY} server pack for self-hosting (not on Modrinth, client only). This download link never changes. Current: ${VERSION} (${CHANNEL}). Point the panel's Modpack URL here for auto-sync."
+          if gh release view "$SERVER_TAG" >/dev/null 2>&1; then
+            gh release edit "$SERVER_TAG" --title "${PACK_DISPLAY} (latest server)" --notes "$NOTES"
+            gh release upload "$SERVER_TAG" "$ASSET" --clobber
           else
-            gh release create server-latest "$ASSET" --title "Steamon (latest server)" --notes "$NOTES" --prerelease
+            gh release create "$SERVER_TAG" "$ASSET" --title "${PACK_DISPLAY} (latest server)" --notes "$NOTES" --prerelease
           fi
           REPO="${GITHUB_REPOSITORY}"
-          DL_URL="https://github.com/${REPO}/releases/download/server-latest/${ASSET}"
+          DL_URL="https://github.com/${REPO}/releases/download/${SERVER_TAG}/${ASSET}"
           echo "Stable server pack URL: $DL_URL"
           echo "::notice title=Server pack URL::$DL_URL, already wired in the panel (Modpack section)."
+
+      # CurseForge "server pack" per https://blog.curseforge.com/server-packs-tutorial/:
+      # just a zip of mods/ + config/ (+ optional run scripts, server.properties,
+      # server-icon.png), uploaded as an "Additional File" attached to the CLIENT
+      # file of the same version via `parentFileID`. No installer/launcher jar
+      # required by CurseForge itself.
+      #
+      # Unlike the client CF-native zip (which ships manifest refs + overrides,
+      # resolved against CF's own hosted files), the server pack needs REAL mod
+      # jars on disk: packwiz-installer (the same tool the production server
+      # uses to sync, see docs/reference on gazai) materializes them from the
+      # local server/ pack without needing a public pack.toml URL.
+      #
+      # packwiz's side= field already does the clientside filtering that
+      # ServerPackCreator's mod-scanning exists to automate: server/mods only
+      # ever contains side="server"/"both" entries (client/mods holds the
+      # side="client" ones), so whatever packwiz-installer pulls down here IS
+      # the correct server-side mod list already, no extra filtering needed.
+      - name: Build CurseForge server pack
+        if: steps.meta.outputs.variant == 'server' && steps.meta.outputs.curseforge_id != ''
+        working-directory: server
+        run: |
+          set -euo pipefail
+
+          # FTB Quests/Library/Teams are CurseForge-only (All Rights Reserved)
+          # and never live in the repo's server/mods, same reason the client
+          # CF-native zip injects them separately (see "Build CF-native zip"
+          # step above). They run server-side too (FTB Quests needs its data
+          # synced to the server), so the server pack needs them as well.
+          packwiz curseforge add --addon-id 404465 --file-id 9650381 -y   # FTB Library 2101.1.40
+          packwiz curseforge add --addon-id 289412 --file-id 9650792 -y  # FTB Quests  2101.1.39
+          packwiz curseforge add --addon-id 404468 --file-id 9434081 -y   # FTB Teams   2101.1.12
+          packwiz refresh
+
+          # packwiz-installer needs a real pack.toml path (local file:// works,
+          # no need to publish one). -g = no GUI (headless, required in CI).
+          curl -sSL -o /tmp/packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+          mkdir -p /tmp/server-pack-build
+          java -jar /tmp/packwiz-installer-bootstrap.jar -g -s server \
+            "file://$(pwd)/pack.toml" --create-at /tmp/server-pack-build
+
+          mkdir -p /tmp/server-pack-zip
+          cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
+          # config/ is small enough to ship wholesale (no clientside split
+          # needed, server never reads client-only config files anyway).
+          [ -d config ] && cp -r config /tmp/server-pack-zip/config
+          [ -f config/server.properties ] && cp config/server.properties /tmp/server-pack-zip/server.properties
+
+          # Minimal, infra-agnostic launch scripts. Deliberately NOT the
+          # gazai start-native.sh (that one hardcodes gazai's paths/JVM args
+          # and isn't meant to leave that box); these are generic enough for
+          # any self-hoster who downloads the CurseForge server pack.
+          cat > /tmp/server-pack-zip/run.sh << 'SCRIPT'
+          #!/usr/bin/env bash
+          # Minimal NeoForge launch script for the Steamon server pack.
+          # Adjust -Xmx/-Xms to the host's available RAM before first run.
+          java -Xms4G -Xmx8G -jar server.jar --nogui "$@"
+          SCRIPT
+          cat > /tmp/server-pack-zip/run.bat << 'SCRIPT'
+          @echo off
+          rem Minimal NeoForge launch script for the Steamon server pack.
+          rem Adjust -Xmx/-Xms to the host's available RAM before first run.
+          java -Xms4G -Xmx8G -jar server.jar --nogui %*
+          SCRIPT
+          chmod +x /tmp/server-pack-zip/run.sh
+
+          CF_NAME="${{ steps.meta.outputs.cf_client_name_prefix }}-Server-${{ steps.meta.outputs.version }}.zip"
+          (cd /tmp/server-pack-zip && zip -rq "$GITHUB_WORKSPACE/server/$CF_NAME" .)
+          echo "CF_SERVERPACK_PATH=server/$CF_NAME" >> "$GITHUB_ENV"
+          echo "CF_SERVERPACK_NAME=$CF_NAME" >> "$GITHUB_ENV"
+          ls -la "$CF_NAME"
+
+      - name: Publish SERVER pack to CurseForge
+        if: steps.meta.outputs.variant == 'server' && steps.meta.outputs.curseforge_id != ''
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_ID: ${{ steps.meta.outputs.curseforge_id }}
+          CF_CLIENT_NAME_PREFIX: ${{ steps.meta.outputs.cf_client_name_prefix }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
+          CHANGELOG: ${{ steps.changelog.outputs.body }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CURSEFORGE_TOKEN:-}" ]; then
+            echo "CURSEFORGE_TOKEN secret missing, skipping CurseForge server pack publish."; exit 0
+          fi
+
+          # The client and server variants are published by separate tags
+          # (separate workflow runs), so there's no job-local client fileId to
+          # reuse. The client CF zip filename is deterministic
+          # (<prefix>-<VERSION>.zip, see "Build CF-native zip" step), so look
+          # it up by name via the same list-files endpoint the idempotency
+          # check already uses.
+          PARENT_NAME="${CF_CLIENT_NAME_PREFIX}-${VERSION}.zip"
+          PARENT_ID=$(curl -s \
+              -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+              -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+              "https://api.curseforge.com/v1/mods/${CURSEFORGE_ID}/files" \
+              | PARENT_NAME="$PARENT_NAME" python3 -c "
+          import json, sys, os
+          target = os.environ['PARENT_NAME']
+          try:
+              d = json.load(sys.stdin).get('data', [])
+          except Exception:
+              d = []
+          for f in d:
+              if f.get('fileName') == target:
+                  print(f.get('id', '')); break
+          " 2>/dev/null || true)
+          if [ -z "$PARENT_ID" ]; then
+            # Not a hard failure: the client tag for this version may not be
+            # published yet (client/server tags are pushed separately, order
+            # isn't enforced), or the CurseForge project was only just turned
+            # on. Skip quietly rather than block the server GitHub Release
+            # that already succeeded above.
+            echo "::warning::No CurseForge client file named ${PARENT_NAME} found yet, skipping server pack upload (publish the client tag for this version first)."
+            exit 0
+          fi
+          echo "Parent client file: $PARENT_NAME (id=$PARENT_ID)"
+
+          # Idempotency, same pattern as the client CF step.
+          EXISTING=$(curl -s \
+              -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+              -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+              "https://api.curseforge.com/v1/mods/${CURSEFORGE_ID}/files" \
+              | CF_NAME="$CF_SERVERPACK_NAME" python3 -c "
+          import json, sys, os
+          target = os.environ['CF_NAME']
+          try:
+              d = json.load(sys.stdin).get('data', [])
+          except Exception:
+              d = []
+          for f in d:
+              if f.get('fileName') == target:
+                  print(f.get('id', '?')); break
+          " 2>/dev/null || true)
+          if [ -n "$EXISTING" ]; then
+            echo "CurseForge already has server pack $CF_SERVERPACK_NAME (id=$EXISTING), skip upload."
+            exit 0
+          fi
+
+          # parentFileID links this upload to the client file as an "Additional
+          # File" (the API equivalent of the Authors Console's "Upload
+          # Additional File" button). gameVersions is rejected by the API when
+          # parentFileID is set (inherits the parent's), per CurseForge's
+          # upload-file docs. gameVersionNames: ["Server"] is added best-effort
+          # since the docs don't explicitly confirm it marks the file as a
+          # server pack in the UI (untested in practice, see commit notes).
+          VERSION="$VERSION" CHANNEL="$CHANNEL" PACK_DISPLAY="$PACK_DISPLAY" PARENT_ID="$PARENT_ID" python3 - <<'PYEOF' > /tmp/cf_serverpack_meta.json
+          import json, os
+          print(json.dumps({
+              'changelog': os.environ.get('CHANGELOG', ''),
+              'changelogType': 'markdown',
+              'displayName': os.environ['PACK_DISPLAY'] + ' ' + os.environ['VERSION'] + ' (' + os.environ['CHANNEL'] + ') - Server Pack',
+              'releaseType': os.environ['CHANNEL'],
+              'parentFileID': int(os.environ['PARENT_ID']),
+              'gameVersionNames': ['Server'],
+          }))
+          PYEOF
+
+          HTTP=$(curl -s -o /tmp/cf_serverpack_resp.json -w "%{http_code}" \
+            -X POST "https://minecraft.curseforge.com/api/projects/${CURSEFORGE_ID}/upload-file" \
+            -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+            -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+            -F "metadata=</tmp/cf_serverpack_meta.json" \
+            -F "file=@${CF_SERVERPACK_PATH};type=application/zip")
+          echo "CurseForge server pack upload HTTP: $HTTP"
+          cat /tmp/cf_serverpack_resp.json; echo
+          if [ "$HTTP" != "200" ] && [ "$HTTP" != "201" ]; then exit 1; fi
 
       - name: Publish CLIENT to Modrinth
         if: steps.meta.outputs.variant == 'client'
@@ -598,13 +878,13 @@ jobs:
           DISPLAY: ${{ steps.meta.outputs.display }}
           VERSION: ${{ steps.meta.outputs.version }}
           CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
+          MR_PROJECT_ID: ${{ steps.meta.outputs.modrinth_project_id }}
           CHANGELOG_BODY: ${{ steps.changelog.outputs.body }}
         run: |
           set -euo pipefail
           MRPACK_FILE="$(basename "$MRPACK_PATH")"
-          MR_PROJECT_ID="${{ vars.MODRINTH_PROJECT_ID }}"
-          MR_PROJECT_ID="${MR_PROJECT_ID:-CR2XFGJ4}"
-          NAME="Steamon ${VERSION} (${CHANNEL})"
+          NAME="${PACK_DISPLAY} ${VERSION} (${CHANNEL})"
           # Modrinth shows only the client pack: keep version_number clean (no
           # -client/-server suffix), per the Modrinth moderator's request.
           VERSION_NUMBER="${VERSION}"
@@ -633,7 +913,7 @@ jobs:
               'name': os.environ['NAME'],
               'version_number': os.environ['VERSION_NUMBER'],
               'changelog': os.environ.get('CHANGELOG_BODY', ''),
-              'project_id': os.environ.get('MODRINTH_PROJECT_ID', 'CR2XFGJ4'),
+              'project_id': os.environ['MR_PROJECT_ID'],
               'dependencies': [],
               'game_versions': ['1.21.1'],
               'version_type': os.environ['VERSION_TYPE'],
@@ -694,15 +974,16 @@ jobs:
           # featured=true themselves.
           if [ "$FEATURED" = "true" ]; then
             echo "Un-featuring previous versions..."
-            python3 - << 'PYEOF'
+            PROJECT_ID="$MR_PROJECT_ID" python3 - << 'PYEOF'
           import os, json, urllib.request
           token = os.environ['MODRINTH_TOKEN']
+          project_id = os.environ['PROJECT_ID']
           # Re-read the new version id from /tmp (works for both the upload
           # path and the idempotency "already exists" path).
           with open('/tmp/mr_version_id') as f:
               new_id = f.read().strip()
           req = urllib.request.Request(
-              'https://api.modrinth.com/v2/project/CR2XFGJ4/version',
+              f'https://api.modrinth.com/v2/project/{project_id}/version',
               headers={'Authorization': token, 'User-Agent': 'github.com/Gaspard4i/steamon-modpack'})
           versions = json.loads(urllib.request.urlopen(req, timeout=30).read())
           for v in versions:
@@ -727,13 +1008,13 @@ jobs:
       # `metadata` part + the file. gameVersions are NUMERIC ids (not strings).
       # For MODPACKS the 1.21.1 id must come from the "Minecraft 1.21" type
       # (id 11779), NOT the orphan id 12735, which errors 1009. NeoForge = 10150.
-      # This step is a no-op until the repo variable CURSEFORGE_ID is set, so the
-      # CurseForge project can be created later without touching this workflow.
+      # The project ID is selected from the chosen pack's configured target.
       - name: Publish CLIENT to CurseForge
-        if: steps.meta.outputs.variant == 'client' && vars.CURSEFORGE_ID != ''
+        if: steps.meta.outputs.variant == 'client' && steps.meta.outputs.curseforge_id != ''
         env:
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-          CURSEFORGE_ID: ${{ vars.CURSEFORGE_ID }}
+          CURSEFORGE_ID: ${{ steps.meta.outputs.curseforge_id }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
           VERSION: ${{ steps.meta.outputs.version }}
           CHANNEL: ${{ steps.meta.outputs.channel }}
           CHANGELOG: ${{ steps.changelog.outputs.body }}
@@ -772,12 +1053,12 @@ jobs:
           fi
           # Build payload via a file to avoid the same shell-expansion
           # truncation Modrinth hit on large multiline changelogs.
-          VERSION="$VERSION" CHANNEL="$CHANNEL" python3 - <<'PYEOF' > /tmp/cf_meta.json
+          VERSION="$VERSION" CHANNEL="$CHANNEL" PACK_DISPLAY="$PACK_DISPLAY" python3 - <<'PYEOF' > /tmp/cf_meta.json
           import json, os
           print(json.dumps({
               'changelog': os.environ.get('CHANGELOG', ''),
               'changelogType': 'markdown',
-              'displayName': 'Steamon ' + os.environ['VERSION'] + ' (' + os.environ['CHANNEL'] + ')',
+              'displayName': os.environ['PACK_DISPLAY'] + ' ' + os.environ['VERSION'] + ' (' + os.environ['CHANNEL'] + ')',
               'releaseType': os.environ['CHANNEL'],
               'gameVersions': [11779, 10150],
           }))
@@ -808,22 +1089,31 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.meta.outputs.version }}
           CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
+          PACK: ${{ steps.meta.outputs.pack }}
+          CLIENT_TAG: ${{ steps.meta.outputs.client_tag }}
+          CLIENT_ASSET: ${{ steps.meta.outputs.client_asset }}
         run: |
           set -euo pipefail
           # Stable, never-changing download URL for players:
-          #   .../releases/download/latest/Steamon-Client.mrpack
+          #   .../releases/download/<client tag>/<client asset>
           # We keep the tag ("latest") and the asset filename fixed, and only
           # clobber the file each release, so launchers re-fetch the newest pack.
-          ASSET="Steamon-Client.mrpack"
+          ASSET="$CLIENT_ASSET"
           cp "$MRPACK_PATH" "$ASSET"
-          NOTES="Always-latest Steamon client modpack. This download link never changes, re-download to get the newest version. Current: ${VERSION} (${CHANNEL}). Install in the Modrinth launcher to join steamon.gazai.fr."
-          if gh release view latest >/dev/null 2>&1; then
-            gh release edit latest --title "Steamon (latest client)" --notes "$NOTES"
-            gh release upload latest "$ASSET" --clobber
+          NOTES="Always-latest ${PACK_DISPLAY} client modpack. This download link never changes, re-download to get the newest version. Current: ${VERSION} (${CHANNEL})."
+          if [ "$PACK" = steamon ]; then
+            NOTES="${NOTES} Install in the Modrinth launcher to join steamon.gazai.fr."
           else
-            gh release create latest "$ASSET" --title "Steamon (latest client)" --notes "$NOTES"
+            NOTES="${NOTES} Install in the Modrinth launcher to play this variant."
           fi
-          echo "Stable client URL: https://github.com/${GITHUB_REPOSITORY}/releases/download/latest/${ASSET}"
+          if gh release view "$CLIENT_TAG" >/dev/null 2>&1; then
+            gh release edit "$CLIENT_TAG" --title "${PACK_DISPLAY} (latest client)" --notes "$NOTES"
+            gh release upload "$CLIENT_TAG" "$ASSET" --clobber
+          else
+            gh release create "$CLIENT_TAG" "$ASSET" --title "${PACK_DISPLAY} (latest client)" --notes "$NOTES"
+          fi
+          echo "Stable client URL: https://github.com/${GITHUB_REPOSITORY}/releases/download/${CLIENT_TAG}/${ASSET}"
           echo "GH_OK=true" >> "$GITHUB_ENV"
 
       # Has Discord already been pinged for this version on a previous run?
@@ -834,9 +1124,17 @@ jobs:
         id: discord_marker
         env:
           GH_TOKEN: ${{ github.token }}
+          PACK: ${{ steps.meta.outputs.pack }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          CHANNEL: ${{ steps.meta.outputs.channel }}
+          VARIANT: ${{ steps.meta.outputs.variant }}
         run: |
           set -euo pipefail
-          MARKER="${GITHUB_REF_NAME}-announced"
+          if [ "$PACK" = steamon ]; then
+            MARKER="${GITHUB_REF_NAME}-announced"
+          else
+            MARKER="v${VERSION}-${CHANNEL}-${VARIANT}-${PACK}-announced"
+          fi
           if gh api "repos/${GITHUB_REPOSITORY}/git/refs/tags/${MARKER}" --silent >/dev/null 2>&1; then
             echo "marker=$MARKER already exists, Discord skip"
             echo "should_announce=false" >> "$GITHUB_OUTPUT"
@@ -851,17 +1149,23 @@ jobs:
         # GitHub Release "latest") AND the announce-marker tag is absent.
         # That way the role only gets pinged once the players actually have
         # somewhere to download from on every store. CurseForge is only
-        # required when CURSEFORGE_ID is set (so it's optional pre-onboarding).
+        # required when the selected pack has a configured CurseForge project.
         if: >-
           steps.meta.outputs.variant == 'client' &&
           steps.discord_marker.outputs.should_announce == 'true' &&
           env.MR_OK == 'true' &&
           env.GH_OK == 'true' &&
-          (vars.CURSEFORGE_ID == '' || env.CF_OK == 'true')
+          (steps.meta.outputs.curseforge_id == '' || env.CF_OK == 'true')
         env:
           CHANGELOG_WEBHOOK: ${{ secrets.DISCORD_CHANGELOG_WEBHOOK }}
           VERSION: ${{ steps.meta.outputs.version }}
           CHANNEL: ${{ steps.meta.outputs.channel }}
+          PACK_DISPLAY: ${{ steps.meta.outputs.pack_display }}
+          PACK: ${{ steps.meta.outputs.pack }}
+          CLIENT_TAG: ${{ steps.meta.outputs.client_tag }}
+          CLIENT_ASSET: ${{ steps.meta.outputs.client_asset }}
+          MODRINTH_URL: ${{ steps.meta.outputs.modrinth_url }}
+          CURSEFORGE_URL: ${{ steps.meta.outputs.curseforge_url }}
           CHANGELOG_BODY: ${{ steps.changelog.outputs.body }}
         run: |
           set -euo pipefail
@@ -873,19 +1177,24 @@ jobs:
           version = os.environ['VERSION']
           channel = os.environ['CHANNEL']
           repo = os.environ['GITHUB_REPOSITORY']
+          pack_display = os.environ['PACK_DISPLAY']
+          pack = os.environ['PACK']
           changelog = os.environ.get('CHANGELOG_BODY', '').strip()
-          dl_url = f"https://github.com/{repo}/releases/download/latest/Steamon-Client.mrpack"
+          dl_url = f"https://github.com/{repo}/releases/download/{os.environ['CLIENT_TAG']}/{os.environ['CLIENT_ASSET']}"
           color = {'release': 0x57F287, 'beta': 0xFEE75C, 'alpha': 0xED4245}.get(channel, 0xC8B48C)
           ping_role = '1507416018912284733'  # Modpack Update Pings
 
           # Discord embed description hard-limit is 4096 chars. The download +
           # join paragraph eats ~250, so trim the changelog to ~3800 and append
           # a "...full notes on Modrinth" pointer if truncated.
-          download_block = (
-              f"**Get it on [Modrinth](https://modrinth.com/modpack/steamon) or "
-              f"[CurseForge](https://www.curseforge.com/minecraft/modpacks/steamon).**\n"
-              f"Your launcher updates it automatically, or hit Update on the pack.\n"
-              f"See <#1522566815211847732> for how to join.")
+          download_lines = [
+              f"**Get it on [Modrinth]({os.environ['MODRINTH_URL']}) or "
+              f"[CurseForge]({os.environ['CURSEFORGE_URL']}).**\n"
+              f"Your launcher updates it automatically, or hit Update on the pack."
+          ]
+          if pack == 'steamon':
+              download_lines.append("See <#1522566815211847732> for how to join.")
+          download_block = "\n".join(download_lines)
           MAX = 4096 - len(download_block) - 80  # safety margin
           if len(changelog) > MAX:
               changelog = changelog[:MAX].rsplit('\n', 1)[0] + "\n\n*…full notes on the Modrinth page.*"
@@ -894,10 +1203,10 @@ jobs:
 
           payload = {
             'username': 'Steamon Modpack Changelog',
-            'content': f"<@&{ping_role}> A new version of the Steamon modpack is available: **{version}** ({channel})!",
+            'content': f"<@&{ping_role}> A new version of {pack_display} is available: **{version}** ({channel})!",
             'allowed_mentions': {'roles': [ping_role]},
             'embeds': [{
-              'title': f"Steamon {version} ({channel})",
+              'title': f"{pack_display} {version} ({channel})",
               'url': dl_url,
               'description': description,
               'color': color,
@@ -920,7 +1229,7 @@ jobs:
           steps.discord_marker.outputs.should_announce == 'true' &&
           env.MR_OK == 'true' &&
           env.GH_OK == 'true' &&
-          (vars.CURSEFORGE_ID == '' || env.CF_OK == 'true')
+          (steps.meta.outputs.curseforge_id == '' || env.CF_OK == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
           MARKER: ${{ steps.discord_marker.outputs.marker_name }}
