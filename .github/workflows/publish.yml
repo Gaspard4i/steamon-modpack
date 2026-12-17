@@ -730,21 +730,26 @@ jobs:
           # UnrecognizedOptionException): it installs into the CURRENT
           # working directory, so cd into a throwaway dir first.
           #
-          # --bootstrap-update-token is required: on every run the bootstrap
-          # checks api.github.com/repos/comp500/packwiz-installer/releases
-          # to fetch the actual packwiz-installer.jar, and an unauthenticated
-          # request there is capped at 60/hour - verified in practice: a
-          # 403 hit after a handful of releases tagged in quick succession,
-          # and --bootstrap-no-update alone just fails outright (it also
-          # skips the FIRST download, not just update checks). The default
-          # GITHUB_TOKEN raises that to 5000/hour, which is what we actually
-          # need, not skipping the download.
+          # By default the bootstrap calls
+          # api.github.com/repos/comp500/packwiz-installer/releases/latest
+          # to fetch packwiz-installer.jar on every run. Two real failures
+          # found in practice: unauthenticated calls there are capped at
+          # 60/hour (403 after a handful of quick releases), and passing a
+          # token via --bootstrap-update-token as a fix still 400s (GitHub's
+          # API no longer accepts ?access_token=, needs an Authorization
+          # header the bootstrap doesn't send). --bootstrap-no-update alone
+          # doesn't help either (it skips the FIRST download too, not just
+          # update checks, and fails outright). Sidestep the whole API call:
+          # download the installer jar directly from its own GitHub release
+          # and point the bootstrap at it with --bootstrap-main-jar.
           curl -sSL -o /tmp/packwiz-installer-bootstrap.jar \
             https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+          curl -sSL -o /tmp/packwiz-installer.jar \
+            https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar
           mkdir -p /tmp/server-pack-build
           PACK_TOML="$GITHUB_WORKSPACE/server/pack.toml"
           (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g \
-            --bootstrap-update-token "${{ github.token }}" "file://$PACK_TOML")
+            --bootstrap-no-update --bootstrap-main-jar /tmp/packwiz-installer.jar "file://$PACK_TOML")
 
           mkdir -p /tmp/server-pack-zip
           cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
