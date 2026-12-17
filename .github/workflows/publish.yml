@@ -714,11 +714,15 @@ jobs:
 
           # packwiz-installer needs a real pack.toml path (local file:// works,
           # no need to publish one). -g = no GUI (headless, required in CI).
+          # It has no destination flag (verified locally: --create-at and
+          # -s/--side both make the underlying installer reject with
+          # UnrecognizedOptionException): it installs into the CURRENT
+          # working directory, so cd into a throwaway dir first.
           curl -sSL -o /tmp/packwiz-installer-bootstrap.jar \
             https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
           mkdir -p /tmp/server-pack-build
-          java -jar /tmp/packwiz-installer-bootstrap.jar -g -s server \
-            "file://$(pwd)/pack.toml" --create-at /tmp/server-pack-build
+          PACK_TOML="$GITHUB_WORKSPACE/server/pack.toml"
+          (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g "file://$PACK_TOML")
 
           mkdir -p /tmp/server-pack-zip
           cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
