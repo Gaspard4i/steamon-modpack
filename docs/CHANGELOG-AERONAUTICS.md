@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1] - 2026-12-17 (release)
+
+Based on the stable Steamon 2.0.1 modpack (reward table rework, Steamon
+Core 1.5.7, quest book updates), still adding Create Aeronautics 1.3.3
+on top.
+
 ## [2.0.0] - 2026-12-13 (release)
 
 Steamon Plus: Create Aeronautics is based on the stable Steamon 2.0.0
