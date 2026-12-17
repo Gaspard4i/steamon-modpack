@@ -67,12 +67,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   chapter; Eternal Steak and Everlasting Beef removed (disabled item);
   17 unused reward tables removed.
 
-## [0.0.1-citest] - 2026-12-17 (alpha)
+## [0.0.2-citest] - 2026-12-17 (alpha)
 
 ### Added
 
 - CI test entry, published only as a throwaway alpha tag to verify the
-  new job-split publish workflow. Removed once the test is confirmed.
+  new job-split publish workflow (client + server + CurseForge server
+  pack parentFileID). Removed once the test is confirmed.
 
 ## [2.0.1] - 2026-12-15 (release)
 
