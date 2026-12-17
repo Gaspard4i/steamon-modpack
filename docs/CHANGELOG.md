@@ -6,6 +6,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+## [2.0.2] - 2026-12-17 (release)
+
 ### Added
 
 - Chipped (mod, decorative furniture/blocks) and its dependency
@@ -25,14 +27,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
   raised the maximum teleport cost cap from 1024 to 4096 coins
   (`maxCost`), allowing longer-distance warps to scale further before
   hitting the ceiling.
-- Steamon Core bumped to 1.5.6: renamed the three rift structures
+- Steamon Core bumped to 1.5.7: renamed the three rift structures
   (Rift Site 1/2/3) to Nether Rift, Aether Rift and Otherside Rift,
   including the actual structure ids (`steamoncore:nether_rift`,
   `aether_rift`, `otherside_rift`), so `/locate` reflects the new names
-  too (note: rifts already generated in an existing world keep the old
-  id and stop being recognised; new worlds are unaffected); fixed the
-  purple/black checkerboard background on the "Places" and "Steamon
-  Story" advancement tabs (missing `parent`, now rooted under
+  too; old-id compatibility added in 1.5.7 so rifts already generated
+  under a previous version keep working without regenerating terrain
+  (and a general id-alias mechanism now guards against this kind of
+  break on any future structure rename); fixed the purple/black
+  checkerboard background on the "Places" and "Steamon Story"
+  advancement tabs (missing `parent`, now rooted under
   `steamoncore:places/root` and `steamoncore:story/root`); drastically
   reduced Dense Ores generation across the pack (count and rarity cut
   on all 18 ore features), while ancient debris generation is unchanged
@@ -730,7 +734,11 @@ PC handles it.
 - Audited every other required dependency: Almanac was the only mis-sided one,
   no other client boot crash of this kind remains.
 
-## [2.0.2] - 2026-07-26 (alpha)
+## [2.0.2-alpha-2026-07-26] - 2026-07-26 (alpha)
+
+<!-- Renamed from "2.0.2" on 2026-12-17: that version number was later
+reused for the 2.0.2 (release) published in December, same collision
+already fixed once for 2.0.1 below. -->
 
 ### Fix CurseForge build: CC: Tweaked resolved to an invalid unofficial reupload
 
