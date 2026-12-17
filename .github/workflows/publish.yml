@@ -405,7 +405,7 @@ jobs:
             'photon_v1.3b.zip' \
             'ccc-1.21.1.zip' \
             'dinars-crafts-additions-v2.1.zip' \
-            'steamon-trainers-resourcepack-0.2.4.zip' \
+            'steamon-trainers-resourcepack-0.2.5.zip' \
             | sort > /tmp/allowed_rps.txt
           touch /tmp/override_rps.txt
           UNEXPECTED_RP=$(comm -23 /tmp/override_rps.txt /tmp/allowed_rps.txt || true)
