@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.2] - 2026-12-17 (release)
+
+Based on the stable Steamon 2.0.2 modpack (FTB Quests book rework, new
+Steamon Structures/Create Ender Transmission chapters, full reward
+table audit, Steamon Core 1.5.7 with rift renames and id-alias
+compatibility, Double Doors removed), still adding Create Aeronautics
+1.3.3 on top.
+
 ## [2.0.1] - 2026-12-17 (release)
 
 Based on the stable Steamon 2.0.1 modpack (reward table rework, Steamon
