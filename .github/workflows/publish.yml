@@ -1164,6 +1164,12 @@ jobs:
     outputs:
       gh_ok: ${{ steps.set-ok.outputs.gh_ok }}
     steps:
+      # gh release needs to resolve the target repo from a git remote;
+      # this job only downloads an artifact otherwise, no checkout step
+      # existed here and `gh` failed with "not a git repository".
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Download mrpack artifact
         uses: actions/download-artifact@v4
         with:
@@ -1261,6 +1267,11 @@ jobs:
     permissions:
       contents: write
     steps:
+      # gh api needs to resolve the target repo from a git remote, same
+      # reason github-release needs it.
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Download changelog artifact
         uses: actions/download-artifact@v4
         with:
