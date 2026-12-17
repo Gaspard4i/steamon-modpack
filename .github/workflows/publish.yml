@@ -526,7 +526,9 @@ jobs:
       # Discord embed instead of a placeholder. Fails hard if the version's
       # section is missing. Enforces the 'no tag without changelog' rule.
       - name: Extract changelog for this version
-        if: steps.meta.outputs.variant == 'client'
+        # Needed by both variants now: client CF/Modrinth upload, and the
+        # server pack's CurseForge changelog (added alongside the server
+        # pack upload step below).
         id: changelog
         env:
           VERSION: ${{ steps.meta.outputs.version }}
@@ -589,6 +591,175 @@ jobs:
           DL_URL="https://github.com/${REPO}/releases/download/server-latest/${ASSET}"
           echo "Stable server pack URL: $DL_URL"
           echo "::notice title=Server pack URL::$DL_URL, already wired in the panel (Modpack section)."
+
+      # CurseForge "server pack" per https://blog.curseforge.com/server-packs-tutorial/:
+      # just a zip of mods/ + config/ (+ optional run scripts, server.properties,
+      # server-icon.png), uploaded as an "Additional File" attached to the CLIENT
+      # file of the same version via `parentFileID`. No installer/launcher jar
+      # required by CurseForge itself.
+      #
+      # Unlike the client CF-native zip (which ships manifest refs + overrides,
+      # resolved against CF's own hosted files), the server pack needs REAL mod
+      # jars on disk: packwiz-installer (the same tool the production server
+      # uses to sync, see docs/reference on gazai) materializes them from the
+      # local server/ pack without needing a public pack.toml URL.
+      #
+      # packwiz's side= field already does the clientside filtering that
+      # ServerPackCreator's mod-scanning exists to automate: server/mods only
+      # ever contains side="server"/"both" entries (client/mods holds the
+      # side="client" ones), so whatever packwiz-installer pulls down here IS
+      # the correct server-side mod list already, no extra filtering needed.
+      - name: Build CurseForge server pack
+        if: steps.meta.outputs.variant == 'server' && vars.CURSEFORGE_ID != ''
+        working-directory: server
+        run: |
+          set -euo pipefail
+
+          # FTB Quests/Library/Teams are CurseForge-only (All Rights Reserved)
+          # and never live in the repo's server/mods, same reason the client
+          # CF-native zip injects them separately (see "Build CF-native zip"
+          # step above). They run server-side too (FTB Quests needs its data
+          # synced to the server), so the server pack needs them as well.
+          packwiz curseforge add --addon-id 404465 --file-id 9650381 -y   # FTB Library 2101.1.40
+          packwiz curseforge add --addon-id 289412 --file-id 9650792 -y  # FTB Quests  2101.1.39
+          packwiz curseforge add --addon-id 404468 --file-id 9434081 -y   # FTB Teams   2101.1.12
+          packwiz refresh
+
+          # packwiz-installer needs a real pack.toml path (local file:// works,
+          # no need to publish one). -g = no GUI (headless, required in CI).
+          curl -sSL -o /tmp/packwiz-installer-bootstrap.jar \
+            https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+          mkdir -p /tmp/server-pack-build
+          java -jar /tmp/packwiz-installer-bootstrap.jar -g -s server \
+            "file://$(pwd)/pack.toml" --create-at /tmp/server-pack-build
+
+          mkdir -p /tmp/server-pack-zip
+          cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
+          # config/ is small enough to ship wholesale (no clientside split
+          # needed, server never reads client-only config files anyway).
+          [ -d config ] && cp -r config /tmp/server-pack-zip/config
+          [ -f config/server.properties ] && cp config/server.properties /tmp/server-pack-zip/server.properties
+
+          # Minimal, infra-agnostic launch scripts. Deliberately NOT the
+          # gazai start-native.sh (that one hardcodes gazai's paths/JVM args
+          # and isn't meant to leave that box); these are generic enough for
+          # any self-hoster who downloads the CurseForge server pack.
+          cat > /tmp/server-pack-zip/run.sh << 'SCRIPT'
+          #!/usr/bin/env bash
+          # Minimal NeoForge launch script for the Steamon server pack.
+          # Adjust -Xmx/-Xms to the host's available RAM before first run.
+          java -Xms4G -Xmx8G -jar server.jar --nogui "$@"
+          SCRIPT
+          cat > /tmp/server-pack-zip/run.bat << 'SCRIPT'
+          @echo off
+          rem Minimal NeoForge launch script for the Steamon server pack.
+          rem Adjust -Xmx/-Xms to the host's available RAM before first run.
+          java -Xms4G -Xmx8G -jar server.jar --nogui %*
+          SCRIPT
+          chmod +x /tmp/server-pack-zip/run.sh
+
+          CF_NAME="Steamon-Server-${{ steps.meta.outputs.version }}.zip"
+          (cd /tmp/server-pack-zip && zip -rq "$GITHUB_WORKSPACE/server/$CF_NAME" .)
+          echo "CF_SERVERPACK_PATH=server/$CF_NAME" >> "$GITHUB_ENV"
+          echo "CF_SERVERPACK_NAME=$CF_NAME" >> "$GITHUB_ENV"
+          ls -la "$CF_NAME"
+
+      - name: Publish SERVER pack to CurseForge
+        if: steps.meta.outputs.variant == 'server' && vars.CURSEFORGE_ID != ''
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_ID: ${{ vars.CURSEFORGE_ID }}
+          VERSION: ${{ steps.meta.outputs.version }}
+          CHANNEL: ${{ steps.meta.outputs.channel }}
+          CHANGELOG: ${{ steps.changelog.outputs.body }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CURSEFORGE_TOKEN:-}" ]; then
+            echo "CURSEFORGE_TOKEN secret missing, skipping CurseForge server pack publish."; exit 0
+          fi
+
+          # The client and server variants are published by separate tags
+          # (separate workflow runs), so there's no job-local client fileId to
+          # reuse. The client CF zip filename is deterministic
+          # (Steamon-<VERSION>.zip, see "Build CF-native zip" step), so look
+          # it up by name via the same list-files endpoint the idempotency
+          # check already uses.
+          PARENT_NAME="Steamon-${VERSION}.zip"
+          PARENT_ID=$(curl -s \
+              -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+              -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+              "https://api.curseforge.com/v1/mods/${CURSEFORGE_ID}/files" \
+              | PARENT_NAME="$PARENT_NAME" python3 -c "
+          import json, sys, os
+          target = os.environ['PARENT_NAME']
+          try:
+              d = json.load(sys.stdin).get('data', [])
+          except Exception:
+              d = []
+          for f in d:
+              if f.get('fileName') == target:
+                  print(f.get('id', '')); break
+          " 2>/dev/null || true)
+          if [ -z "$PARENT_ID" ]; then
+            # Not a hard failure: the client tag for this version may not be
+            # published yet (client/server tags are pushed separately, order
+            # isn't enforced), or CURSEFORGE_ID was only just turned on. Skip
+            # quietly rather than block the server GitHub Release that already
+            # succeeded above.
+            echo "::warning::No CurseForge client file named ${PARENT_NAME} found yet, skipping server pack upload (publish the client tag for this version first)."
+            exit 0
+          fi
+          echo "Parent client file: $PARENT_NAME (id=$PARENT_ID)"
+
+          # Idempotency, same pattern as the client CF step.
+          EXISTING=$(curl -s \
+              -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+              -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+              "https://api.curseforge.com/v1/mods/${CURSEFORGE_ID}/files" \
+              | CF_NAME="$CF_SERVERPACK_NAME" python3 -c "
+          import json, sys, os
+          target = os.environ['CF_NAME']
+          try:
+              d = json.load(sys.stdin).get('data', [])
+          except Exception:
+              d = []
+          for f in d:
+              if f.get('fileName') == target:
+                  print(f.get('id', '?')); break
+          " 2>/dev/null || true)
+          if [ -n "$EXISTING" ]; then
+            echo "CurseForge already has server pack $CF_SERVERPACK_NAME (id=$EXISTING), skip upload."
+            exit 0
+          fi
+
+          # parentFileID links this upload to the client file as an "Additional
+          # File" (the API equivalent of the Authors Console's "Upload
+          # Additional File" button). gameVersions is rejected by the API when
+          # parentFileID is set (inherits the parent's), per CurseForge's
+          # upload-file docs. gameVersionNames: ["Server"] is added best-effort
+          # since the docs don't explicitly confirm it marks the file as a
+          # server pack in the UI (untested in practice, see commit notes).
+          VERSION="$VERSION" CHANNEL="$CHANNEL" PARENT_ID="$PARENT_ID" python3 - <<'PYEOF' > /tmp/cf_serverpack_meta.json
+          import json, os
+          print(json.dumps({
+              'changelog': os.environ.get('CHANGELOG', ''),
+              'changelogType': 'markdown',
+              'displayName': 'Steamon ' + os.environ['VERSION'] + ' (' + os.environ['CHANNEL'] + ') - Server Pack',
+              'releaseType': os.environ['CHANNEL'],
+              'parentFileID': int(os.environ['PARENT_ID']),
+              'gameVersionNames': ['Server'],
+          }))
+          PYEOF
+
+          HTTP=$(curl -s -o /tmp/cf_serverpack_resp.json -w "%{http_code}" \
+            -X POST "https://minecraft.curseforge.com/api/projects/${CURSEFORGE_ID}/upload-file" \
+            -H "X-Api-Token: ${CURSEFORGE_TOKEN}" \
+            -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
+            -F "metadata=</tmp/cf_serverpack_meta.json" \
+            -F "file=@${CF_SERVERPACK_PATH};type=application/zip")
+          echo "CurseForge server pack upload HTTP: $HTTP"
+          cat /tmp/cf_serverpack_resp.json; echo
+          if [ "$HTTP" != "200" ] && [ "$HTTP" != "201" ]; then exit 1; fi
 
       - name: Publish CLIENT to Modrinth
         if: steps.meta.outputs.variant == 'client'
