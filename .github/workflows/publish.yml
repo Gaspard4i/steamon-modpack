@@ -1250,8 +1250,12 @@ jobs:
           cp "pack/${MRPACK_NAME}" "$SERVER_ASSET"
           ASSETS=("$SERVER_ASSET")
           # Stable asset name for the CF-format zip, same clobber-on-release
-          # scheme as the .mrpack above (fixed name, never changes).
-          CF_STABLE_ASSET="${PACK_DISPLAY// /-}-Server-CurseForge.zip"
+          # scheme as the .mrpack above (fixed name, never changes). Strip
+          # anything but alphanumerics/dot/dash: PACK_DISPLAY can contain a
+          # colon ("Steamon Plus: Create Aeronautics"), which GitHub silently
+          # rewrites to a dot on upload, so a naive space-only replace here
+          # produces a filename that never matches what actually gets served.
+          CF_STABLE_ASSET="$(echo "$PACK_DISPLAY" | sed -E 's/[^A-Za-z0-9.-]+/-/g')-Server-CurseForge.zip"
           if [ -n "${CURSEFORGE_ID:-}" ] && [ -f "serverpack/${CF_SERVERPACK_NAME}" ]; then
             cp "serverpack/${CF_SERVERPACK_NAME}" "$CF_STABLE_ASSET"
             ASSETS+=("$CF_STABLE_ASSET")
