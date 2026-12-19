@@ -789,15 +789,97 @@ jobs:
           # self-hoster, so print the real reason instead of leaving them to
           # find a one-line eula.txt themselves.
           NEOFORGE_VERSION=$(grep '^neoforge = ' pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
+          cat > /tmp/server-pack-zip/ensure_java.ps1 <<'POWERSHELL'
+          $ErrorActionPreference = 'Stop'
+          $ProgressPreference = 'SilentlyContinue'
+
+          $serverDirectory = Split-Path -Parent $MyInvocation.MyCommand.Path
+          $runtimeDirectory = Join-Path $serverDirectory '.runtime'
+
+          function Get-JavaMajorVersion([string]$JavaPath) {
+              $ErrorActionPreference = 'Continue'
+              $versionLine = (& $JavaPath -version 2>&1 | Select-Object -First 1).ToString()
+              $match = [regex]::Match($versionLine, '(?<major>\d+)(?:\.|\")')
+              if ($match.Success) {
+                  return [int]$match.Groups['major'].Value
+              }
+
+              return 0
+          }
+
+          $systemJava = Get-Command java.exe -ErrorAction SilentlyContinue
+          if ($systemJava -and (Get-JavaMajorVersion $systemJava.Source) -ge 21) {
+              Write-Output $systemJava.Source
+              exit 0
+          }
+
+          if (Test-Path $runtimeDirectory) {
+              foreach ($candidate in Get-ChildItem $runtimeDirectory -Filter java.exe -File -Recurse) {
+                  if ((Get-JavaMajorVersion $candidate.FullName) -ge 21) {
+                      Write-Output $candidate.FullName
+                      exit 0
+                  }
+              }
+          }
+
+          [Console]::Error.WriteLine('Java 21+ was not found. Downloading a private Temurin JRE 21 for this server...')
+          New-Item -ItemType Directory -Path $runtimeDirectory -Force | Out-Null
+
+          $archivePath = Join-Path $runtimeDirectory 'temurin-21-windows-x64.zip'
+          $extractDirectory = Join-Path $runtimeDirectory 'temurin-21-windows-x64'
+          $downloadUrl = 'https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse'
+
+          Invoke-WebRequest -Uri $downloadUrl -OutFile $archivePath -UseBasicParsing
+          Expand-Archive -LiteralPath $archivePath -DestinationPath $extractDirectory -Force
+
+          $portableJava = Get-ChildItem $extractDirectory -Filter java.exe -File -Recurse | Select-Object -First 1
+          if (-not $portableJava -or (Get-JavaMajorVersion $portableJava.FullName) -lt 21) {
+              throw 'The downloaded Temurin archive did not contain a working Java 21+ runtime.'
+          }
+
+          Remove-Item $archivePath -Force
+          Write-Output $portableJava.FullName
+          POWERSHELL
           cat > /tmp/server-pack-zip/run.sh << SCRIPT
           #!/usr/bin/env bash
           # Launch script for the Steamon server pack.
           # Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
-          set -e
+          set -euo pipefail
+          cd "\$(dirname "\$0")"
+          JAVA_CMD="\$(command -v java || true)"
+          JAVA_MAJOR=""
+          if [ -n "\$JAVA_CMD" ]; then
+            JAVA_MAJOR="\$("\$JAVA_CMD" -version 2>&1 | sed -nE '1s/.*version "([0-9]+).*/\1/p')"
+          fi
+          if [ -z "\$JAVA_CMD" ] || [ -z "\$JAVA_MAJOR" ] || [ "\$JAVA_MAJOR" -lt 21 ]; then
+            RUNTIME_DIR="\$(pwd)/.runtime/temurin-21-linux-x64"
+            PORTABLE_JAVA="\$(find "\$RUNTIME_DIR" -type f -path '*/bin/java' -print -quit 2>/dev/null || true)"
+            if [ -z "\$PORTABLE_JAVA" ]; then
+              echo "Java 21+ was not found. Downloading a private Temurin JRE 21 for this server..."
+              mkdir -p "\$RUNTIME_DIR"
+              ARCHIVE="\$RUNTIME_DIR/temurin-21-linux-x64.tar.gz"
+              curl -fL --retry 3 -o "\$ARCHIVE" \
+                "https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jre/hotspot/normal/eclipse"
+              tar -xzf "\$ARCHIVE" -C "\$RUNTIME_DIR"
+              PORTABLE_JAVA="\$(find "\$RUNTIME_DIR" -type f -path '*/bin/java' -print -quit)"
+              if [ -z "\$PORTABLE_JAVA" ]; then
+                echo "The downloaded Temurin archive did not contain a Java runtime." >&2
+                exit 1
+              fi
+              rm "\$ARCHIVE"
+            fi
+            JAVA_CMD="\$PORTABLE_JAVA"
+            JAVA_MAJOR="\$("\$JAVA_CMD" -version 2>&1 | sed -nE '1s/.*version "([0-9]+).*/\1/p')"
+            if [ -z "\$JAVA_MAJOR" ] || [ "\$JAVA_MAJOR" -lt 21 ]; then
+              echo "The available Java runtime is not Java 21 or newer." >&2
+              exit 1
+            fi
+            chmod +x "\$JAVA_CMD"
+          fi
           if [ ! -f user_jvm_args.txt ]; then
             echo "NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION..."
-            curl -sSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
-            java -jar neoforge-installer.jar --installServer
+            curl -fL --retry 3 -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
+            "\$JAVA_CMD" -jar neoforge-installer.jar --installServer
             rm -f neoforge-installer.jar neoforge-installer.jar.log
           fi
           if ! grep -q '^eula=true' eula.txt 2>/dev/null; then
@@ -807,16 +889,35 @@ jobs:
             echo "EULA: https://aka.ms/MinecraftEULA"
             exit 1
           fi
-          java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/unix_args.txt nogui "\$@"
+          "\$JAVA_CMD" @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/unix_args.txt nogui "\$@"
           SCRIPT
           cat > /tmp/server-pack-zip/run.bat << SCRIPT
           @echo off
+          setlocal
           rem Launch script for the Steamon server pack.
           rem Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
+          cd /d "%~dp0"
+          set "JAVA_EXE="
+          for /f "usebackq delims=" %%J in (\`powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0ensure_java.ps1"\`) do set "JAVA_EXE=%%J"
+          if not defined JAVA_EXE (
+            echo Could not find or download a working Java 21+ runtime. See the error above.
+            pause
+            exit /b 1
+          )
           if exist user_jvm_args.txt goto checkeula
           echo NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION...
-          curl -sSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
-          java -jar neoforge-installer.jar --installServer
+          curl.exe -fL --retry 3 -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
+          if errorlevel 1 (
+            echo Could not download the NeoForge installer.
+            pause
+            exit /b 1
+          )
+          "%JAVA_EXE%" -jar neoforge-installer.jar --installServer
+          if errorlevel 1 (
+            echo NeoForge server installation failed. The installer files were kept for troubleshooting.
+            pause
+            exit /b 1
+          )
           del neoforge-installer.jar neoforge-installer.jar.log 2>nul
           :checkeula
           findstr /C:"eula=true" eula.txt >nul 2>nul
@@ -828,8 +929,10 @@ jobs:
             pause
             exit /b 1
           )
-          java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/win_args.txt nogui %*
+          "%JAVA_EXE%" @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/win_args.txt nogui %*
+          set "SERVER_EXIT_CODE=%ERRORLEVEL%"
           pause
+          exit /b %SERVER_EXIT_CODE%
           SCRIPT
           chmod +x /tmp/server-pack-zip/run.sh
 
