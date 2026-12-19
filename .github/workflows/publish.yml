@@ -1207,6 +1207,21 @@ jobs:
           name: mrpack-${{ needs.meta.outputs.pack }}-${{ needs.meta.outputs.variant }}
           path: pack
 
+      # Server variant only: the CurseForge-format zip (mods/config/run
+      # scripts/server.properties/server-icon.png, see the `build` job's
+      # "Build CurseForge server pack" step) is already uploaded to
+      # CurseForge itself as an Additional File. It isn't published anywhere
+      # else, so self-hosters without a CurseForge account have no way to
+      # get it. Mirror it here too, same stable release as the .mrpack.
+      # curseforge_id is '' for packs that skip CurseForge entirely, in
+      # which case `build` never produced this artifact.
+      - name: Download CurseForge server pack artifact
+        if: needs.meta.outputs.variant == 'server' && needs.meta.outputs.curseforge_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: cf-serverpack-${{ needs.meta.outputs.pack }}
+          path: serverpack
+
       # Server variant: the .mrpack is NEVER published to Modrinth (a Modrinth
       # moderator confirmed only the client pack belongs there). Instead it ships
       # as a GitHub Release asset, a stable, public, no-auth URL that the panel
@@ -1224,6 +1239,8 @@ jobs:
           SERVER_TAG: ${{ needs.meta.outputs.server_tag }}
           SERVER_ASSET: ${{ needs.meta.outputs.server_asset }}
           MRPACK_NAME: ${{ needs.build.outputs.mrpack_name }}
+          CF_SERVERPACK_NAME: ${{ needs.build.outputs.cf_serverpack_name }}
+          CURSEFORGE_ID: ${{ needs.meta.outputs.curseforge_id }}
         run: |
           set -euo pipefail
           # Stable, never-changing server pack URL for the panel's MODRINTH_MODPACK:
@@ -1231,17 +1248,28 @@ jobs:
           # Fixed tag + fixed asset filename, clobbered each server release, so the
           # panel never needs its Modpack URL changed when a new version ships.
           cp "pack/${MRPACK_NAME}" "$SERVER_ASSET"
+          ASSETS=("$SERVER_ASSET")
+          # Stable asset name for the CF-format zip, same clobber-on-release
+          # scheme as the .mrpack above (fixed name, never changes).
+          CF_STABLE_ASSET="${PACK_DISPLAY// /-}-Server-CurseForge.zip"
+          if [ -n "${CURSEFORGE_ID:-}" ] && [ -f "serverpack/${CF_SERVERPACK_NAME}" ]; then
+            cp "serverpack/${CF_SERVERPACK_NAME}" "$CF_STABLE_ASSET"
+            ASSETS+=("$CF_STABLE_ASSET")
+          fi
           NOTES="Always-latest ${PACK_DISPLAY} server pack for self-hosting (not on Modrinth, client only). This download link never changes. Current: ${VERSION} (${CHANNEL}). Point the panel's Modpack URL here for auto-sync."
           if gh release view "$SERVER_TAG" >/dev/null 2>&1; then
             gh release edit "$SERVER_TAG" --title "${PACK_DISPLAY} (latest server)" --notes "$NOTES"
-            gh release upload "$SERVER_TAG" "$SERVER_ASSET" --clobber
+            gh release upload "$SERVER_TAG" "${ASSETS[@]}" --clobber
           else
-            gh release create "$SERVER_TAG" "$SERVER_ASSET" --title "${PACK_DISPLAY} (latest server)" --notes "$NOTES" --prerelease
+            gh release create "$SERVER_TAG" "${ASSETS[@]}" --title "${PACK_DISPLAY} (latest server)" --notes "$NOTES" --prerelease
           fi
           REPO="${GITHUB_REPOSITORY}"
           DL_URL="https://github.com/${REPO}/releases/download/${SERVER_TAG}/${SERVER_ASSET}"
           echo "Stable server pack URL: $DL_URL"
           echo "::notice title=Server pack URL::$DL_URL, already wired in the panel (Modpack section)."
+          if [ -n "${CURSEFORGE_ID:-}" ] && [ -f "serverpack/${CF_SERVERPACK_NAME}" ]; then
+            echo "::notice title=CurseForge-format server pack::https://github.com/${REPO}/releases/download/${SERVER_TAG}/${CF_STABLE_ASSET}"
+          fi
 
       - name: Update stable client release
         if: needs.meta.outputs.variant == 'client'
