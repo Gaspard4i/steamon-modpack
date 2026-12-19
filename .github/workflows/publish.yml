@@ -706,6 +706,13 @@ jobs:
       # has), so the later publish-curseforge-serverpack job only has to
       # download the finished zip and make one API call - no packwiz, no
       # Java, no rebuilding server/ from a second checkout.
+      - name: Set up Java 21 for ServerPackCreator
+        if: needs.meta.outputs.variant == 'server' && needs.meta.outputs.curseforge_id != ''
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
       - name: Build CurseForge server pack
         id: serverpack
         if: needs.meta.outputs.variant == 'server' && needs.meta.outputs.curseforge_id != ''
@@ -756,188 +763,71 @@ jobs:
           (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g -s server \
             --bootstrap-no-update --bootstrap-main-jar /tmp/packwiz-installer.jar "file://$PACK_TOML")
 
-          mkdir -p /tmp/server-pack-zip
-          cp -r /tmp/server-pack-build/mods /tmp/server-pack-zip/mods
-          # config/ is small enough to ship wholesale (no clientside split
-          # needed, server never reads client-only config files anyway).
-          [ -d config ] && cp -r config /tmp/server-pack-zip/config
-          [ -f config/server.properties ] && cp config/server.properties /tmp/server-pack-zip/server.properties
+          SERVER_PACK_BUILD_DIR="/tmp/server-pack-build"
+          SERVER_PACK_OUTPUT_DIR="/tmp/server-pack-output"
+          SPC_VERSION="9.5.1"
+          SPC_JAR="$RUNNER_TEMP/ServerPackCreator-${SPC_VERSION}.jar"
+          SPC_SHA256="261a15696b7738e57a293f2a7c2d467c8a08d027051fc2373be1872a397fb6c7"
+          curl -fL --retry 3 -o "$SPC_JAR" \
+            "https://github.com/Griefed/ServerPackCreator/releases/download/${SPC_VERSION}/ServerPackCreator-${SPC_VERSION}.jar"
+          echo "$SPC_SHA256  $SPC_JAR" | sha256sum --check
 
-          # Minimal, infra-agnostic launch scripts. Deliberately NOT the
-          # gazai start-native.sh (that one hardcodes gazai's paths/JVM args
-          # and isn't meant to leave that box); these are generic enough for
-          # any self-hoster who downloads the CurseForge server pack.
-          #
-          # The zip ships mods/config only (no libraries/, no NeoForge jars:
-          # not documented as required by CurseForge's server-pack tutorial,
-          # and would roughly double the download). A bare `java -jar
-          # server.jar` here was a silent dead end: server.jar never exists
-          # unless the self-hoster separately runs the NeoForge installer and
-          # knows to pass --installServer, which nothing in the zip explains.
-          # Bootstrap it instead: on first run, if server.jar/run.sh (the
-          # files the installer itself writes) are missing, download and run
-          # the official installer for the exact NeoForge build this pack
-          # was built against, then re-invoke the real launch args/jar the
-          # installer just generated. Safe to re-run: do nothing once those
-          # files exist.
-          # Per NeoForge's own server docs (docs.neoforged.net/user/docs/server):
-          # download the installer, `java -jar ... --installServer`, then
-          # run.sh/run.bat. The one gap versus that doc: the official flow
-          # has a human sitting at the first run to notice the server
-          # stopped and edit eula.txt by hand. That's a silent, confusing
-          # dead end in a zip meant to "just work" for a first-time
-          # self-hoster, so print the real reason instead of leaving them to
-          # find a one-line eula.txt themselves.
-          NEOFORGE_VERSION=$(grep '^neoforge = ' pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
-          cat > /tmp/server-pack-zip/ensure_java.ps1 <<'POWERSHELL'
-          $ErrorActionPreference = 'Stop'
-          $ProgressPreference = 'SilentlyContinue'
-
-          $serverDirectory = Split-Path -Parent $MyInvocation.MyCommand.Path
-          $runtimeDirectory = Join-Path $serverDirectory '.runtime'
-
-          function Get-JavaMajorVersion([string]$JavaPath) {
-              $ErrorActionPreference = 'Continue'
-              $versionLine = (& $JavaPath -version 2>&1 | Select-Object -First 1).ToString()
-              $match = [regex]::Match($versionLine, '(?<major>\d+)(?:\.|\")')
-              if ($match.Success) {
-                  return [int]$match.Groups['major'].Value
-              }
-
-              return 0
-          }
-
-          $systemJava = Get-Command java.exe -ErrorAction SilentlyContinue
-          if ($systemJava -and (Get-JavaMajorVersion $systemJava.Source) -ge 21) {
-              Write-Output $systemJava.Source
-              exit 0
-          }
-
-          if (Test-Path $runtimeDirectory) {
-              foreach ($candidate in Get-ChildItem $runtimeDirectory -Filter java.exe -File -Recurse) {
-                  if ((Get-JavaMajorVersion $candidate.FullName) -ge 21) {
-                      Write-Output $candidate.FullName
-                      exit 0
-                  }
-              }
-          }
-
-          [Console]::Error.WriteLine('Java 21+ was not found. Downloading a private Temurin JRE 21 for this server...')
-          New-Item -ItemType Directory -Path $runtimeDirectory -Force | Out-Null
-
-          $archivePath = Join-Path $runtimeDirectory 'temurin-21-windows-x64.zip'
-          $extractDirectory = Join-Path $runtimeDirectory 'temurin-21-windows-x64'
-          $downloadUrl = 'https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jre/hotspot/normal/eclipse'
-
-          Invoke-WebRequest -Uri $downloadUrl -OutFile $archivePath -UseBasicParsing
-          Expand-Archive -LiteralPath $archivePath -DestinationPath $extractDirectory -Force
-
-          $portableJava = Get-ChildItem $extractDirectory -Filter java.exe -File -Recurse | Select-Object -First 1
-          if (-not $portableJava -or (Get-JavaMajorVersion $portableJava.FullName) -lt 21) {
-              throw 'The downloaded Temurin archive did not contain a working Java 21+ runtime.'
-          }
-
-          Remove-Item $archivePath -Force
-          Write-Output $portableJava.FullName
-          POWERSHELL
-          cat > /tmp/server-pack-zip/run.sh << SCRIPT
-          #!/usr/bin/env bash
-          # Launch script for the Steamon server pack.
-          # Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
-          set -euo pipefail
-          cd "\$(dirname "\$0")"
-          JAVA_CMD="\$(command -v java || true)"
-          JAVA_MAJOR=""
-          if [ -n "\$JAVA_CMD" ]; then
-            JAVA_MAJOR="\$("\$JAVA_CMD" -version 2>&1 | sed -nE '1s/.*version "([0-9]+).*/\1/p')"
-          fi
-          if [ -z "\$JAVA_CMD" ] || [ -z "\$JAVA_MAJOR" ] || [ "\$JAVA_MAJOR" -lt 21 ]; then
-            RUNTIME_DIR="\$(pwd)/.runtime/temurin-21-linux-x64"
-            PORTABLE_JAVA="\$(find "\$RUNTIME_DIR" -type f -path '*/bin/java' -print -quit 2>/dev/null || true)"
-            if [ -z "\$PORTABLE_JAVA" ]; then
-              echo "Java 21+ was not found. Downloading a private Temurin JRE 21 for this server..."
-              mkdir -p "\$RUNTIME_DIR"
-              ARCHIVE="\$RUNTIME_DIR/temurin-21-linux-x64.tar.gz"
-              curl -fL --retry 3 -o "\$ARCHIVE" \
-                "https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jre/hotspot/normal/eclipse"
-              tar -xzf "\$ARCHIVE" -C "\$RUNTIME_DIR"
-              PORTABLE_JAVA="\$(find "\$RUNTIME_DIR" -type f -path '*/bin/java' -print -quit)"
-              if [ -z "\$PORTABLE_JAVA" ]; then
-                echo "The downloaded Temurin archive did not contain a Java runtime." >&2
-                exit 1
-              fi
-              rm "\$ARCHIVE"
-            fi
-            JAVA_CMD="\$PORTABLE_JAVA"
-            JAVA_MAJOR="\$("\$JAVA_CMD" -version 2>&1 | sed -nE '1s/.*version "([0-9]+).*/\1/p')"
-            if [ -z "\$JAVA_MAJOR" ] || [ "\$JAVA_MAJOR" -lt 21 ]; then
-              echo "The available Java runtime is not Java 21 or newer." >&2
-              exit 1
-            fi
-            chmod +x "\$JAVA_CMD"
-          fi
-          if [ ! -f user_jvm_args.txt ]; then
-            echo "NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION..."
-            curl -fL --retry 3 -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
-            "\$JAVA_CMD" -jar neoforge-installer.jar --installServer
-            rm -f neoforge-installer.jar neoforge-installer.jar.log
-          fi
-          if ! grep -q '^eula=true' eula.txt 2>/dev/null; then
-            echo ""
-            echo "You must accept the Minecraft EULA before the server can start."
-            echo "Open eula.txt, change eula=false to eula=true, then run this script again."
-            echo "EULA: https://aka.ms/MinecraftEULA"
+          MINECRAFT_VERSION=$(sed -nE 's/^minecraft = "([^"]+)"$/\1/p' pack.toml)
+          NEOFORGE_VERSION=$(sed -nE 's/^neoforge = "([^"]+)"$/\1/p' pack.toml)
+          if [ -z "$MINECRAFT_VERSION" ] || [ -z "$NEOFORGE_VERSION" ]; then
+            echo "::error::Could not read Minecraft/NeoForge versions from server/pack.toml."
             exit 1
           fi
-          "\$JAVA_CMD" @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/unix_args.txt nogui "\$@"
-          SCRIPT
-          cat > /tmp/server-pack-zip/run.bat << SCRIPT
-          @echo off
-          setlocal
-          rem Launch script for the Steamon server pack.
-          rem Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
-          cd /d "%~dp0"
-          set "JAVA_EXE="
-          for /f "usebackq delims=" %%J in (\`powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0ensure_java.ps1"\`) do set "JAVA_EXE=%%J"
-          if not defined JAVA_EXE (
-            echo Could not find or download a working Java 21+ runtime. See the error above.
-            pause
-            exit /b 1
-          )
-          if exist user_jvm_args.txt goto checkeula
-          echo NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION...
-          curl.exe -fL --retry 3 -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
-          if errorlevel 1 (
-            echo Could not download the NeoForge installer.
-            pause
-            exit /b 1
-          )
-          "%JAVA_EXE%" -jar neoforge-installer.jar --installServer
-          if errorlevel 1 (
-            echo NeoForge server installation failed. The installer files were kept for troubleshooting.
-            pause
-            exit /b 1
-          )
-          del neoforge-installer.jar neoforge-installer.jar.log 2>nul
-          :checkeula
-          findstr /C:"eula=true" eula.txt >nul 2>nul
-          if errorlevel 1 (
-            echo.
-            echo You must accept the Minecraft EULA before the server can start.
-            echo Open eula.txt, change eula=false to eula=true, then run this script again.
-            echo EULA: https://aka.ms/MinecraftEULA
-            pause
-            exit /b 1
-          )
-          "%JAVA_EXE%" @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/win_args.txt nogui %*
-          set "SERVER_EXIT_CODE=%ERRORLEVEL%"
-          pause
-          exit /b %SERVER_EXIT_CODE%
-          SCRIPT
-          chmod +x /tmp/server-pack-zip/run.sh
+
+          SPC_CONFIG="$RUNNER_TEMP/serverpackcreator.conf"
+          cat > "$SPC_CONFIG" <<EOF
+          configVersion = "4"
+          plugins = {}
+          serverIconPath = ""
+          whitelist = []
+          serverPackSuffix = ""
+          clientMods = []
+          serverPropertiesPath = "$GITHUB_WORKSPACE/server/config/server.properties"
+          includeServerProperties = true
+          javaArgs = ""
+          modpackDir = "$SERVER_PACK_BUILD_DIR"
+          includeServerIcon = false
+          includeZipCreation = true
+          modLoaderVersion = "$NEOFORGE_VERSION"
+          minecraftVersion = "$MINECRAFT_VERSION"
+          modLoader = "NeoForge"
+          scripts = {}
+          [[inclusions]]
+          source = "config"
+          destination = ""
+          inclusionFilter = ""
+          exclusionFilter = ""
+          [[inclusions]]
+          source = "mods"
+          destination = ""
+          inclusionFilter = ""
+          exclusionFilter = ""
+          EOF
+
+          java -jar "$SPC_JAR" \
+            --home "$RUNNER_TEMP/serverpackcreator-home" \
+            -config "$SPC_CONFIG" \
+            --destination "$SERVER_PACK_OUTPUT_DIR"
+
+          for required_file in start.bat start.sh start.ps1 install_java.ps1 install_java.sh variables.txt HOW-TO-RUN.md; do
+            if [ ! -f "$SERVER_PACK_OUTPUT_DIR/$required_file" ]; then
+              echo "::error::ServerPackCreator did not generate $required_file."
+              exit 1
+            fi
+          done
+          SPC_ARCHIVE="${SERVER_PACK_OUTPUT_DIR}_server_pack.zip"
+          if [ ! -s "$SPC_ARCHIVE" ]; then
+            echo "::error::ServerPackCreator did not generate a non-empty server pack ZIP."
+            exit 1
+          fi
 
           CF_NAME="${{ needs.meta.outputs.cf_client_name_prefix }}-Server-${{ needs.meta.outputs.version }}.zip"
-          (cd /tmp/server-pack-zip && zip -rq "$GITHUB_WORKSPACE/server/$CF_NAME" .)
+          cp "$SPC_ARCHIVE" "$GITHUB_WORKSPACE/server/$CF_NAME"
           echo "CF_SERVERPACK_PATH=server/$CF_NAME" >> "$GITHUB_ENV"
           echo "cf_serverpack_name=$CF_NAME" >> "$GITHUB_OUTPUT"
           ls -la "$CF_NAME"
