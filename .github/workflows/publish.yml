@@ -780,6 +780,14 @@ jobs:
           # was built against, then re-invoke the real launch args/jar the
           # installer just generated. Safe to re-run: do nothing once those
           # files exist.
+          # Per NeoForge's own server docs (docs.neoforged.net/user/docs/server):
+          # download the installer, `java -jar ... --installServer`, then
+          # run.sh/run.bat. The one gap versus that doc: the official flow
+          # has a human sitting at the first run to notice the server
+          # stopped and edit eula.txt by hand. That's a silent, confusing
+          # dead end in a zip meant to "just work" for a first-time
+          # self-hoster, so print the real reason instead of leaving them to
+          # find a one-line eula.txt themselves.
           NEOFORGE_VERSION=$(grep '^neoforge = ' pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
           cat > /tmp/server-pack-zip/run.sh << SCRIPT
           #!/usr/bin/env bash
@@ -792,18 +800,34 @@ jobs:
             java -jar neoforge-installer.jar --installServer
             rm -f neoforge-installer.jar neoforge-installer.jar.log
           fi
+          if ! grep -q '^eula=true' eula.txt 2>/dev/null; then
+            echo ""
+            echo "You must accept the Minecraft EULA before the server can start."
+            echo "Open eula.txt, change eula=false to eula=true, then run this script again."
+            echo "EULA: https://aka.ms/MinecraftEULA"
+            exit 1
+          fi
           java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/unix_args.txt nogui "\$@"
           SCRIPT
           cat > /tmp/server-pack-zip/run.bat << SCRIPT
           @echo off
           rem Launch script for the Steamon server pack.
           rem Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
-          if exist user_jvm_args.txt goto launch
+          if exist user_jvm_args.txt goto checkeula
           echo NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION...
           curl -sSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
           java -jar neoforge-installer.jar --installServer
           del neoforge-installer.jar neoforge-installer.jar.log 2>nul
-          :launch
+          :checkeula
+          findstr /C:"eula=true" eula.txt >nul 2>nul
+          if errorlevel 1 (
+            echo.
+            echo You must accept the Minecraft EULA before the server can start.
+            echo Open eula.txt, change eula=false to eula=true, then run this script again.
+            echo EULA: https://aka.ms/MinecraftEULA
+            pause
+            exit /b 1
+          )
           java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/win_args.txt nogui %*
           pause
           SCRIPT
