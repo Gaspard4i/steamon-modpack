@@ -775,7 +775,7 @@ jobs:
           # was built against, then re-invoke the real launch args/jar the
           # installer just generated. Safe to re-run: do nothing once those
           # files exist.
-          NEOFORGE_VERSION=$(grep '^neoforge = ' server/pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
+          NEOFORGE_VERSION=$(grep '^neoforge = ' pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
           cat > /tmp/server-pack-zip/run.sh << SCRIPT
           #!/usr/bin/env bash
           # Launch script for the Steamon server pack.
