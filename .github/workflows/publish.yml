@@ -762,17 +762,45 @@ jobs:
           # gazai start-native.sh (that one hardcodes gazai's paths/JVM args
           # and isn't meant to leave that box); these are generic enough for
           # any self-hoster who downloads the CurseForge server pack.
-          cat > /tmp/server-pack-zip/run.sh << 'SCRIPT'
+          #
+          # The zip ships mods/config only (no libraries/, no NeoForge jars:
+          # not documented as required by CurseForge's server-pack tutorial,
+          # and would roughly double the download). A bare `java -jar
+          # server.jar` here was a silent dead end: server.jar never exists
+          # unless the self-hoster separately runs the NeoForge installer and
+          # knows to pass --installServer, which nothing in the zip explains.
+          # Bootstrap it instead: on first run, if server.jar/run.sh (the
+          # files the installer itself writes) are missing, download and run
+          # the official installer for the exact NeoForge build this pack
+          # was built against, then re-invoke the real launch args/jar the
+          # installer just generated. Safe to re-run: do nothing once those
+          # files exist.
+          NEOFORGE_VERSION=$(grep '^neoforge = ' server/pack.toml | sed -E 's/^neoforge = "(.*)"$/\1/')
+          cat > /tmp/server-pack-zip/run.sh << SCRIPT
           #!/usr/bin/env bash
-          # Minimal NeoForge launch script for the Steamon server pack.
-          # Adjust -Xmx/-Xms to the host's available RAM before first run.
-          java -Xms4G -Xmx8G -jar server.jar --nogui "$@"
+          # Launch script for the Steamon server pack.
+          # Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
+          set -e
+          if [ ! -f user_jvm_args.txt ]; then
+            echo "NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION..."
+            curl -sSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
+            java -jar neoforge-installer.jar --installServer
+            rm -f neoforge-installer.jar neoforge-installer.jar.log
+          fi
+          java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/unix_args.txt nogui "\$@"
           SCRIPT
-          cat > /tmp/server-pack-zip/run.bat << 'SCRIPT'
+          cat > /tmp/server-pack-zip/run.bat << SCRIPT
           @echo off
-          rem Minimal NeoForge launch script for the Steamon server pack.
-          rem Adjust -Xmx/-Xms to the host's available RAM before first run.
-          java -Xms4G -Xmx8G -jar server.jar --nogui %*
+          rem Launch script for the Steamon server pack.
+          rem Adjust -Xmx/-Xms in user_jvm_args.txt (written by the installer below).
+          if exist user_jvm_args.txt goto launch
+          echo NeoForge not installed yet, downloading installer for $NEOFORGE_VERSION...
+          curl -sSL -o neoforge-installer.jar "https://maven.neoforged.net/releases/net/neoforged/neoforge/$NEOFORGE_VERSION/neoforge-$NEOFORGE_VERSION-installer.jar"
+          java -jar neoforge-installer.jar --installServer
+          del neoforge-installer.jar neoforge-installer.jar.log 2>nul
+          :launch
+          java @user_jvm_args.txt @libraries/net/neoforged/neoforge/$NEOFORGE_VERSION/win_args.txt nogui %*
+          pause
           SCRIPT
           chmod +x /tmp/server-pack-zip/run.sh
 
