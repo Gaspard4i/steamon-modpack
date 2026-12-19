@@ -6,6 +6,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Added
+
+- No Creeper Grief (server-only, was running on the live server but
+  missing from the packwiz manifest, so self-hosted server packs
+  lacked it).
+
 ## [2.0.2] - 2026-12-17 (release)
 
 ### Added
