@@ -748,7 +748,12 @@ jobs:
             https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar
           mkdir -p /tmp/server-pack-build
           PACK_TOML="$GITHUB_WORKSPACE/server/pack.toml"
-          (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g \
+          # -s server: without it, packwiz-installer silently skips every mod
+          # marked side = "server" (not "both") as "wrong side" - 24 mods,
+          # including ServerCore and Lithium, were missing from every
+          # published server pack because of this (found by actually booting
+          # one: NeoForge refused to start over a missing hard dependency).
+          (cd /tmp/server-pack-build && java -jar /tmp/packwiz-installer-bootstrap.jar -g -s server \
             --bootstrap-no-update --bootstrap-main-jar /tmp/packwiz-installer.jar "file://$PACK_TOML")
 
           mkdir -p /tmp/server-pack-zip
