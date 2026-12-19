@@ -809,8 +809,10 @@ jobs:
           exclusionFilter = ""
           EOF
 
+          SPC_HOME="$RUNNER_TEMP/serverpackcreator-home"
+          mkdir -p "$SPC_HOME"
           java -jar "$SPC_JAR" \
-            --home "$RUNNER_TEMP/serverpackcreator-home" \
+            --home "$SPC_HOME" \
             -config "$SPC_CONFIG" \
             --destination "$SERVER_PACK_OUTPUT_DIR"
 
