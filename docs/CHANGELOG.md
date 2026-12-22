@@ -18,7 +18,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ### Fixed
 
-- Phantoms can no longer appear.
+- Phantoms no longer spawn naturally (commands and spawn eggs still work).
 - Hostile mobs only spawn in the Aether and the Otherside. Elsewhere they only
   come from spawners, trial spawners and structure generation.
 - ParCool no longer plays its running animation while riding a Pokémon.

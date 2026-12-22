@@ -938,7 +938,7 @@ hash = "b3256a8936b20e577ab008f3900ba9922fd978d49c17a5f2bff4e88c38cd88cf"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "b456d80ebc082c7666793f53ad9f68d7f80069620333fbda1f29cfc525637c9c"
+hash = "11ab9849d716a345b8955c357e9b80d6270a06945dc5d0de393624e0d5f62e6e"
 
 [[files]]
 file = "config/letmedespawn.json"
@@ -1139,6 +1139,10 @@ metafile = true
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "7539ed6280ad8b718eca44372eac52eaf2b4868535a42a1f978c4b2b0e0ea38c"
+
+[[files]]
+file = "kubejs/server_scripts/no_natural_phantoms.js"
+hash = "74498c0f1a4d01967c35a64b0ebda92466455a7388cb1253d9d15beda7773c0b"
 
 [[files]]
 file = "mods/abyssal-decor.pw.toml"
