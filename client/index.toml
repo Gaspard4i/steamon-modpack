@@ -1006,7 +1006,7 @@ hash = "520bd88988fdaacd70de41dd6e83225beaf22e26741142b1d4a6813645ee160f"
 
 [[files]]
 file = "config/parcool-client.toml"
-hash = "71ab200a101d4d502e0243ffea7c323cdf7ab31e121f9ae0d123b5de7c544425"
+hash = "65445ddd6e7c99fb649064b7654f7ecd0b3bf0482bdd9e55be2ce36b40a1835f"
 
 [[files]]
 file = "config/parcool-server.toml"
@@ -1159,6 +1159,10 @@ metafile = true
 file = "datapacks/no-creeper-grief.pw.toml"
 hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
+
+[[files]]
+file = "kubejs/startup_scripts/parcool_no_fast_run_on_mounts.js"
+hash = "ccf88d4756b9acf26cf022a1e8525b14dca0f461faa1ef8b06187b7d78132c05"
 
 [[files]]
 file = "mods/abyssal-decor.pw.toml"
@@ -1768,6 +1772,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
 
 [[files]]

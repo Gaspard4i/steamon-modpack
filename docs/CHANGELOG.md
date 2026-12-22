@@ -6,6 +6,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Added
+
+- Leaves Be Gone: leaves decay quickly after a tree is cut down.
+
 ### Changed
 
 - Legendary, mythical, Ultra Beast and Paradox Pokémon no longer spawn in the
@@ -15,6 +19,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 ### Fixed
 
 - Phantoms can no longer appear.
+- ParCool no longer plays its running animation while riding a Pokémon.
+- The ParCool stamina icons hide themselves when stamina is full.
 
 ## [Unreleased]
 
