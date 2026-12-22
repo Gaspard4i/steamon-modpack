@@ -26,7 +26,11 @@ hash = "594a958c0e0a1e49659a3fa2d4d08ed74ed1e60458361d0f72ec2602ec00055f"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "68d31264defda9290e5613cc8d380a7e9c3475f202e4dd9157f42cc9ba378f50"
+hash = "d40bba69741230642d6c3e5e56cbb2fb5029b10fee2cdbd7b5a070561ae26a40"
+
+[[files]]
+file = "config/cobblemon/spawning/best-spawner-config.json"
+hash = "954db9862f8ac85353ef793bab235f700e79a32f576eb4552c8e52605d537219"
 
 [[files]]
 file = "config/cobblemonintegrations-common.toml"
@@ -934,7 +938,7 @@ hash = "623cdb8a59a1d77cabadaa5dbad53d0b6ae764be3941c229f988a418bd4706ef"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "04fac94c401069c12c38e629c5cce492638dd0adbc54d70bfc3c42e7aaba2471"
+hash = "86d358efbe2bea0fcb4e943aeaa341020a0f32b82533e40025b7a61773e9d159"
 
 [[files]]
 file = "config/letmedespawn.json"
@@ -954,7 +958,7 @@ hash = "a8ddb25bd837937e965acddfa195a0803698353fbbaa485262fc2ac7a412f0b2"
 
 [[files]]
 file = "config/mythsandlegends/config.toml"
-hash = "c9f4d69f0f03a0189ef7e3a7de6dbb4b034f4253ed2a19f4c0f9ba14b3a2c060"
+hash = "528ebd5a9f6ca3b45f0187320e5341124bfcd89b527945ef53700c5e9b1ab9c9"
 
 [[files]]
 file = "config/mythsandlegends/loot_tables_config.json"
@@ -967,6 +971,10 @@ hash = "7a6de496ab9b70d1ef066759ef68ad47ae19767266b6b093c1932504c1d80454"
 [[files]]
 file = "config/parcool-server.toml"
 hash = "a8ac0e5b755465edc7de1197430a49c471aaa465c774adbdf1e2f66321d77333"
+
+[[files]]
+file = "config/paxi/datapacks/steamon-spawns.zip"
+hash = "0867130c11cc9b69860f11592df6528800c64b90cb9e05df79f89c0f093fffb5"
 
 [[files]]
 file = "config/paxi/datapacks/steamon-trainers.pw.toml"

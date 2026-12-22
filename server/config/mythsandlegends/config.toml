@@ -40,7 +40,7 @@ broadcast_settings = [
 # === Force Spawning Settings ===
 
 # Allow players to force spawn Pokemon by right-clicking specific 'key items'? Default: true
-enable_force_spawning = true
+enable_force_spawning = false
 
 # Which spawn pool rarity to check when attempting a force spawn (e.g., common, rare, ultra-rare). Default: ultra-rare
 # Note: This influences WHICH Pokemon are considered, not their inherent rarity defined in datapacks.

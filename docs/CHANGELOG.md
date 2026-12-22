@@ -6,6 +6,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Changed
+
+- Legendary, mythical, Ultra Beast and Paradox Pokémon no longer spawn in the
+  world. Myths and Legends force spawning is turned off.
+- Ultra-rare Pokémon are four times rarer, and Alpha herds six times rarer.
+
+### Fixed
+
+- Phantoms can no longer appear.
+
+## [Unreleased]
+
 ### Added
 
 - No Creeper Grief (server-only, was running on the live server but
