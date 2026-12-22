@@ -6,6 +6,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Removed
+
+- The downloadable server pack no longer ships WorldEdit or the Discord bridge mods.
+
 ### Added
 
 - Leaves Be Gone: leaves decay quickly after a tree is cut down.

@@ -217,6 +217,12 @@ jobs:
           CF_CLIENT_NAME_PREFIX: ${{ needs.meta.outputs.cf_client_name_prefix }}
           VERSION: ${{ needs.meta.outputs.version }}
         run: |
+          # Admin mods: gazai syncs them from server/, public server packs skip them.
+          if [ "${{ needs.meta.outputs.variant }}" = "server" ]; then
+            packwiz remove worldedit
+            packwiz remove sdlink
+            packwiz remove "discord-integration-(di)"
+          fi
           packwiz refresh
           # Modrinth pack (for Modrinth + GitHub Release): .mrpack format.
           packwiz modrinth export
@@ -728,6 +734,10 @@ jobs:
           packwiz curseforge add --addon-id 404465 --file-id 9650381 -y   # FTB Library 2101.1.40
           packwiz curseforge add --addon-id 289412 --file-id 9650792 -y  # FTB Quests  2101.1.39
           packwiz curseforge add --addon-id 404468 --file-id 9434081 -y   # FTB Teams   2101.1.12
+          # Admin mods (already gone if the export step ran in this checkout).
+          for m in worldedit sdlink "discord-integration-(di)"; do
+            if [ -f "mods/$m.pw.toml" ]; then packwiz remove "$m"; fi
+          done
           packwiz refresh
 
           # packwiz-installer needs a real pack.toml path (local file:// works,
@@ -804,6 +814,16 @@ jobs:
           exclusionFilter = ""
           [[inclusions]]
           source = "mods"
+          destination = ""
+          inclusionFilter = ""
+          exclusionFilter = ""
+          [[inclusions]]
+          source = "kubejs"
+          destination = ""
+          inclusionFilter = ""
+          exclusionFilter = ""
+          [[inclusions]]
+          source = "datapacks"
           destination = ""
           inclusionFilter = ""
           exclusionFilter = ""
