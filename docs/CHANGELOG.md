@@ -6,6 +6,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Updated
+
+- Cobblemon Utility Items 0.4.0: its ids are now `cobblemonutilityitems:` (items already in worlds are kept).
+
 ### Changed
 
 - Waterfall particles from Dynamic Surroundings are turned off (sounds are kept).
