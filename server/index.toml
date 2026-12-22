@@ -1137,6 +1137,10 @@ hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "7539ed6280ad8b718eca44372eac52eaf2b4868535a42a1f978c4b2b0e0ea38c"
+
+[[files]]
 file = "mods/abyssal-decor.pw.toml"
 hash = "20dfb8bc6554a13dc19b606224923c3167ec1b8bb37f6c8bfe812e07980dc2c4"
 metafile = true

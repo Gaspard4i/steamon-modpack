@@ -1161,6 +1161,10 @@ hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "7539ed6280ad8b718eca44372eac52eaf2b4868535a42a1f978c4b2b0e0ea38c"
+
+[[files]]
 file = "kubejs/startup_scripts/parcool_hide_hud_on_f1.js"
 hash = "8687ed189adc2f23cb8d6c972432dc8818e29f433bbca452dec05c305362db67"
 
