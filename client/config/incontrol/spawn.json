@@ -58,6 +58,12 @@
     "result": "deny"
   },
   {
+    "mob": [
+      "minecraft:warden"
+    ],
+    "result": "allow"
+  },
+  {
     "dimension": [
       "aether:the_aether",
       "deeperdarker:otherside"
@@ -66,27 +72,18 @@
     "result": "allow"
   },
   {
-    "biome": "minecraft:deep_dark",
-    "hostile": true,
-    "result": "allow"
-  },
-  {
-    "mob": [
-      "minecraft:silverfish",
-      "minecraft:warden"
-    ],
-    "result": "allow"
-  },
-  {
     "hostile": true,
     "spawntype": [
-      "natural",
-      "chunk_generation",
-      "patrol",
-      "reinforcement",
-      "event",
-      "mob_summoned"
+      "spawner",
+      "trial_spawner",
+      "structure",
+      "spawn_egg",
+      "command"
     ],
+    "result": "allow"
+  },
+  {
+    "hostile": true,
     "result": "deny"
   }
 ]

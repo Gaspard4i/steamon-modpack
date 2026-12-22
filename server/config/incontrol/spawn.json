@@ -64,11 +64,19 @@
     "result": "allow"
   },
   {
+    "dimension": [
+      "aether:the_aether",
+      "deeperdarker:otherside"
+    ],
+    "hostile": true,
+    "result": "allow"
+  },
+  {
     "hostile": true,
     "spawntype": [
       "spawner",
-      "event",
-      "triggered",
+      "trial_spawner",
+      "structure",
       "spawn_egg",
       "command"
     ],
