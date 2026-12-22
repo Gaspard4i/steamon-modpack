@@ -6,6 +6,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Changed
+
+- Waterfall particles from Dynamic Surroundings are turned off (sounds are kept).
+
 ### Removed
 
 - The downloadable server pack no longer ships WorldEdit or the Discord bridge mods.
