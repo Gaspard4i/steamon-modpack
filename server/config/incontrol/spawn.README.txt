@@ -4,5 +4,6 @@ Hostile mobs:
   - Aether and Otherside: every spawn allowed.
   - Everywhere else: only spawners, trial spawners and structure generation
     (plus spawn eggs and /summon for admins). Everything else is denied.
+  - Raids allowed (raid mobs only, so zombie sieges stay blocked).
   - Warden allowed: its drop is needed to reach the Otherside.
 No per-biome rules. Never put comments in the JSON files, In Control rejects them.

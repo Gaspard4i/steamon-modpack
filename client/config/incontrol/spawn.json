@@ -83,6 +83,21 @@
     "result": "allow"
   },
   {
+    "mob": [
+      "minecraft:pillager",
+      "minecraft:vindicator",
+      "minecraft:evoker",
+      "minecraft:ravager",
+      "minecraft:witch",
+      "minecraft:vex"
+    ],
+    "spawntype": [
+      "event",
+      "mob_summoned"
+    ],
+    "result": "allow"
+  },
+  {
     "hostile": true,
     "result": "deny"
   }

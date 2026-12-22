@@ -970,7 +970,7 @@ hash = "5377a8bda43974346d9c613eaf69d0e1714a7b0b07bd5381c2acc4fc3033430c"
 
 [[files]]
 file = "config/incontrol/spawn.json"
-hash = "125c1494f2a70b17296bf886b7fbfe42766894585a88ae3280ee31c3f1ce56a3"
+hash = "b456d80ebc082c7666793f53ad9f68d7f80069620333fbda1f29cfc525637c9c"
 
 [[files]]
 file = "config/iris.properties"
@@ -1006,7 +1006,7 @@ hash = "520bd88988fdaacd70de41dd6e83225beaf22e26741142b1d4a6813645ee160f"
 
 [[files]]
 file = "config/parcool-client.toml"
-hash = "65445ddd6e7c99fb649064b7654f7ecd0b3bf0482bdd9e55be2ce36b40a1835f"
+hash = "71ab200a101d4d502e0243ffea7c323cdf7ab31e121f9ae0d123b5de7c544425"
 
 [[files]]
 file = "config/parcool-server.toml"
@@ -1159,6 +1159,10 @@ metafile = true
 file = "datapacks/no-creeper-grief.pw.toml"
 hash = "4e5c69164ccb4ef7b4a3bd547cf965db8287985dd497c61b4db707fcb071fd85"
 metafile = true
+
+[[files]]
+file = "kubejs/startup_scripts/parcool_hide_hud_on_f1.js"
+hash = "8687ed189adc2f23cb8d6c972432dc8818e29f433bbca452dec05c305362db67"
 
 [[files]]
 file = "kubejs/startup_scripts/parcool_no_fast_run_on_mounts.js"
