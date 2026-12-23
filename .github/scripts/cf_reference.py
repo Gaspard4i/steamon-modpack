@@ -37,6 +37,8 @@ def check(zip_path):
 def main(root=pathlib.Path(".")):
     missing = dict(HOSTED)
     for toml in sorted(root.glob("*/*.pw.toml")):
+        if not toml.exists():  # removed above as a duplicate
+            continue
         lines = toml.read_text(encoding="utf-8").splitlines()
         values = dict(l.split(" = ", 1) for l in lines if " = " in l)
         filename = values.get("filename", "").strip('"')
@@ -46,7 +48,7 @@ def main(root=pathlib.Path(".")):
         # "packwiz curseforge detect" may already track this project under its
         # CurseForge slug: CF rejects a manifest listing a file twice.
         for other in root.glob("*/*.pw.toml"):
-            if other != toml and f"project-id = {project}" in other.read_text(encoding="utf-8").splitlines():
+            if other != toml and {f"project-id = {project}", f'filename = "{filename}"'} & set(other.read_text(encoding="utf-8").splitlines()):
                 other.unlink()
                 print(f"removed duplicate reference {other}")
         toml.write_text(
