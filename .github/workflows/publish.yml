@@ -42,6 +42,10 @@ on:
         type: choice
         options: [steamon, aeronautics]
         default: steamon
+      curseforge_only:
+        description: 'Client only: re-upload to CurseForge without touching Modrinth'
+        type: boolean
+        default: false
 
 jobs:
   meta:
@@ -266,6 +270,11 @@ jobs:
           # rejected outright ("following file versions have been removed
           # from CurseForge"). Drop it from the CF build; Modrinth keeps it.
           packwiz remove no-chat-reports || true
+          # CC: Tweaked is no longer published to CurseForge, but CF rejects the
+          # jar in overrides because this reupload hosts the same bytes: reference
+          # it. Change the file id together with mods/cc-tweaked.pw.toml.
+          packwiz remove cc-tweaked
+          packwiz curseforge add --addon-id 1247497 --file-id 10508341 -y  # CC: Tweaked 1.122.0
           packwiz refresh
 
           # Pass 1: initial export so packwiz can fingerprint local jars.
@@ -891,7 +900,7 @@ jobs:
 
   publish-modrinth:
     needs: [meta, build]
-    if: needs.meta.outputs.variant == 'client'
+    if: needs.meta.outputs.variant == 'client' && !inputs.curseforge_only
     runs-on: ubuntu-latest
     steps:
       - name: Download mrpack artifact
