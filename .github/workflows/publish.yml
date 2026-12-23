@@ -367,6 +367,7 @@ jobs:
           ORIG="$(ls *.zip | head -1)"
           CF_NAME="${CF_NAME_PREFIX}-${VERSION}.zip"
           mv "$ORIG" "$CF_NAME"
+          python3 "$GITHUB_WORKSPACE/.github/scripts/cf_reference.py" "$CF_NAME"
           echo "CF_ZIP_PATH=client/$CF_NAME" >> "$GITHUB_ENV"
           echo "cf_zip_name=$CF_NAME" >> "$GITHUB_OUTPUT"
 

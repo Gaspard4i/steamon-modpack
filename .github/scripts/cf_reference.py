@@ -3,8 +3,10 @@
 CurseForge rejects such files when they sit in overrides/. Run from client/,
 right before the final export. A version change must update this table.
 """
+import json
 import pathlib
 import sys
+import zipfile
 
 # pack filename: (project id, file id, sha1)
 HOSTED = {
@@ -20,6 +22,18 @@ HOSTED = {
 }
 
 
+def check(zip_path):
+    """Fail the build rather than upload a zip CurseForge will reject."""
+    with zipfile.ZipFile(zip_path) as z:
+        ids = [f["projectID"] for f in json.loads(z.read("manifest.json"))["files"]]
+        embedded = [n for n in z.namelist() if n.rsplit("/", 1)[-1] in HOSTED]
+    duplicates = sorted({i for i in ids if ids.count(i) > 1})
+    absent = [p for p, _, _ in HOSTED.values() if p not in ids]
+    if duplicates or embedded or absent:
+        sys.exit(f"cf_reference.py: duplicates={duplicates} embedded={embedded} absent={absent}")
+    print(f"checked {zip_path}: {len(ids)} references, no duplicate, nothing hosted is embedded")
+
+
 def main(root=pathlib.Path(".")):
     missing = dict(HOSTED)
     for toml in sorted(root.glob("*/*.pw.toml")):
@@ -29,6 +43,12 @@ def main(root=pathlib.Path(".")):
         if filename not in missing:
             continue
         project, file_id, sha1 = missing.pop(filename)
+        # "packwiz curseforge detect" may already track this project under its
+        # CurseForge slug: CF rejects a manifest listing a file twice.
+        for other in root.glob("*/*.pw.toml"):
+            if other != toml and f"project-id = {project}" in other.read_text(encoding="utf-8").splitlines():
+                other.unlink()
+                print(f"removed duplicate reference {other}")
         toml.write_text(
             f'name = {values["name"]}\nfilename = "{filename}"\nside = {values.get("side", chr(34) + "both" + chr(34))}\n\n'
             f'[download]\nhash-format = "sha1"\nhash = "{sha1}"\nmode = "metadata:curseforge"\n\n'
@@ -41,4 +61,4 @@ def main(root=pathlib.Path(".")):
 
 
 if __name__ == "__main__":
-    main()
+    check(sys.argv[1]) if len(sys.argv) > 1 else main()
