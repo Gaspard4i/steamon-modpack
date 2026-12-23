@@ -6,6 +6,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+## [2.0.4] - 2026-12-23 (release)
+
+### Fixed
+
+- CurseForge download: mods and shaders hosted on CurseForge are now downloaded
+  from there, so CurseForge accepts the pack. No gameplay change since 2.0.3.
+
 ## [2.0.3] - 2026-12-23 (release)
 
 ### Added

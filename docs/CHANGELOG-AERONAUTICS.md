@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.4] - 2026-12-23 (release)
+
+Based on the stable Steamon 2.0.4 modpack (CurseForge download fix, no
+gameplay change), still adding Create Aeronautics 1.3.3 on top.
+
 ## [2.0.3] - 2026-12-23 (release)
 
 Based on the stable Steamon 2.0.3 modpack (team badge quests, Steamon Core
