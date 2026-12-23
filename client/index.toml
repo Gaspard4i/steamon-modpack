@@ -1017,8 +1017,9 @@ file = "config/parcool-server.toml"
 hash = "a8ac0e5b755465edc7de1197430a49c471aaa465c774adbdf1e2f66321d77333"
 
 [[files]]
-file = "config/paxi/datapacks/steamon-spawns.zip"
-hash = "0867130c11cc9b69860f11592df6528800c64b90cb9e05df79f89c0f093fffb5"
+file = "config/paxi/datapacks/badge-it-cobblemon-gym-badges.pw.toml"
+hash = "04fcdbe85acd7817fe2532c56280868f49e9f71d4b031d81527d437c39346faa"
+metafile = true
 
 [[files]]
 file = "config/paxi/datapacks/steamon-trainers.pw.toml"
@@ -1152,11 +1153,6 @@ hash = "09dd38443a8f962f5c1b3d00f18ccc89144166a5b4c9933c293fc27950fb6c58"
 [[files]]
 file = "datapacks/atm-x-msd.pw.toml"
 hash = "fac6c9eb2960e9655cad07351e3a3f3798097d68355580c98c827cdb642c6fd5"
-metafile = true
-
-[[files]]
-file = "datapacks/badge-it-cobblemon-gym-badges.pw.toml"
-hash = "04fcdbe85acd7817fe2532c56280868f49e9f71d4b031d81527d437c39346faa"
 metafile = true
 
 [[files]]
@@ -2152,7 +2148,7 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "1c6be26dc0a2d650e39acbcdff395adcfc319ba542962fa22625a7fa105900c7"
+hash = "234ab2333c874b95e8307ab062920727df984678dc89f365e59af7c771fdaa24"
 metafile = true
 
 [[files]]

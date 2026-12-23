@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.3] - 2026-12-23 (release)
+
+Based on the stable Steamon 2.0.3 modpack (team badge quests, Steamon Core
+1.5.9, no more legendary spawns, calmer hostile mobs, Apricogs 1.6.0, Utility
+Items 0.4.0), still adding Create Aeronautics 1.3.3 on top.
+
 ## [2.0.2] - 2026-12-17 (release)
 
 Based on the stable Steamon 2.0.2 modpack (FTB Quests book rework, new

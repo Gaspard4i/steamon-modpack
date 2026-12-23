@@ -6,46 +6,44 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
-### Updated
-
-- Apricogs 1.6.0.
-- Cobblemon Utility Items 0.4.0: its ids are now `cobblemonutilityitems:` (items already in worlds are kept).
-
-### Changed
-
-- Waterfall particles from Dynamic Surroundings are turned off (sounds are kept).
-
-### Removed
-
-- The downloadable server pack no longer ships WorldEdit or the Discord bridge mods.
+## [2.0.3] - 2026-12-23 (release)
 
 ### Added
 
-- Leaves Be Gone: leaves decay quickly after a tree is cut down.
 - Team quests end with two new quests: beat the three team leaders for their
   badges, and beat the six right and left arms for theirs.
+- Cobblemon Utility Items now appear in more chests and in Trial Chamber vaults.
+- Leaves Be Gone: leaves decay quickly after a tree is cut down.
+- No Creeper Grief on self-hosted server packs (it was missing from them).
+
+### Updated
+
+- Steamon Core 1.5.9.
+- Apricogs 1.6.0.
+- Cobblemon Utility Items 0.4.0: its ids are now `cobblemonutilityitems:` (items already in worlds are kept).
+- Create Coasters Simulated 0.1.6.
 
 ### Changed
 
 - Legendary, mythical, Ultra Beast and Paradox Pokémon no longer spawn in the
-  world. Myths and Legends force spawning is turned off.
+  world, including by fishing and Poke Snack. Myths and Legends force spawning
+  is turned off.
 - Ultra-rare Pokémon are four times rarer, and Alpha herds six times rarer.
+- The Infinite Candy and the Iota Candy no longer drop from chests.
+- Waterfall particles from Dynamic Surroundings are turned off (sounds are kept).
 
 ### Fixed
 
+- Saplings and bone meal grow trees anywhere again.
 - Phantoms no longer spawn naturally (commands and spawn eggs still work).
 - Hostile mobs only spawn in the Aether and the Otherside. Elsewhere they only
   come from spawners, trial spawners and structure generation.
 - ParCool no longer plays its running animation while riding a Pokémon.
 - The ParCool stamina icons are hidden together with the HUD (F1).
 
-## [Unreleased]
+### Removed
 
-### Added
-
-- No Creeper Grief (server-only, was running on the live server but
-  missing from the packwiz manifest, so self-hosted server packs
-  lacked it).
+- The downloadable server pack no longer ships WorldEdit or the Discord bridge mods.
 
 ## [2.0.2] - 2026-12-17 (release)
 
