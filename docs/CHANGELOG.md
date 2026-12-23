@@ -19,7 +19,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 ### Updated
 
 - Steamon Core 1.5.9.
-- Apricogs 1.6.0.
+- Apricogs 1.6.1.
 - Cobblemon Utility Items 0.4.0: its ids are now `cobblemonutilityitems:` (items already in worlds are kept).
 - Create Coasters Simulated 0.1.6.
 
