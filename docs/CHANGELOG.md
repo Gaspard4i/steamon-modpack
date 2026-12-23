@@ -22,6 +22,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 ### Added
 
 - Leaves Be Gone: leaves decay quickly after a tree is cut down.
+- Team quests end with two new quests: beat the three team leaders for their
+  badges, and beat the six right and left arms for theirs.
 
 ### Changed
 

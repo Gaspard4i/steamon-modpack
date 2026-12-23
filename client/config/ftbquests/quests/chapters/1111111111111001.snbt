@@ -2428,5 +2428,162 @@
 			x: 11.3d
 			y: 8.3d
 		}
+		{
+			dependencies: ["0405B45BF3E9F362", "255D3EBE16CF24BB", "32BD36CBE1B73A72"]
+			id: "12427DB16D77B818"
+			rewards: [
+				{
+					id: "2B0B14A6C4E41663"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 356531245, 204430834, -1818467952, -1003793867], look: { type: "badgeit:ribbon", main: { part: "badgeit:hexagon", variant: 1, material: "badgeit:iron" }, subparts: [{ part: "badgeit:bottom", variant: 3, tint: { method: "dye", rgb: 9871016 }, accent: 2, accent_tint: { method: "dye", rgb: 5952245 } }, { part: "badgeit:hexagon_ornament", variant: 3, tint: { method: "metal", material: "steamoncore:team_spark_accent" } }, { part: "badgeit:ribbon", variant: 1, tint: { method: "metal", material: "steamoncore:team_spark" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "epic", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "6DFA75AA6F9CF892"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 96824981, -664969419, -2047348666, -85032217], look: { type: "badgeit:ribbon", main: { part: "badgeit:shield", variant: 2, material: "steamoncore:team_might" }, subparts: [{ part: "badgeit:bottom", variant: 4, tint: { method: "dye", rgb: 1201252 }, accent: 1, accent_tint: { method: "dye", rgb: 15325608 } }, { part: "badgeit:shield_ornament", variant: 1, tint: { method: "metal", material: "steamoncore:team_might_accent" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "epic", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "33E2809509798CBB"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; -1024065486, 1642618529, -1240417910, 896863812], look: { type: "badgeit_gyms:kahuna_emblem", main: { part: "badgeit_gyms:kahuna_emblem", variant: 1, material: "steamoncore:team_relic_accent" }, subparts: [{ part: "badgeit_gyms:kahuna_petals", variant: 11, tint: { method: "metal", material: "steamoncore:team_relic" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "epic", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_spark_richard_nuevo_01"
+					criterion: ""
+					id: "24AEDE0DCCF21AC6"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_captain_armstrong_01"
+					criterion: ""
+					id: "3F8A4BABEC440175"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_crystal_isla_01"
+					criterion: ""
+					id: "500E3062486E8F57"
+					type: "advancement"
+				}
+			]
+			x: -2.2d
+			y: -2.7d
+		}
+		{
+			dependencies: ["0E7922E10DE0034D", "10BC9A62CCAE8CED", "2E283A9D892F1A68", "2B1AC01664613E69", "57EFE31BA024F8BD", "07837BF168EA9A07"]
+			id: "6BC3067C426D1B18"
+			rewards: [
+				{
+					id: "478164F211D73D3B"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; -379190445, -1112580718, -1763905355, -169460804], look: { type: "badgeit:ribbon", main: { part: "badgeit:hexagon", variant: 1, material: "badgeit:iron" }, subparts: [{ part: "badgeit:right", variant: 1, tint: { method: "dye", rgb: 9871016 }, accent: 1, accent_tint: { method: "dye", rgb: 5952245 } }, { part: "badgeit:hexagon_ornament", variant: 3, tint: { method: "metal", material: "steamoncore:team_spark_accent" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "41880BCD4F17EED3"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; -1880948840, -754560758, -1907683287, -1378696208], look: { type: "badgeit:ribbon", main: { part: "badgeit:shield", variant: 1, material: "steamoncore:team_might_accent" }, subparts: [{ part: "badgeit:shield_ornament", variant: 3, tint: { method: "metal", material: "steamoncore:team_might" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "358915ED7D9C34E2"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 714709079, 1820874933, -1097359126, 1710343084], look: { type: "badgeit_gyms:kahuna_emblem", main: { part: "badgeit_gyms:kahuna_emblem", variant: 1, material: "steamoncore:team_relic_accent" }, subparts: [{ part: "badgeit_gyms:kahuna_petals_2", variant: 2, tint: { method: "metal", material: "steamoncore:team_relic" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "02BF8506E091F505"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 214816483, -2064361142, -1941312423, -1277423467], look: { type: "badgeit:ribbon", main: { part: "badgeit:hexagon", variant: 1, material: "badgeit:iron" }, subparts: [{ part: "badgeit:left", variant: 1, tint: { method: "dye", rgb: 9871016 }, accent: 1, accent_tint: { method: "dye", rgb: 5952245 } }, { part: "badgeit:hexagon_ornament", variant: 3, tint: { method: "metal", material: "steamoncore:team_spark_accent" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "4CC67FCE52C924A9"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 351990999, 2138330375, -2144591500, -452482131], look: { type: "badgeit:ribbon", main: { part: "badgeit:shield", variant: 1, material: "steamoncore:team_might_accent" }, subparts: [{ part: "badgeit:shield_ornament", variant: 4, tint: { method: "metal", material: "steamoncore:team_might" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "7ABBD0DBE65863E3"
+					item: {
+						components: { "badgeit:badge_design": { design_id: [I; 291252293, -179610290, -1481988121, 1978238691], look: { type: "badgeit_gyms:kahuna_emblem", main: { part: "badgeit_gyms:kahuna_emblem", variant: 1, material: "steamoncore:team_relic_accent" }, subparts: [{ part: "badgeit_gyms:kahuna_petals_2", variant: 4, tint: { method: "metal", material: "steamoncore:team_relic" } }] }, designer: { id: [I; -1733812730, -1283565490, -2068266808, 1142460277], name: "Steamon" }, sample: false, style: { rarity: "rare", glint: false } } }
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_spark_dr_ingrid_valk_02"
+					criterion: ""
+					id: "0B162CC04666FB0C"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_tomas_reyes_02"
+					criterion: ""
+					id: "2B48D669A389BC21"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_sergeant_elara_brandt_01"
+					criterion: ""
+					id: "6D6227F116944EDF"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_kenji_aoki_01"
+					criterion: ""
+					id: "07DD6DDB0E28C7BE"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_prof_anselm_dray_01"
+					criterion: ""
+					id: "2BD22C2FC84F7572"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_zuri_nakamura_01"
+					criterion: ""
+					id: "5CAE7D35745E28BA"
+					type: "advancement"
+				}
+			]
+			x: -2.2d
+			y: 1.3d
+		}
 	]
 }
