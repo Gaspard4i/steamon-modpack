@@ -6,8 +6,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Changed
+
+- 99 PC boxes instead of 40.
+
 ### Fixed
 
+- Trainer dialogues showing raw text keys: the trainer resource pack is now
+  always loaded.
 - Pigs with broken textures: the backported cold and warm variants of pigs,
   cows and chickens are turned off.
 

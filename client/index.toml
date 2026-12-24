@@ -22,7 +22,7 @@ hash = "94e739c13fac032df86b054bf8795f7dec98abe444567b70cd17f4ff5fa21ed1"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "d40bba69741230642d6c3e5e56cbb2fb5029b10fee2cdbd7b5a070561ae26a40"
+hash = "88a86f9f36dbb0e2b3461296fbf538bfa119456644616d7bfb2a96840644c92f"
 
 [[files]]
 file = "config/cobblemon/spawning/best-spawner-config.json"
@@ -106,7 +106,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "f00ed70e5bdab8176d4928450d2ba187c830029f032e1d5e7f076c3c32e54df1"
+hash = "662161a960da559180d6dfc6cddb38224866e16f57733cee22150c50656b02e8"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -1024,6 +1024,11 @@ metafile = true
 [[files]]
 file = "config/paxi/datapacks/steamon-trainers.pw.toml"
 hash = "a4dc387945a0587700db9ad2d46fbecca14fd2ee5f0904e5eac4d211b13ddf3f"
+metafile = true
+
+[[files]]
+file = "config/paxi/resourcepacks/steamon-trainers-resourcepack.pw.toml"
+hash = "7a05746997df1dce4d3388dcc8a743235855f5658c1e49f6ff2743591b48d716"
 metafile = true
 
 [[files]]
@@ -2378,11 +2383,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/simple-grass-flowers.pw.toml"
 hash = "6576e0f2a199e626872973b61fa925d6055c90442901e88e705815d1ef48888d"
-metafile = true
-
-[[files]]
-file = "resourcepacks/steamon-trainers-resourcepack.pw.toml"
-hash = "7a05746997df1dce4d3388dcc8a743235855f5658c1e49f6ff2743591b48d716"
 metafile = true
 
 [[files]]
