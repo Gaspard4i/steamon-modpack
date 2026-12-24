@@ -9,9 +9,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 ### Changed
 
 - 99 PC boxes instead of 40.
+- Steamon Core 1.5.10.
 
 ### Fixed
 
+- Backpack settings and upgrade tabs can be used again: Steamon Core tabs no
+  longer cover them.
 - Trainer dialogues showing raw text keys: the trainer resource pack is now
   always loaded.
 - Pigs with broken textures: the backported cold and warm variants of pigs,
