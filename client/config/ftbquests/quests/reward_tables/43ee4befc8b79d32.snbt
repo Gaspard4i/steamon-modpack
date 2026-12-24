@@ -1,74 +1,11 @@
 {
 	icon: {
-		id: "mega_showdown:z_ring"
+		id: "cobblemon:poke_ball"
 	}
 	id: "43EE4BEFC8B79D32"
 	loot_size: 1
 	order_index: 88
 	rewards: [
-		{
-			count: 3
-			id: "10EE17EF5FF64EBB"
-			item: {
-				count: 1
-				id: "mega_showdown:darkinium_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "37349F2B468F0084"
-			item: {
-				count: 1
-				id: "mega_showdown:firium_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "71B6DA121F2EDAE0"
-			item: {
-				count: 1
-				id: "mega_showdown:groundium_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "462D7DE23E751858"
-			item: {
-				count: 1
-				id: "mega_showdown:rockium_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "41A7E9D0F6C8564A"
-			item: {
-				count: 1
-				id: "mega_showdown:lucarionite_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "0F484990FD723272"
-			item: {
-				count: 1
-				id: "mega_showdown:incinium_z"
-			}
-			weight: 23.5f
-		}
-		{
-			count: 3
-			id: "66907E9AC1810177"
-			item: {
-				count: 1
-				id: "mega_showdown:pikashunium_z"
-			}
-			weight: 23.5f
-		}
 		{
 			count: 5
 			id: "6B8DCDECB5FABADD"
@@ -239,14 +176,6 @@
 				id: "minecraft:wheat_seeds"
 			}
 			weight: 4.5f
-		}
-		{
-			id: "570B59A01D14226A"
-			item: {
-				count: 1
-				id: "mega_showdown:z_ring"
-			}
-			weight: 23.5f
 		}
 	]
 }

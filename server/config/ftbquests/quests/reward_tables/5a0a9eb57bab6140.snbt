@@ -1,75 +1,11 @@
 {
 	icon: {
-		id: "mega_showdown:glalitite"
+		id: "cobblemon:ultra_ball"
 	}
 	id: "5A0A9EB57BAB6140"
 	loot_size: 1
 	order_index: 90
 	rewards: [
-		{
-			id: "3EE8339DECA14F88"
-			item: {
-				count: 1
-				id: "mega_showdown:glalitite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "2DD3307EE0A0026B"
-			item: {
-				count: 1
-				id: "mega_showdown:hawluchanite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "4080F4AA317AECFA"
-			item: {
-				count: 1
-				id: "mega_showdown:manectite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "1CEF511EBEA2D172"
-			item: {
-				count: 1
-				id: "mega_showdown:pidgeotite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "63D19350E25D22AE"
-			item: {
-				count: 1
-				id: "mega_showdown:sceptilite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "252C50219B15E986"
-			item: {
-				count: 1
-				id: "mega_showdown:slowbronite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "707557AB3FB608B8"
-			item: {
-				count: 1
-				id: "mega_showdown:tyranitarite"
-			}
-			weight: 20.0f
-		}
-		{
-			id: "0369056ACAE9FE87"
-			item: {
-				count: 1
-				id: "mega_showdown:dynamax_band"
-			}
-			weight: 20.0f
-		}
 		{
 			count: 4
 			id: "29B778924A48CE54"

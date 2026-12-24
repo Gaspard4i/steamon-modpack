@@ -11,6 +11,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 - 99 PC boxes instead of 40.
 - Steamon Core 1.5.10.
 - Cobblemon Raid Dens 0.13.5.
+- Quests no longer reward Mega Stones, Z-Crystals, Mega or Z bracelets or the Dynamax Band.
 
 ### Fixed
 

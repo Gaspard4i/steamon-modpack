@@ -1,82 +1,11 @@
 {
 	icon: {
-		id: "mega_showdown:keystone"
+		id: "cobblemon:great_ball"
 	}
 	id: "334699D006D7E205"
 	loot_size: 1
 	order_index: 89
 	rewards: [
-		{
-			count: 2
-			id: "482A5A77C789D906"
-			item: {
-				count: 1
-				id: "mega_showdown:keystone"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "052145B2DBA59EC2"
-			item: {
-				count: 1
-				id: "mega_showdown:lisia_mega_tiara"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "0C3D9D5860C94210"
-			item: {
-				count: 1
-				id: "mega_showdown:abomasite"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "1B9AE6CC8CF1518D"
-			item: {
-				count: 1
-				id: "mega_showdown:ampharosite"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "10C519E65945E5C2"
-			item: {
-				count: 1
-				id: "mega_showdown:blastoisinite"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "2097592AE4D6C302"
-			item: {
-				count: 1
-				id: "mega_showdown:chesnaughtite"
-			}
-			weight: 24.0f
-		}
-		{
-			count: 2
-			id: "6F5C3A89DFC34832"
-			item: {
-				count: 1
-				id: "mega_showdown:dragoninite"
-			}
-		}
-		{
-			count: 2
-			id: "77F9964B9AF4DA39"
-			item: {
-				count: 1
-				id: "mega_showdown:feraligite"
-			}
-			weight: 24.0f
-		}
 		{
 			count: 4
 			id: "3C24726F030EED50"
