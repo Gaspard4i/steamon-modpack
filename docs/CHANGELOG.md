@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+### Fixed
+
+- Pigs with broken textures: the backported cold and warm variants of pigs,
+  cows and chickens are turned off.
+
 ## [2.0.4] - 2026-12-23 (release)
 
 ### Fixed

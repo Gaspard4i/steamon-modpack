@@ -1115,6 +1115,10 @@ file = "config/unchained/spawn/shinySpawnBooster.json"
 hash = "9c632edb5e8b6f0438ae2cf3fff1fd8988e7355eca3ceab70a5880ca3882113a"
 
 [[files]]
+file = "config/vanillabackport-common.toml"
+hash = "4f6e5c9af3d765b96b3b358080e8b2b9123167807aae029ea5059f0364d23b2a"
+
+[[files]]
 file = "config/voicechat/voicechat-server.properties"
 hash = "80763b028daa87486d8e20066f3a3451add1896d146fafdafc9f2addc0028553"
 
