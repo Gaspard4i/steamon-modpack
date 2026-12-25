@@ -106,7 +106,7 @@ hash = "4d50b77653e2b195136175666d3873695760cfa2c88019108012c2e232873466"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "662161a960da559180d6dfc6cddb38224866e16f57733cee22150c50656b02e8"
+hash = "1dde469f080511b2fe01f3840e7c6bcf276a823941c527a04ba32fbf2d3a284a"
 
 [[files]]
 file = "config/discordrpc/config.json"
@@ -1028,6 +1028,11 @@ metafile = true
 [[files]]
 file = "config/paxi/datapacks/steamon-trainers.pw.toml"
 hash = "a4dc387945a0587700db9ad2d46fbecca14fd2ee5f0904e5eac4d211b13ddf3f"
+metafile = true
+
+[[files]]
+file = "config/paxi/resourcepacks/rct-trainer-textures-plus.pw.toml"
+hash = "8bd76c90d8c9b4d21e94bdb99ceee8e14d9a523b8e6cccf4ed64eaccdccc7852"
 metafile = true
 
 [[files]]
@@ -2377,11 +2382,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/low-shield-pack.pw.toml"
 hash = "49ce362dab16a0b74da1e388627bce9513495e9cd9bffac724674a456c60a46f"
-metafile = true
-
-[[files]]
-file = "resourcepacks/rct-trainer-textures-plus.pw.toml"
-hash = "8bd76c90d8c9b4d21e94bdb99ceee8e14d9a523b8e6cccf4ed64eaccdccc7852"
 metafile = true
 
 [[files]]
