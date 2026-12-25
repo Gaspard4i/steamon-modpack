@@ -18,7 +18,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 - Running out of memory when reloading resource packs: models are now loaded
   on demand.
-
 - Raids freezing from the first turn. Known issue: using a cheer item in a raid
   still freezes that battle, do not use cheers for now.
 - Backpack settings and upgrade tabs can be used again: Steamon Core tabs no
