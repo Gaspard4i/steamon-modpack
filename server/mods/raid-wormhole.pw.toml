@@ -1,13 +1,13 @@
 name = "Raid Wormhole"
-filename = "raidportals-neoforge-0.3.0.jar"
+filename = "raidportals-neoforge-0.3.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yRfCeEoC/versions/m1G8I9He/raidportals-neoforge-0.3.0.jar"
+url = "https://cdn.modrinth.com/data/yRfCeEoC/versions/gCLdd2Gq/raidportals-neoforge-0.3.1.jar"
 hash-format = "sha512"
-hash = "56aec5457dd499701e7f3a6ddbcbd9d315b63a6eac9e0dcd0095d6c568cf1f7c15be504561016abadede8587c58ce2c190a13eb6c3bb6625d39d34870fb340df"
+hash = "e373fa80545d16f7029530d7e5f59f56ec03866885bec1e5080f70199ba0f9ff5b1d5147a94e8121cbf761a35e5d856259dd927906d0b292d0fd6d0182853a49"
 
 [update]
 [update.modrinth]
 mod-id = "yRfCeEoC"
-version = "m1G8I9He"
+version = "gCLdd2Gq"

@@ -6,13 +6,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses
 
 ## [Unreleased]
 
+## [2.0.5] - 2026-12-25
+
 ### Changed
 
 - The RCT Trainers+ trainer skins are now always loaded.
 - 99 PC boxes instead of 40.
 - Steamon Core 1.5.10.
 - Cobblemon Raid Dens 0.13.5.
-- Steamon Origin 1.0.8: choosing a team no longer removes the classes of that team.
+- Steamon Origin 1.0.9: choosing a team no longer removes the classes of that team, and changing team with an Orb of Origin no longer leaves you without a class.
+- Steamon Origin class bonuses: Duelists earn 1 spur per trainer beaten (up to 100 per Minecraft day), Agronomists get longer food effects and a rare free bone meal, Paleontologists can find a random fossil in chests.
+- Steamon Wilds 1.0.2-beta: the rare Archaeological Site blocks give Sparkling Stones again.
+- Raid Wormhole 0.3.1: portals open again with the new Raid Dens.
 - Quests no longer reward Mega Stones, Z-Crystals, Mega or Z bracelets or the Dynamax Band.
 
 ### Fixed
