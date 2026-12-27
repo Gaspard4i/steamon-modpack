@@ -794,7 +794,7 @@ hash = "6b098b967d2809687ca426dbaa608b637df2e85f9b84f07f8e16f57f993a4789"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5ffe699fe9d41c9e.snbt"
-hash = "bb1fc3d961c7e393d503fdad4f2bb9707d7f2bd534d2ba25e20ec3b26e2fbe40"
+hash = "f262b2d9f6ebac93cb39e0e2612688499bc743925390bb7f0320c1a41ae1574b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/610b9c04e3ce1bf7.snbt"
@@ -1013,6 +1013,10 @@ file = "config/mythsandlegends/loot_tables_config.json"
 hash = "520bd88988fdaacd70de41dd6e83225beaf22e26741142b1d4a6813645ee160f"
 
 [[files]]
+file = "config/neoorigins/gameplay.toml"
+hash = "c694f98b3e19e17049e2a441abcbda078409e53d4d77472e6344005063b084d5"
+
+[[files]]
 file = "config/parcool-client.toml"
 hash = "71ab200a101d4d502e0243ffea7c323cdf7ab31e121f9ae0d123b5de7c544425"
 
@@ -1023,6 +1027,11 @@ hash = "a8ac0e5b755465edc7de1197430a49c471aaa465c774adbdf1e2f66321d77333"
 [[files]]
 file = "config/paxi/datapacks/badge-it-cobblemon-gym-badges.pw.toml"
 hash = "04fcdbe85acd7817fe2532c56280868f49e9f71d4b031d81527d437c39346faa"
+metafile = true
+
+[[files]]
+file = "config/paxi/datapacks/cobblemonraiddens-typedesigns.pw.toml"
+hash = "6c297d9a2d500f43390ccdcaf5acf32c4353f9c79f16ec6946daee54158b283f"
 metafile = true
 
 [[files]]
@@ -1062,7 +1071,7 @@ hash = "d5ffa730abd99838e386dba6eaba30f215a119b9a90099e8cb0dbf5449cd8963"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "44208874f05c57d50a389fb36036a3aa89cf45c5de4597cdb898f36e1ea3ed0c"
+hash = "552b3274eaf2c8f6ae862ffc763a2db1e8e65c2afacb843d33c8ad060c9b8cc0"
 
 [[files]]
 file = "config/supplementaries-common.toml"
@@ -1183,6 +1192,30 @@ file = "kubejs/config/web_server.json"
 hash = "7539ed6280ad8b718eca44372eac52eaf2b4868535a42a1f978c4b2b0e0ea38c"
 
 [[files]]
+file = "kubejs/data/steamon/recipe/skeleton_skull.json"
+hash = "f6146eee4d6bd5e938d40102237a570b7cd0661f7b8da549dea7383dd952b135"
+
+[[files]]
+file = "kubejs/data/steamon/recipe/wither_skull_assembly.json"
+hash = "821d1d736dbed6eee9b6673f2654040b0fb425e4ec9f8c435b91a2b7f28e4975"
+
+[[files]]
+file = "kubejs/data/steamon/recipe/wither_skull_mixing.json"
+hash = "d65bb0ff75561448506832585cebca26becdd2c8977be95051234f94512b2475"
+
+[[files]]
+file = "kubejs/data/steamon/tags/item/diamond_plus_knives.json"
+hash = "b82bc7ceda232f2cbda198c0ee197d0e1aa6319f8ebdc2a6a7ce4dd3eb17935a"
+
+[[files]]
+file = "kubejs/data/steamon/tags/item/iron_plus_pickaxes.json"
+hash = "54452d178ac991973eeb36df6ee904479354050e809ea58c374de8640f4bc0b8"
+
+[[files]]
+file = "kubejs/server_scripts/no_ae2_press_trades.js"
+hash = "a8508794babd8ccbdc36ce595e7e76c7c2cfb29408e635a7716ffec0bc813443"
+
+[[files]]
 file = "kubejs/server_scripts/no_natural_phantoms.js"
 hash = "74498c0f1a4d01967c35a64b0ebda92466455a7388cb1253d9d15beda7773c0b"
 
@@ -1227,6 +1260,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+metafile = true
+
+[[files]]
+file = "mods/analog-audio.pw.toml"
+hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
 metafile = true
 
 [[files]]
@@ -1397,6 +1435,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-pokenav.pw.toml"
 hash = "d5be678632200ab65abf2f2fb39ba46245cf8a7e797f85edec27d2506ff6d00d"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-raid-dens-addon-auto-raid-den-designs.pw.toml"
+hash = "36845a6e8f36e35f57fc83fbb09b48872ebce7b194ba927436648b4b814c0f19"
 metafile = true
 
 [[files]]
@@ -1805,6 +1848,11 @@ hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
+file = "mods/lamplib.pw.toml"
+hash = "8731bda148a2791a0ac90b14e907f4fef73096e70a0427543b3f3381b3dcefb8"
+metafile = true
+
+[[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
@@ -2166,17 +2214,17 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "7dd2b77bf143cf34d73d79303120f9d32ae3a1f91328b8c08248b4597e70f58f"
+hash = "bf52a656b07296d1bc6f0467d671269306ffd60ee9b0e697df2dc56dd074431d"
 metafile = true
 
 [[files]]
 file = "mods/steamon-origin.pw.toml"
-hash = "d388d87f77a513f92bd0acecff524a246baa80d826c501cba3382fd30d6b55b1"
+hash = "f256588efddcfac497e505991a3c10f22f4d47c98913cb3f3ba4a5953b3646bd"
 metafile = true
 
 [[files]]
 file = "mods/steamon-wilds.pw.toml"
-hash = "05ed88e0853bab0891ec2da2e33ae89dd4bf80cd3d2207090dd63817b50434ec"
+hash = "a5382592533b4a1b7caaa5dc96c7c532b84c4afb2455af9dffd690e3381d0348"
 metafile = true
 
 [[files]]
@@ -2406,9 +2454,4 @@ metafile = true
 [[files]]
 file = "shaderpacks/photon-shader.pw.toml"
 hash = "7801eaf07dee51314cdd4461d4aeaa671961cd5acc40df579805e22a535527a0"
-metafile = true
-
-[[files]]
-file = "world/datapacks/cobblemonraiddens-typedesigns.pw.toml"
-hash = "6c297d9a2d500f43390ccdcaf5acf32c4353f9c79f16ec6946daee54158b283f"
 metafile = true

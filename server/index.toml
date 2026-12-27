@@ -758,7 +758,7 @@ hash = "6b098b967d2809687ca426dbaa608b637df2e85f9b84f07f8e16f57f993a4789"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5ffe699fe9d41c9e.snbt"
-hash = "bb1fc3d961c7e393d503fdad4f2bb9707d7f2bd534d2ba25e20ec3b26e2fbe40"
+hash = "f262b2d9f6ebac93cb39e0e2612688499bc743925390bb7f0320c1a41ae1574b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/610b9c04e3ce1bf7.snbt"
@@ -969,6 +969,10 @@ file = "config/neoessentials/scoreboard.json"
 hash = "7a6de496ab9b70d1ef066759ef68ad47ae19767266b6b093c1932504c1d80454"
 
 [[files]]
+file = "config/neoorigins/gameplay.toml"
+hash = "c694f98b3e19e17049e2a441abcbda078409e53d4d77472e6344005063b084d5"
+
+[[files]]
 file = "config/parcool-server.toml"
 hash = "a8ac0e5b755465edc7de1197430a49c471aaa465c774adbdf1e2f66321d77333"
 
@@ -1008,7 +1012,7 @@ hash = "2f67fdffc60ec2415daa875860112fcf09320c828e61d18e37dc8b88cbb487b8"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "44208874f05c57d50a389fb36036a3aa89cf45c5de4597cdb898f36e1ea3ed0c"
+hash = "552b3274eaf2c8f6ae862ffc763a2db1e8e65c2afacb843d33c8ad060c9b8cc0"
 
 [[files]]
 file = "config/sparsestructures.json5"
@@ -1141,6 +1145,30 @@ file = "kubejs/config/web_server.json"
 hash = "7539ed6280ad8b718eca44372eac52eaf2b4868535a42a1f978c4b2b0e0ea38c"
 
 [[files]]
+file = "kubejs/data/steamon/recipe/skeleton_skull.json"
+hash = "f6146eee4d6bd5e938d40102237a570b7cd0661f7b8da549dea7383dd952b135"
+
+[[files]]
+file = "kubejs/data/steamon/recipe/wither_skull_assembly.json"
+hash = "821d1d736dbed6eee9b6673f2654040b0fb425e4ec9f8c435b91a2b7f28e4975"
+
+[[files]]
+file = "kubejs/data/steamon/recipe/wither_skull_mixing.json"
+hash = "d65bb0ff75561448506832585cebca26becdd2c8977be95051234f94512b2475"
+
+[[files]]
+file = "kubejs/data/steamon/tags/item/diamond_plus_knives.json"
+hash = "b82bc7ceda232f2cbda198c0ee197d0e1aa6319f8ebdc2a6a7ce4dd3eb17935a"
+
+[[files]]
+file = "kubejs/data/steamon/tags/item/iron_plus_pickaxes.json"
+hash = "54452d178ac991973eeb36df6ee904479354050e809ea58c374de8640f4bc0b8"
+
+[[files]]
+file = "kubejs/server_scripts/no_ae2_press_trades.js"
+hash = "a8508794babd8ccbdc36ce595e7e76c7c2cfb29408e635a7716ffec0bc813443"
+
+[[files]]
 file = "kubejs/server_scripts/no_natural_phantoms.js"
 hash = "74498c0f1a4d01967c35a64b0ebda92466455a7388cb1253d9d15beda7773c0b"
 
@@ -1180,9 +1208,18 @@ hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
 metafile = true
 
 [[files]]
+file = "mods/analog-audio.pw.toml"
+hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
+metafile = true
+
+[[files]]
 file = "mods/another-furniture.pw.toml"
 hash = "de1607e5033b34125361d2dd0b9234e08b5951e9d739ee1ded3bb127a842665b"
 metafile = true
+
+[[files]]
+file = "mods/antixray-neoforge-1.4.8-steamon+1.21.1.jar"
+hash = "efb990d307c94f71823e8354652d1c2455338058d990e1ca7093a9c2e28b0366"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -1222,6 +1259,11 @@ metafile = true
 [[files]]
 file = "mods/badgeit.pw.toml"
 hash = "eb5f0ae4959273fdbdbc87969bb17d195aeabb22917193b5f1b0f974d4f1c963"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "bb92193fc433c0521f5e086bba3550eb86cf1eb70a6e6042b8309136cb816659"
 metafile = true
 
 [[files]]
@@ -1650,6 +1692,11 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-x-curios-api-compat.pw.toml"
+hash = "f6d36735114b596ac81664d2e12e3818f5e3121c329c6d30b7433c0d14babcd6"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "9163b1128300a4a9e8a021276fb16544d7e0e7e85f776dc3f59c1a54ec22e598"
 metafile = true
@@ -1702,6 +1749,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/lamplib.pw.toml"
+hash = "8731bda148a2791a0ac90b14e907f4fef73096e70a0427543b3f3381b3dcefb8"
 metafile = true
 
 [[files]]
@@ -2061,17 +2113,17 @@ metafile = true
 
 [[files]]
 file = "mods/steamon-core.pw.toml"
-hash = "7dd2b77bf143cf34d73d79303120f9d32ae3a1f91328b8c08248b4597e70f58f"
+hash = "bf52a656b07296d1bc6f0467d671269306ffd60ee9b0e697df2dc56dd074431d"
 metafile = true
 
 [[files]]
 file = "mods/steamon-origin.pw.toml"
-hash = "d388d87f77a513f92bd0acecff524a246baa80d826c501cba3382fd30d6b55b1"
+hash = "f256588efddcfac497e505991a3c10f22f4d47c98913cb3f3ba4a5953b3646bd"
 metafile = true
 
 [[files]]
 file = "mods/steamon-wilds.pw.toml"
-hash = "05ed88e0853bab0891ec2da2e33ae89dd4bf80cd3d2207090dd63817b50434ec"
+hash = "a5382592533b4a1b7caaa5dc96c7c532b84c4afb2455af9dffd690e3381d0348"
 metafile = true
 
 [[files]]

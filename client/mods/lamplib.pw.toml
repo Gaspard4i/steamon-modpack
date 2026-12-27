@@ -1,0 +1,13 @@
+name = "LampLib"
+filename = "LampLib-neoforge-0.2.0-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6jaRrQ1v/versions/GwUvF1q2/LampLib-neoforge-0.2.0-beta.1.jar"
+hash-format = "sha512"
+hash = "2302a4304c14312478d27d7a20ae3ef9fa7191cfcd401dc719d4a7f31b8a783f97540f61c500b16c0b3963cb3695a8ca2e68b91d9f5c90fb747bd8fef45f744a"
+
+[update]
+[update.modrinth]
+mod-id = "6jaRrQ1v"
+version = "GwUvF1q2"

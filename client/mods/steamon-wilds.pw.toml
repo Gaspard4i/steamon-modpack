@@ -1,13 +1,13 @@
 name = "Steamon Wilds"
-filename = "steamon-wilds-1.0.2-beta.jar"
+filename = "steamon-wilds-1.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SL79nBYB/versions/BDENqkNB/steamon-wilds-1.0.2-beta.jar"
+url = "https://cdn.modrinth.com/data/SL79nBYB/versions/eRRehuUg/steamon-wilds-1.0.2.jar"
 hash-format = "sha512"
-hash = "1bf2aa79efb802b8e0a11202d4ef01485bf233b0f892b0785ea719833d9bbc39c2aaff7a2f81496c7d81ee376c4e055cbd24b418b6234f7f9641493ac1b2e516"
+hash = "b632c4ea8b53c1b81aa82e17f3c1f091f3461ac6e6977d6d9d0de1ce18bb6755926e7c25f0004d03d2fc0912b48799fe9e3b85cacb5281de9208f3f1e8ff1850"
 
 [update]
 [update.modrinth]
 mod-id = "SL79nBYB"
-version = "BDENqkNB"
+version = "eRRehuUg"

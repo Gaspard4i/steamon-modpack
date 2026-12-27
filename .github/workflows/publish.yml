@@ -977,11 +977,11 @@ jobs:
               -H "Authorization: $MODRINTH_TOKEN" \
               -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
               "https://api.modrinth.com/v2/project/${MR_PROJECT_ID}/version" \
-              | VERSION_NUMBER="$VERSION_NUMBER" python3 -c "
+              | VERSION_NUMBER="$VERSION_NUMBER" VERSION_TYPE="$VERSION_TYPE" python3 -c "
           import json, sys, os
           vn = os.environ['VERSION_NUMBER']
           for v in json.load(sys.stdin):
-              if v.get('version_number') == vn:
+              if v.get('version_number') == vn and v.get('version_type') == os.environ['VERSION_TYPE']:
                   print(v['id']); break
           ")
           if [ -n "$EXISTING_ID" ]; then
@@ -1094,7 +1094,7 @@ jobs:
           except Exception:
               d = []
           for f in d:
-              if f.get('fileName') == target:
+              if f.get('fileName') == target and f.get('releaseType') == {'release': 1, 'beta': 2, 'alpha': 3}[os.environ['CHANNEL']]:
                   print(f.get('id', '?')); break
           " 2>/dev/null || true)
           if [ -n "$EXISTING" ]; then
@@ -1204,7 +1204,7 @@ jobs:
           except Exception:
               d = []
           for f in d:
-              if f.get('fileName') == target:
+              if f.get('fileName') == target and f.get('releaseType') == {'release': 1, 'beta': 2, 'alpha': 3}[os.environ['CHANNEL']]:
                   print(f.get('id', '')); break
           " 2>/dev/null || true)
           if [ -z "$PARENT_ID" ]; then
@@ -1231,7 +1231,7 @@ jobs:
           except Exception:
               d = []
           for f in d:
-              if f.get('fileName') == target:
+              if f.get('fileName') == target and f.get('releaseType') == {'release': 1, 'beta': 2, 'alpha': 3}[os.environ['CHANNEL']]:
                   print(f.get('id', '?')); break
           " 2>/dev/null || true)
           if [ -n "$EXISTING" ]; then
