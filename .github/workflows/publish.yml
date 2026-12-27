@@ -42,6 +42,10 @@ on:
         type: choice
         options: [steamon, aeronautics]
         default: steamon
+      modrinth_only:
+        description: 'Client only: publish to Modrinth without re-uploading to CurseForge'
+        type: boolean
+        default: false
       curseforge_only:
         description: 'Client only: re-upload to CurseForge without touching Modrinth'
         type: boolean
@@ -977,7 +981,7 @@ jobs:
               -H "Authorization: $MODRINTH_TOKEN" \
               -H "User-Agent: github.com/Gaspard4i/steamon-modpack" \
               "https://api.modrinth.com/v2/project/${MR_PROJECT_ID}/version" \
-              | VERSION_NUMBER="$VERSION_NUMBER" VERSION_TYPE="$VERSION_TYPE" python3 -c "
+              | VERSION_NUMBER="$VERSION_NUMBER" VERSION_TYPE="$CHANNEL" python3 -c "
           import json, sys, os
           vn = os.environ['VERSION_NUMBER']
           for v in json.load(sys.stdin):
@@ -1047,7 +1051,7 @@ jobs:
   # The project ID is selected from the chosen pack's configured target.
   publish-curseforge-client:
     needs: [meta, build]
-    if: needs.meta.outputs.variant == 'client' && needs.meta.outputs.curseforge_id != ''
+    if: needs.meta.outputs.variant == 'client' && needs.meta.outputs.curseforge_id != '' && !inputs.modrinth_only
     runs-on: ubuntu-latest
     steps:
       - name: Download CF-native zip artifact

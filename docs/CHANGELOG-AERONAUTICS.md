@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.5] - 2026-12-27 (release)
+
+Based on the stable Steamon 2.0.5 modpack (raid wormholes and key items
+fixed, Cobblemon berries on Biomes We've Gone farmlands, new team screen,
+no more Inscriber presses from villagers), still adding Create Aeronautics
+1.3.3 on top.
+
 ## [2.0.4] - 2026-12-23 (release)
 
 Based on the stable Steamon 2.0.4 modpack (CurseForge download fix, no
